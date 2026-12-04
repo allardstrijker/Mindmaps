@@ -43,8 +43,8 @@
     "file": "mindmaps/Blended learning.md",
     "github_edit": "https://github.com/Blended learning.md",
     "title": "Blended learning",
-    "tags": "Overig",
-    "image": "images/default.png",
+    "tags": "Onderwijsontwikkeling - Cursus",
+    "image": "images/OnderwijsOntwikkelingCursus.png",
     "wat_doet_het": ""
   },
   {
@@ -74,8 +74,8 @@
   {
     "file": "mindmaps/ChangeManagementFactors.md",
     "github_edit": "https://github.com/ChangeManagementFactors.md",
-    "title": "ChangeManagementFactors",
-    "tags": "Overig",
+    "title": "Change Management Factors",
+    "tags": "Organisatie ontwikkeling",
     "image": "images/default.png",
     "wat_doet_het": ""
   },
@@ -83,8 +83,8 @@
     "file": "mindmaps/Complexe opdracht (Unic).md",
     "github_edit": "https://github.com/Complexe opdracht (Unic).md",
     "title": "Complexe opdracht (Unic)",
-    "tags": "Overig",
-    "image": "images/default.png",
+    "tags": "Onderwijsontwikkeling - Cursus",
+    "image": "images/OnderwijsOntwikkelingCursus.png",
     "wat_doet_het": ""
   },
   {
@@ -122,23 +122,23 @@
   {
     "file": "mindmaps/Digitale geletterdheid.md",
     "github_edit": "https://github.com/Digitale geletterdheid.md",
-    "title": "Digitale geletterdheid",
-    "tags": "Overig",
-    "image": "images/default.png",
+    "title": "Digitale Geletterdheid op hoofdonderdelen",
+    "tags": "Curriculum",
+    "image": "images/OnderwijsOntwikkelingInstelling.png",
     "wat_doet_het": ""
   },
   {
     "file": "mindmaps/Digitalegeletterdheid.md",
     "github_edit": "https://github.com/Digitalegeletterdheid.md",
-    "title": "Digitalegeletterdheid",
-    "tags": "Overig",
-    "image": "images/default.png",
+    "title": "Digitale Geletterdheid met uitleg",
+    "tags": "Curriculum",
+    "image": "images/OnderwijsOntwikkelingInstelling.png",
     "wat_doet_het": ""
   },
   {
     "file": "mindmaps/DimensiesReeves.md",
     "github_edit": "https://github.com/DimensiesReeves.md",
-    "title": "DimensiesReeves",
+    "title": "DimePedagogische dimensies (Reeves, 2005)",
     "tags": "Overig",
     "image": "images/default.png",
     "wat_doet_het": ""
@@ -162,8 +162,8 @@
   {
     "file": "mindmaps/ElaborationTheory.md",
     "github_edit": "https://github.com/ElaborationTheory.md",
-    "title": "ElaborationTheory",
-    "tags": "Overig",
+    "title": "Elabolaboration Theory (C. Reigeluth)",
+    "tags": "Onderwijsmodellen",
     "image": "images/default.png",
     "wat_doet_het": ""
   },
@@ -210,7 +210,7 @@
   {
     "file": "mindmaps/HBS FB 2026-06-22 Deeltaken en prestaties.md",
     "github_edit": "https://github.com/HBS FB 2026-06-22 Deeltaken en prestaties.md",
-    "title": "HBS FB 2026-06-22 Deeltaken en prestaties",
+    "title": "Facility management Deeltaken en prestaties",
     "tags": "Overig",
     "image": "images/default.png",
     "wat_doet_het": ""
@@ -235,7 +235,7 @@
     "file": "mindmaps/Instructional Theories.md",
     "github_edit": "https://github.com/Instructional Theories.md",
     "title": "Instructional Theories",
-    "tags": "Overig",
+    "tags": "Onderwijsmodellen",
     "image": "images/default.png",
     "wat_doet_het": ""
   },
