@@ -1,0 +1,940 @@
+---
+title: Term store SLO Intranet
+tags: Overig
+image: images/default.png
+wat_doet_het: 
+---
+
+# Term store SLO Intranet
+## Corporate
+### Directie
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Subsidieverzoek
+  - subsidierapportage
+  - septemberrapportage
+  - decemberrapportage
+  - eindrapportage
+  - Beleidsnotitie
+  - Werkprogramma
+- Publicaties
+  - Publicatieplan
+  - Concept publicatie
+  - Checklist publicatie
+  - Eindpublicatie
+  - Voorbeeldlesmateriaal
+  - Externe publicatie
+- Overeenkomsten en regelingen
+  - Contract
+  - Checklist
+  - Opdrachtovereenkomst
+  - Offerte
+### Automatisering
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+  - Leveranciers
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag (tussen)Rapporten
+  - Beleidsnotitie
+- Instructies en Procedures
+  - Handleidingen
+  - Procedures
+- Overeenkomsten en regelingen
+  - Contracten
+  - checklist
+  - bruikleenovereenkomst
+### Bibliotheek
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+  - Routebeschrijving
+  - Knipselkrant
+  - Currents contents
+  - Tijdschriftenlijst
+  - SLO in de Media
+  - Overheidsdocument
+  - Attenderingsdocument
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+- Instructies en Procedures
+  - Handleidingen
+  - Procedures
+- Overeenkomsten en regelingen
+  - Contracten
+  - checklist
+  - bruikleenovereenkomst
+### Communicatie
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+  - Leveranciers
+  - Routebeschrijving
+  - SLO-logo
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag (tussen)Rapporten
+  - Beleidsnotitie
+- Publicaties
+  - Publicatieplan
+  - Concept publicatie
+  - Checklist publicatie
+  - Eindpublicatie
+  - Voorbeeldlesmateriaal
+  - Externe publicatie
+- Overeenkomsten en regelingen
+  - Contract
+  - Checklist
+  - Opdrachtovereenkomst
+  - Offerte
+- Projecten
+  - Projectplan
+  - Veldproject
+  - R&D project
+  - Additioneel project
+### C&MI
+- Correspondentie
+  - Brief
+  - Adviesbrief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Accountantverslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+- Financiën
+  - Jaarrekening
+  - Inhuur gedetacheerden
+  - Begroting
+  - Contract
+- Instructies en Procedures
+  - Handleidingen
+  - Procedures
+  - urenregistratie
+  - verlofregistratie
+  - Projecten
+  - Projectplan
+### Facilitaire Unit
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+  - Leveranciers
+  - Routebeschrijving
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+### Financiële Administratie
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+- Financiën
+  - Tarievenlijst
+  - Buitenlandse dienstreis
+  - Binnenlandse dienstreis
+  - contract
+- Instructies en Procedures
+  - Handleidingen
+  - Procedures
+- Projecten
+  - Projectplan
+### P&O
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+- Formulieren
+  - Verslagen en Rapporten
+  - Monitorformulier
+  - Functioneringsformulier
+  - Aanvraag fietsregeling
+  - terugvordering vakbondscontributie
+  - PJT
+  - Declaratie onkosten
+  - Ziekmelden
+  - Verlof aanvragen
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+  - Functioneringsverslag
+  - Beoordelingsverslag
+  - Sociaal jaarverslag
+  - Evaluatieverslag
+  - Roundup
+- Publicaties
+  - Publicatieplan
+  - Concept publicatie
+  - Checklist publicatie
+  - Eindpublicatie
+  - Voorbeeldlesmateriaal
+- Overeenkomsten en regelingen
+  - Arbeidsovereenkomst
+  - Stageovereenkomst
+  - Opdrachtovereenkomst Detacheringsovereenkomst
+  - Contracten
+  - Checklist in dienst
+  - Cecklist uit dienst
+  - Checklist inhuur
+  - Uitvoeringsregeling CAO
+- Instructies en Procedures
+  - Handleidingen
+  - Procedures
+  - urenregistratie
+  - verlofregistratie
+  - inleencapaciteit
+- Beleidsplannen
+  - Personeelsbeleidsplan
+  - professionaliseringsbeleidsplan
+  - doelgroepenbeleidsplan
+  - leeftijdsfasebewustbeleidsplan
+  - Sociaalbeleidsplan.
+### Secretariaat
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+  - Leveranciers
+  - Routebeschrijving
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+- Publicaties
+  - Publicatieplan
+  - Concept publicatie
+  - Checklist publicatie
+  - Eindpublicatie
+  - Voorbeeldlesmateriaal
+  - Externe publicatie
+### OR
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+  - Jaarverslag OR
+### PV
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+  - Leveranciers
+  - Routebeschrijving
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+### Cabaret
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+## Sectoren
+### BO
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten.
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+### (V)SO
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten.
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+### O&A
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten.
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+### Onderbouw-VO
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten.
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+### PO
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten.
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+- Beleidsnotitie
+### Tweede fase-VO
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+## Programmalijnen
+### Diversiteit in het leerplan
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+### Doorlopende leerlijnen
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+### Leermiddelen en ICT
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+### Leerplankundige professionalisering
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+### Samenhang in het leerplan
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+### Vakontwikkeling
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+## Vaksecties
+### Beroepsgerichte vakken
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+### Kunst & Cultuur
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+### Mens & Maatschappij
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+### MVT
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+### Natuur & Techniek
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+### Nederlands
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+### Rekenen/Wiskunde
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+### Sport & Bewegen
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Beleidsnotitie
+## Projecten
+### Projectnaam (zoals uitgevoerd op een projectsite)
+- Correspondentie
+  - Brief
+  - Uitnodiging
+  - Fax
+  - Memo
+  - Notitie
+  - Begeleidend schrijven
+  - Nieuwsbrieven
+  - Adressen
+  - Contacten
+- Formulieren
+  - Verslagen en Rapporten
+  - Agenda
+  - Notulen
+  - Verslag
+  - Videoverslag
+  - Onderzoeksverslag
+  - (tussen)Rapporten
+  - Eindrapportage
+  - Projectplan
+  - projectverslag
+  - Evaluatieplan
+  - Evaluatieverslag
+  - Analyse
+  - Ontwerp
+  - Implementatieplan
+- Publicaties
+  - Publicatieplan
+  - Concept publicatie
+  - Checklist publicatie
+  - Eindpublicatie
+  - Voorbeeldlesmateriaal
+  - Vakdossier
+  - Handreiking
+  - Literatuurstudie
+  - Externe publicatie
+- Overeenkomsten en regelingen
+  - Contract
+  - Checklist
+  - Offerte
+## Overal metadata
+### Corporate
+### Sector (BO, (V)SO, enz.)
+### Programmalijn (Samenhang in leerplan, Leermiddelen, enz.)
+### Vaksectie (MVT, Mens & Maatschappij, enz.)
+### Projectleider
+### R&D
+- Additioneel
+- Commercieel
+### Jaar
+### Soort project
+- Veld
+- R&D
+- Additioneel
+- Commercieel
+## SLO
+### Corporate
+- Directie
+- Automatisering
+- Bibliotheek
+- Communicatie
+- C&MI
+- Facilitaire Unit
+- Financiële Administratie
+- P&O
+- Secretariaat
+- OR
+- PV
+- Cabaret
+### Sectoren
+- BO
+- (V)SO
+- O&A
+- Onderbouw-VO
+- PO
+- Tweede fase-VO
+### Programmalijnen
+- Curriculummonitoring & -evaluatie
+- Vakvernieuwing
+- Excellentie, Talentontwikkeling & Maatwerk
+- Curriculum & Leraren
+- Samenhang in het Curriculum
+- Curriculum & Toetsing
+- Leermiddelen en ICT
+- Doorlopende leerlijnen
+### Vaksecties
+- Beroepsgerichte vakken
+- Kunst & Cultuur
+- Mens & Maatschappij
+- MVT
+- Natuur & Techniek
+- Nederlands
+- Rekenen/Wiskunde
+- Sport & Bewegen
+### Projecten (uitgevoerd in de projectsites)
+- Projecten (om een projectoverzicht te krijgen welke projecten er zijn projectleider veld enz.)
+- Kennisbank
+- Kennisarchief
+- ABC
+## Documenttypen
+### Correspondentie
+- Brief
+- Uitnodiging
+- Fax
+- Memo
+- Notitie
+- Begeleidend schrijven
+- Nieuwsbrieven
+- Adressen
+- Contacten
+- Leveranciers
+- Routebeschrijving
+- SLO-logo
+- Knipselkrant
+- Currents contents
+- Tijdschriftenlijst
+- SLO in de Media
+- Overheidsdocument
+- Attenderingsdocument
+### Formulieren
+- Verslagen en Rapporten
+- Agenda
+- Notulen
+- Verslag
+- Videoverslag
+- Beleidsnotitie
+- Werkprogramma
+- Onderzoeksverslag
+- (tussen)Rapporten
+- Beleidsnotitie
+### Publicaties
+- Publicatieplan
+- Concept publicatie
+- Checklist publicatie
+- Eindpublicatie
+- Voorbeeldlesmateriaal
+- Externe publicatie
+### Overeenkomsten en regelingen
+- Contract
+- Checklist
+- Opdrachtovereenkomst
+- Offerte
+### Instructies en Procedures
+- Handleidingen
+- Procedures
+- urenregistratie
+- verlofregistratie
+- Projecten
+- Projectplan
+### Financiën
+- Jaarrekening
+- Inhuur gedetacheerden
+- Begroting
+- Contract
+### Projecten
+- Projectplan
+- Veldproject
+- R&D project
+- Additioneel project
+### Beleidsplannen
+- Personeelsbeleidsplan
+- professionaliseringsbeleidsplan
+- doelgroepenbeleidsplan
+- leeftijdsfasebewustbeleidsplan
+- Sociaalbeleidsplan.
