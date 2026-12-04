@@ -3,7 +3,12 @@ let activeTag = "Alles";
 let currentBody = "";
 
 async function init() {
-  const res = await fetch("manifest.json?v=" + Date.now());
+  const res = await fetch("manifest.json");
+  if (!res.ok) {
+    document.getElementById("grid").innerHTML =
+      "<p>Kon manifest.json niet laden (mogelijk een tijdelijke GitHub rate limit). Ververs de pagina over een paar minuten.</p>";
+    return;
+  }
   allMaps = await res.json();
   renderTags();
   renderGrid();
@@ -45,7 +50,11 @@ function renderGrid() {
 
 async function openMap(index) {
   const item = allMaps[index];
-  const res = await fetch(item.file + "?v=" + Date.now());
+  const res = await fetch(item.file);
+  if (!res.ok) {
+    alert("GitHub blokkeert dit netwerk tijdelijk (Rate limit). Wacht een paar minuten of schakel over op 4G/5G.");
+    return;
+  }
   const fullText = await res.text();
   currentBody = fullText.replace(/^---[\s\S]*?---\s*/, "").trim();
 
