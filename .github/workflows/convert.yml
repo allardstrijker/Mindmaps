@@ -1,10 +1,14 @@
-name: Converteer Mindmaps naar Markdown
+name: Convert Mindmaps
 
 on:
   push:
+    branches:
+      - main
     paths:
       - 'import/**'
+      - 'mindmaps/**'
       - 'scripts/convert.py'
+      - '.github/workflows/convert.yml'
   workflow_dispatch:
 
 permissions:
@@ -13,6 +17,7 @@ permissions:
 jobs:
   convert:
     runs-on: ubuntu-latest
+
     steps:
       - name: Repository ophalen
         uses: actions/checkout@v4
@@ -22,13 +27,13 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Conversiescript uitvoeren
+      - name: Mindmaps converteren en manifest bijwerken
         run: python scripts/convert.py
 
       - name: Nieuwe .md bestanden opslaan
         run: |
-          git config --local user.email "github-actions[bot]@://github.com"
+          git config --local user.email "github-actions[bot]@https://github.com"
           git config --local user.name "github-actions[bot]"
-          git add mindmaps/
-          git diff --quiet && git diff --staged --quiet || git commit -m "Automatische conversie mindmaps naar .md"
+          git add mindmaps/ manifest.json
+          git diff --staged --quiet || git commit -m "Automatische conversie naar Markdown"
           git push
