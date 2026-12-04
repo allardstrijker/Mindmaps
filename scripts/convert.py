@@ -8,24 +8,36 @@ OUTPUT_DIR = Path("mindmaps")
 DEFAULT_IMAGE = "images/default.png"
 GITHUB_EDIT_BASE = "https://github.com"
 
+def read_text_safe(filepath):
+    raw = Path(filepath).read_bytes()
+    for enc in ("utf-8-sig", "utf-8", "cp1252", "latin-1"):
+        try:
+            return raw.decode(enc)
+        except UnicodeDecodeError:
+            continue
+    return raw.decode("utf-8", errors="replace")
+
+def format_node(text, depth):
+    if depth == 0:
+        return f"# {text}"
+    if depth == 1:
+        return f"## {text}"
+    if depth == 2:
+        return f"### {text}"
+    return f"{'  ' * (depth - 3)}- {text}"
 
 def parse_txt(filepath):
-    lines = Path(filepath).read_text(encoding="utf-8", errors="replace").splitlines()
+    lines = read_text_safe(filepath).splitlines()
     body = []
     for line in lines:
-        stripped = line.lstrip()
+        expanded = line.replace("\t", "  ")
+        stripped = expanded.lstrip(" ")
         if not stripped:
             continue
-        indent = len(line) - len(stripped)
-        if indent == 0:
-            body.append(f"# {stripped}")
-        elif indent <= 4:
-            body.append(f"## {stripped}")
-        else:
-            extra_spaces = "  " * max(0, (indent // 2) - 3)
-            body.append(f"{extra_spaces}- {stripped}")
+        indent = len(expanded) - len(stripped)
+        depth = indent // 2
+        body.append(format_node(stripped, depth))
     return "Overig", body
-
 
 def parse_mm(filepath):
     tree = ET.parse(filepath)
@@ -35,22 +47,11 @@ def parse_mm(filepath):
     def walk(node, depth):
         text = node.attrib.get("TEXT", "").strip()
         if text:
-            if depth == 0:
-                body.append(f"# {text}")
-            elif depth == 1:
-                body.append(f"## {text}")
-            elif depth == 2:
-                body.append(f"### {text}")
-            else:
-                spaces = "  " * (depth - 3)
-                body.append(f"{spaces}- {text}")
-
+            body.append(format_node(text, depth))
         for rich in node.findall("richcontent"):
-            note_text = "".join(rich.itertext()).strip()
-            for n_line in note_text.splitlines():
+            for n_line in "".join(rich.itertext()).strip().splitlines():
                 if n_line.strip():
                     body.append(f"> {n_line.strip()}")
-
         for child in node.findall("node"):
             walk(child, depth + 1)
 
@@ -58,7 +59,6 @@ def parse_mm(filepath):
     if top_node is not None:
         walk(top_node, 0)
     return "Overig", body
-
 
 def parse_smmx(filepath):
     if zipfile.is_zipfile(filepath):
@@ -68,68 +68,45 @@ def parse_smmx(filepath):
                 return "Overig", []
             xml_content = z.read(xml_name).decode("utf-8", errors="replace")
     else:
-        xml_content = Path(filepath).read_text(encoding="utf-8", errors="replace")
+        xml_content = read_text_safe(filepath)
 
     try:
         root = ET.fromstring(xml_content)
     except ET.ParseError:
         return "Overig", []
 
-    topics = {}
-    children_map = {}
-
+    topics, children_map = {}, {}
     for topic in root.findall(".//topic"):
         t_id = topic.attrib.get("id")
         parent_id = topic.attrib.get("parent", "-1")
         text = topic.attrib.get("text", "").strip().replace("\\N", " ")
         note_el = topic.find("note")
         note = "".join(note_el.itertext()).strip() if note_el is not None else ""
-
         topics[t_id] = {"text": text, "note": note}
         children_map.setdefault(parent_id, []).append(t_id)
 
     body = []
-
     def walk(t_id, depth):
         info = topics.get(t_id)
         if not info:
             return
-        text = info["text"]
-        if text:
-            if depth == 0:
-                body.append(f"# {text}")
-            elif depth == 1:
-                body.append(f"## {text}")
-            elif depth == 2:
-                body.append(f"### {text}")
-            else:
-                spaces = "  " * (depth - 3)
-                body.append(f"{spaces}- {text}")
-
-        if info["note"]:
-            for n_line in info["note"].splitlines():
-                if n_line.strip():
-                    body.append(f"> {n_line.strip()}")
-
+        if info["text"]:
+            body.append(format_node(info["text"], depth))
+        for n_line in info["note"].splitlines():
+            if n_line.strip():
+                body.append(f"> {n_line.strip()}")
         for child_id in children_map.get(t_id, []):
             walk(child_id, depth + 1)
 
     for root_id in children_map.get("-1", []):
         walk(root_id, 0)
-
     return "Overig", body
-
 
 def build_manifest():
     items = []
     for md_file in sorted(OUTPUT_DIR.glob("*.md")):
         content = md_file.read_text(encoding="utf-8")
-        meta = {
-            "title": md_file.stem,
-            "tags": "Overig",
-            "image": DEFAULT_IMAGE,
-            "wat_doet_het": "",
-        }
+        meta = {"title": md_file.stem, "tags": "Overig", "image": DEFAULT_IMAGE, "wat_doet_het": ""}
         if content.startswith("---"):
             parts = content.split("---", 2)
             if len(parts) >= 3:
@@ -142,10 +119,7 @@ def build_manifest():
             "github_edit": f"{GITHUB_EDIT_BASE}/{md_file.name}",
             **meta,
         })
-    Path("manifest.json").write_text(
-        json.dumps(items, indent=2, ensure_ascii=False), encoding="utf-8"
-    )
-
+    Path("manifest.json").write_text(json.dumps(items, indent=2, ensure_ascii=False), encoding="utf-8")
 
 def main():
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -169,20 +143,12 @@ def main():
             out_file = OUTPUT_DIR / f"{filepath.stem}.md"
             if not out_file.exists():
                 frontmatter = (
-                    f"---\n"
-                    f"title: {filepath.stem}\n"
-                    f"tags: {tag}\n"
-                    f"image: {DEFAULT_IMAGE}\n"
-                    f"wat_doet_het: \n"
-                    f"---\n\n"
+                    f"---\ntitle: {filepath.stem}\ntags: {tag}\n"
+                    f"image: {DEFAULT_IMAGE}\nwat_doet_het: \n---\n\n"
                 )
-                out_file.write_text(
-                    frontmatter + "\n".join(body_lines) + "\n", encoding="utf-8"
-                )
-                print(f"Geconverteerd: {filepath.name} -> {out_file.name}")
+                out_file.write_text(frontmatter + "\n".join(body_lines) + "\n", encoding="utf-8")
 
     build_manifest()
-
 
 if __name__ == "__main__":
     main()

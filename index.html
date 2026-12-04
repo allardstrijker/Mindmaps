@@ -12,27 +12,33 @@
 <body>
 
 <header>
-  <h1>🧠 Mindmap Bibliotheek</h1>
+  <div class="header-inner">
+    <div class="logo-badge">MM</div>
+    <div>
+      <h1>Mindmap Bibliotheek</h1>
+      <p class="subtitle">Overzicht, structuur en visuele kaarten</p>
+    </div>
+  </div>
 </header>
 
 <div class="container">
-  <!-- OVERZICHT -->
+  <!-- OVERZICHT (Zoals Prompt Bibliotheek) -->
   <div id="list-view">
     <div class="controls">
-      <input type="search" id="search" placeholder="Zoek op titel of beschrijving...">
+      <input type="search" id="search" placeholder="Zoek op titel of onderwerp...">
       <div id="tag-filters"></div>
     </div>
-    <div class="grid" id="grid"></div>
+    <div class="category-grid" id="grid"></div>
   </div>
 
   <!-- DETAIL -->
   <div id="detail-view">
     <div class="detail-header">
-      <button class="btn" onclick="showList()">← Terug naar alle mindmaps</button>
+      <button class="btn" onclick="showList()">← Terug naar overzicht</button>
       <div class="view-tabs">
-        <button class="tab-btn active" data-mode="visual" onclick="switchMode('visual')">🧠 Visueel</button>
+        <button class="tab-btn active" data-mode="text" onclick="switchMode('text')">📄 Platte tekst</button>
         <button class="tab-btn" data-mode="folders" onclick="switchMode('folders')">📂 Mappen</button>
-        <button class="tab-btn" data-mode="text" onclick="switchMode('text')">📄 Platte tekst</button>
+        <button class="tab-btn" data-mode="visual" onclick="switchMode('visual')">🧠 Visueel</button>
       </div>
       <div>
         <button class="btn" onclick="copyText()">📋 Kopieer</button>
@@ -43,9 +49,9 @@
     <h2 id="detail-title"></h2>
     <p id="detail-desc"></p>
 
-    <div id="panel-visual" class="panel"><svg id="svg-mindmap"></svg></div>
+    <div id="panel-text" class="panel"><pre id="raw-markdown"></pre></div>
     <div id="panel-folders" class="panel" style="display:none;"></div>
-    <div id="panel-text" class="panel" style="display:none;"><pre id="raw-markdown"></pre></div>
+    <div id="panel-visual" class="panel" style="display:none;"><svg id="svg-mindmap"></svg></div>
   </div>
 </div>
 

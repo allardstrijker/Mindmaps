@@ -4,11 +4,7 @@ let currentBody = "";
 
 async function init() {
   const res = await fetch("manifest.json");
-  if (!res.ok) {
-    document.getElementById("grid").innerHTML =
-      "<p>Kon manifest.json niet laden (mogelijk een tijdelijke GitHub rate limit). Ververs de pagina over een paar minuten.</p>";
-    return;
-  }
+  if (!res.ok) return;
   allMaps = await res.json();
   renderTags();
   renderGrid();
@@ -16,7 +12,7 @@ async function init() {
 }
 
 function renderTags() {
-  const tags = ["Alles", ...new Set(allMaps.map(m => m.tags))];
+  const tags = ["Alles", ...new Set(allMaps.map(m => m.tags || "Overig"))];
   document.getElementById("tag-filters").innerHTML = tags.map(t =>
     `<button class="tag-btn ${t === activeTag ? 'active' : ''}" onclick="setTag('${t}')">${t}</button>`
   ).join("");
@@ -31,19 +27,31 @@ function setTag(tag) {
 function renderGrid() {
   const q = document.getElementById("search").value.toLowerCase();
   const filtered = allMaps.filter(m =>
-    (activeTag === "Alles" || m.tags === activeTag) &&
+    (activeTag === "Alles" || (m.tags || "Overig") === activeTag) &&
     (m.title.toLowerCase().includes(q) || (m.wat_doet_het || "").toLowerCase().includes(q))
   );
-  document.getElementById("grid").innerHTML = filtered.map(m => `
-    <div class="card" onclick="openMap(${allMaps.indexOf(m)})">
-      <div class="card-top">
-        <img src="${m.image}" onerror="this.src='images/default.png'" alt="">
-        <div>
-          <span class="badge">${m.tags}</span>
-          <h3>${m.title}</h3>
-        </div>
+
+  const grouped = {};
+  for (const item of filtered) {
+    const cat = item.tags || "Overig";
+    if (!grouped[cat]) grouped[cat] = [];
+    grouped[cat].push(item);
+  }
+
+  document.getElementById("grid").innerHTML = Object.entries(grouped).map(([cat, items]) => `
+    <div class="cat-card">
+      <div class="cat-header">
+        <h3 class="cat-title">${cat}</h3>
+        <span class="cat-count">${items.length}</span>
       </div>
-      <p>${m.wat_doet_het || "Klik om deze mindmap te openen."}</p>
+      <ul class="map-list">
+        ${items.map(m => `
+          <li class="map-item" onclick="openMap(${allMaps.indexOf(m)})">
+            <img src="${m.image}" onerror="this.style.display='none'" alt="">
+            <span>${m.title}</span>
+          </li>
+        `).join("")}
+      </ul>
     </div>
   `).join("");
 }
@@ -52,7 +60,7 @@ async function openMap(index) {
   const item = allMaps[index];
   const res = await fetch(item.file);
   if (!res.ok) {
-    alert("GitHub blokkeert dit netwerk tijdelijk (Rate limit). Wacht een paar minuten of schakel over op 4G/5G.");
+    alert("Kan het bestand nu niet laden (mogelijk tijdelijke GitHub rate limit).");
     return;
   }
   const fullText = await res.text();
@@ -65,7 +73,7 @@ async function openMap(index) {
 
   document.getElementById("list-view").style.display = "none";
   document.getElementById("detail-view").style.display = "block";
-  switchMode("visual");
+  switchMode("text");
 }
 
 function showList() {
@@ -75,21 +83,28 @@ function showList() {
 
 function switchMode(mode) {
   document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.mode === mode));
-  document.getElementById("panel-visual").style.display = mode === "visual" ? "block" : "none";
-  document.getElementById("panel-folders").style.display = mode === "folders" ? "block" : "none";
   document.getElementById("panel-text").style.display = mode === "text" ? "block" : "none";
+  document.getElementById("panel-folders").style.display = mode === "folders" ? "block" : "none";
+  document.getElementById("panel-visual").style.display = mode === "visual" ? "block" : "none";
 
-  if (mode === "visual") renderMarkmap();
+  if (mode === "visual") {
+    requestAnimationFrame(() => renderMarkmap());
+  }
   if (mode === "folders") renderFolders();
 }
 
 function renderMarkmap() {
   const svg = document.getElementById("svg-mindmap");
   svg.innerHTML = "";
-  const { Transformer, Markmap } = window.markmap;
-  const transformer = new Transformer();
+  const lib = window.markmap;
+  if (!lib || !lib.Transformer || !lib.Markmap) {
+    svg.outerHTML = "<p>Visuele bibliotheek kon niet worden geladen.</p>";
+    return;
+  }
+  const transformer = new lib.Transformer();
   const { root } = transformer.transform(currentBody);
-  Markmap.create(svg, { autoFit: true, initialExpandLevel: 3 }, root);
+  const mm = lib.Markmap.create(svg, { autoFit: true, initialExpandLevel: 3 }, root);
+  setTimeout(() => mm.fit(), 100);
 }
 
 function renderFolders() {
