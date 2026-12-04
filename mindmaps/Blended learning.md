@@ -1,7 +1,7 @@
 ---
 title: Blended learning
-tags: Overig
-image: images/default.png
+tags: Onderwijs ontwikkeling
+image: images/OnderwijsOntwikkeling.png
 wat_doet_het: 
 ---
 
