@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mindmap Bibliotheek</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://jsdelivr.net"></script>
+  <script src="https://jsdelivr.net"></script>
+  <script src="https://jsdelivr.net"></script>
+</head>
+<body>
+
+<header>
+  <h1>🧠 Mindmap Bibliotheek</h1>
+</header>
+
+<div class="container">
+  <!-- OVERZICHT -->
+  <div id="list-view">
+    <div class="controls">
+      <input type="search" id="search" placeholder="Zoek op titel of beschrijving...">
+      <div id="tag-filters"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+
+  <!-- DETAIL -->
+  <div id="detail-view">
+    <div class="detail-header">
+      <button class="btn" onclick="showList()">← Terug naar alle mindmaps</button>
+      <div class="view-tabs">
+        <button class="tab-btn active" data-mode="visual" onclick="switchMode('visual')">🧠 Visueel</button>
+        <button class="tab-btn" data-mode="folders" onclick="switchMode('folders')">📂 Mappen</button>
+        <button class="tab-btn" data-mode="text" onclick="switchMode('text')">📄 Platte tekst</button>
+      </div>
+      <div>
+        <button class="btn" onclick="copyText()">📋 Kopieer</button>
+        <a class="btn" id="edit-link" target="_blank">✏️ Bewerk op GitHub</a>
+      </div>
+    </div>
+
+    <h2 id="detail-title"></h2>
+    <p id="detail-desc"></p>
+
+    <div id="panel-visual" class="panel"><svg id="svg-mindmap"></svg></div>
+    <div id="panel-folders" class="panel" style="display:none;"></div>
+    <div id="panel-text" class="panel" style="display:none;"><pre id="raw-markdown"></pre></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
