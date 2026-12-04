@@ -3,8 +3,9 @@ let activeTag = "Alles";
 let currentBody = "";
 
 function toGithubDev(item) {
-  return `https://github.dev{item.file}`;
+  return ["https:/", "github.dev", "allardstrijker", "Mindmaps", "blob", "main", item.file].join("/");
 }
+
 
 async function init() {
   const res = await fetch("manifest.json");
