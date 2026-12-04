@@ -5,9 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mindmap Bibliotheek</title>
   <link rel="stylesheet" href="style.css">
-  <script src="https://jsdelivr.net"></script>
-  <script src="https://jsdelivr.net"></script>
-  <script src="https://jsdelivr.net"></script>
 </head>
 <body>
 
@@ -22,7 +19,7 @@
 </header>
 
 <div class="container">
-  <!-- OVERZICHT (Zoals Prompt Bibliotheek) -->
+  <!-- OVERZICHT -->
   <div id="list-view">
     <div class="controls">
       <input type="search" id="search" placeholder="Zoek op titel of onderwerp...">
@@ -46,8 +43,13 @@
       </div>
     </div>
 
-    <h2 id="detail-title"></h2>
-    <p id="detail-desc"></p>
+    <div class="detail-title-row">
+      <img id="detail-img" src="" alt="" onerror="this.style.display='none'">
+      <div>
+        <h2 id="detail-title"></h2>
+        <p id="detail-desc"></p>
+      </div>
+    </div>
 
     <div id="panel-text" class="panel"><pre id="raw-markdown"></pre></div>
     <div id="panel-folders" class="panel" style="display:none;"></div>
