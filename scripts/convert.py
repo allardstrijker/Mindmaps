@@ -6,6 +6,7 @@ from pathlib import Path
 IMPORT_DIR = Path("import")
 OUTPUT_DIR = Path("mindmaps")
 DEFAULT_IMAGE = "images/default.png"
+GITHUB_EDIT_BASE = "https://github.com"
 
 
 def parse_txt(filepath):
@@ -138,7 +139,7 @@ def build_manifest():
                         meta[k.strip().lower()] = v.strip()
         items.append({
             "file": f"mindmaps/{md_file.name}",
-            "github_edit": f"https://github.com{md_file.name}",
+            "github_edit": f"{GITHUB_EDIT_BASE}/{md_file.name}",
             **meta,
         })
     Path("manifest.json").write_text(
