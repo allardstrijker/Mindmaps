@@ -2,6 +2,10 @@ let allMaps = [];
 let activeTag = "Alles";
 let currentBody = "";
 
+function toGithubDev(item) {
+  return `https://github.dev{item.file}`;
+}
+
 async function init() {
   const res = await fetch("manifest.json");
   if (!res.ok) return;
@@ -46,9 +50,11 @@ function renderGrid() {
       </div>
       <ul class="map-list">
         ${items.map(m => `
-          <li class="map-item" onclick="openMap(${allMaps.indexOf(m)})">
-            <img src="${m.image}" onerror="this.style.display='none'" alt="">
-            <span>${m.title}</span>
+          <li class="map-item">
+            <a class="map-icon-link" href="${toGithubDev(m)}" target="_blank" title="Bewerk direct in github.dev">
+              <img src="${m.image}" onerror="this.outerHTML='🧠'" alt="">
+            </a>
+            <span class="map-title-text" onclick="openMap(${allMaps.indexOf(m)})">${m.title}</span>
           </li>
         `).join("")}
       </ul>
@@ -66,9 +72,13 @@ async function openMap(index) {
   const fullText = await res.text();
   currentBody = fullText.replace(/^---[\s\S]*?---\s*/, "").trim();
 
+  const imgEl = document.getElementById("detail-img");
+  imgEl.style.display = "block";
+  imgEl.src = item.image || "images/default.png";
+
   document.getElementById("detail-title").textContent = item.title;
   document.getElementById("detail-desc").textContent = item.wat_doet_het || "";
-  document.getElementById("edit-link").href = item.github_edit;
+  document.getElementById("edit-link").href = toGithubDev(item);
   document.getElementById("raw-markdown").textContent = currentBody;
 
   document.getElementById("list-view").style.display = "none";
