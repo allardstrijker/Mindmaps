@@ -169,7 +169,27 @@ def main():
         ]
         out_file.write_text("\n".join(frontmatter + body_lines).strip() + "\n", encoding="utf-8")
         print(f"Geconverteerd: {filepath.name} -> {out_file.name}")
+import json
 
+def build_manifest():
+    items = []
+    for md_file in sorted(OUTPUT_DIR.glob("*.md")):
+        content = md_file.read_text(encoding="utf-8")
+        meta = {"title": md_file.stem, "tags": "Overig", "image": DEFAULT_IMAGE, "wat_doet_het": ""}
+        if content.startswith("---"):
+            parts = content.split("---", 2)
+            if len(parts) >= 3:
+                for line in parts[1].splitlines():
+                    if ":" in line:
+                        k, v = line.split(":", 1)
+                        meta[k.strip().lower()] = v.strip()
+        items.append({
+            "file": f"mindmaps/{md_file.name}",
+            "github_edit": f"https://github.com{md_file.name}",
+            **meta
+        })
+    Path("manifest.json").write_text(json.dumps(items, indent=2, ensure_ascii=False), encoding="utf-8")
+    build_manifest()
 if __name__ == "__main__":
     main()
 
