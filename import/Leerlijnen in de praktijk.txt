@@ -1,0 +1,13 @@
+Programma van Eisen
+	Flexibiteit
+	Aansluiting op bestaande Tooling
+	Standaarden
+		Vdex
+		LOM
+		RDF
+		ORE
+		IMS packaging
+		Rubrics
+	Informatiemodel
+		Entiteiten
+		Relaties

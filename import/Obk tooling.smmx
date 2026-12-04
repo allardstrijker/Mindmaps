@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><simplemind-mindmaps doc-version="3" generator="SimpleMindAndroid" gen-version="1.7.5">
+<mindmap>
+<meta>
+<guid guid="F437F51593D0F4EC2AE35A43CF7758C6"/>
+<title text="Obk tooling"/>
+<page>
+<visual-area x="-615.76575" y="-422.715" width="1198.6355" height="841.19104"/>
+</page>
+<style key="system.bright-palette"/>
+<auto-numbering style="disabled"/>
+<scrollstate zoom="63" x="-136.0" y="-356.0"/>
+<selection type="node" id="22"/>
+<main-centraltheme id="0"/>
+</meta>
+<topics>
+<topic id="0" parent="-1" x="0.0" y="0.0" palette="1" colorinfo="1" icon="" text="Obk tooling"/>
+<topic id="1" parent="0" x="101.805214" y="58.777267" palette="2" colorinfo="2" icon="" text="Vergelijken niveaus"/>
+<topic id="2" parent="1" x="188.60532" y="108.89133" icon="" text="Havo vwo"/>
+<topic id="3" parent="1" x="243.81152" y="46.353336" icon="" text="Vmbo"/>
+<topic id="4" parent="1" x="130.78069" y="166.91519" icon="" text="Vmbo havo"/>
+<topic id="5" parent="0" x="-99.2926" y="-57.32661" palette="7" colorinfo="7" icon="" text="Koppelingen"/>
+<topic id="6" parent="5" x="-184.43124" y="-106.481445" icon="" text="Eindtermen"/>
+<topic id="7" parent="5" x="-235.34642" y="-45.423492" icon="" text="Kerndoelen"/>
+<topic id="8" parent="5" x="-128.26086" y="-165.43767" icon="" text="Refentiekader"/>
+<topic id="9" parent="5" x="-268.89197" y="-155.24489" icon="" text="Niveaus"/>
+<topic id="10" parent="5" x="-321.23355" y="-96.46085" icon="" text="Inhouden"/>
+<topic id="11" parent="10" x="-443.4115" y="-118.004166" icon="" text="Vaksubkernen"/>
+<topic id="12" parent="11" x="-568.3391" y="-140.03233" icon="" text="Vakkernen"/>
+<topic id="13" parent="5" x="-197.01663" y="-226.58965" icon="" text="Doelen"/>
+<topic id="14" parent="0" x="-96.27114" y="55.582176" palette="2" colorinfo="2" icon="" text="Revisies"/>
+<topic id="15" parent="14" x="-181.55475" y="104.820694" icon="" text="Collegiale consultatie"/>
+<topic id="16" parent="14" x="-219.16235" y="33.913162" icon="" text="Expertmeeting"/>
+<topic id="17" parent="14" x="-164.17195" y="173.18982" icon="" text="Validatie op papier"/>
+<topic id="18" parent="14" x="-387.32947" y="55.582222" icon="" text="Edustandaard afstemming"/>
+<topic id="19" parent="14" x="-145.93472" y="240.92911" icon="" text="Gebruikerservaringen"/>
+<topic id="20" parent="14" x="-331.4267" y="141.17181" icon="" text="Obk werkgroep"/>
+<topic id="21" parent="0" x="98.6473" y="-56.95405" palette="2" colorinfo="2" icon="" text="Referenties"/>
+<topic id="22" parent="21" x="212.69775" y="-111.84893" icon="" text="Examenprogramma"/>
+<topic id="23" parent="21" x="212.94426" y="-36.800423" icon="" text="Syllabi"/>
+<topic id="24" parent="21" x="166.648" y="-174.73471" icon="" text="Handreikingen"/>
+<topic id="25" parent="21" x="330.70563" y="-56.95405" icon="" text="Wetgeving"/>
+<topic id="26" parent="21" x="301.57336" y="-151.58003" icon="" text="Toelichting"/>
+<topic id="27" parent="0" x="-4.5547267E-6" y="-104.2" palette="2" colorinfo="2" icon="" text="Overzichten"/>
+<topic id="28" parent="27" x="12.366359" y="-174.33313" icon="" text="Samenhang"/>
+<topic id="29" parent="27" x="-2.7579454E-6" y="-254.875" icon="" text="Vakkernen"/>
+<topic id="30" parent="27" x="128.90257" y="-257.82013" icon="" text="Kern keuze"/>
+<topic id="31" parent="27" x="-107.88955" y="-291.07022" icon="" text="Leerlijnen"/>
+<topic id="32" parent="27" x="-1.803955E-6" y="-334.875" icon="" text="Vergelijken vakken"/>
+<topic id="33" parent="32" x="-4.800808E-6" y="-403.435" icon="" text="Wiskunde abcd"/>
+<topic id="34" parent="27" x="180.81715" y="-319.68954" icon="" text="Vergelijken sectoren"/>
+<topic id="35" parent="27" x="-158.1068" y="-378.04907" icon="" text="Overzicht per vakkern"/>
+<topic id="36" parent="0" x="-9.0939455" y="103.94453" palette="3" colorinfo="3" icon="" text="Reviseren"/>
+<topic id="37" parent="36" x="-15.264694" y="174.4766" icon="" text="Bewerken"/>
+<topic id="38" parent="37" x="-15.264699" y="283.0366" icon="" text="Context specifieke synoniemen"/>
+<topic id="39" parent="36" x="81.34547" y="233.10538" icon="" text="Toevoegen"/>
+<topic id="40" parent="36" x="-30.95301" y="353.79504" icon="" text="Verwijderen"/>
+<topic id="41" parent="36" x="98.232025" y="334.10577" icon="" text="Kopieren"/>
+<topic id="42" parent="41" x="128.58412" y="399.19604" icon="" text="Hergebruiken"/>
+<topic id="43" parent="36" x="-202.5776" y="334.52945" icon="" text="Uitgangspunt bestaand"/>
+<topic id="44" parent="0" x="288.7178" y="166.6913" palette="4" colorinfo="4" icon="" text="Beproeven"/>
+<topic id="45" parent="44" x="385.33188" y="222.47147" icon="" text="In relatie met andere\Npartijen tonen"/>
+<topic id="46" parent="45" x="473.06857" y="273.12628" icon="" text="Cve"/>
+<topic id="47" parent="45" x="518.5554" y="210.81592" icon="" text="Mbo"/>
+<topic id="48" parent="44" x="414.91138" y="144.43997" icon="" text="Koppelingen"/>
+<topic id="49" parent="48" x="535.9431" y="123.098816" icon="" text="Relevantie"/>
+<topic id="50" parent="48" x="469.4229" y="66.58944" icon="" text="Gebruik"/>
+</topics>
+<relations/>
+</mindmap>
+</simplemind-mindmaps>

@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><simplemind-mindmaps doc-version="3" generator="SimpleMindAndroid" gen-version="1.7.5">
+<mindmap>
+<meta>
+<guid guid="87D4540BBDFBE5A5196B655908419F1E"/>
+<title text="Bloom"/>
+<page>
+<visual-area x="12.390289" y="-128.595" width="284.86826" height="251.19"/>
+</page>
+<style key="system.soft-palette"/>
+<auto-numbering style="disabled"/>
+<scrollstate zoom="100" x="-246.0" y="-277.0"/>
+<selection type="node" id="0"/>
+<main-centraltheme id="0"/>
+</meta>
+<topics>
+<topic id="0" parent="-1" x="162.73334" y="-3.0" palette="1" colorinfo="1" icon="" text="Bloom"/>
+<topic id="1" parent="0" x="252.92593" y="49.072716" palette="2" colorinfo="2" icon="" text="Kennis"/>
+<topic id="2" parent="0" x="72.37984" y="-55.16562" palette="3" colorinfo="3" icon="" text="Inzicht"/>
+<topic id="3" parent="0" x="68.52196" y="51.39297" palette="4" colorinfo="4" icon="" text="Toepassing"/>
+<topic id="4" parent="0" x="254.12688" y="-55.766087" palette="5" colorinfo="5" icon="" text="Analyse"/>
+<topic id="5" parent="0" x="162.73334" y="101.200005" palette="6" colorinfo="6" icon="" text="Synthese"/>
+<topic id="6" parent="0" x="162.73334" y="-107.2" palette="7" colorinfo="7" icon="" text="Evaluatie"/>
+</topics>
+<relations/>
+</mindmap>
+</simplemind-mindmaps>

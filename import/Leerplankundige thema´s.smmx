@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><simplemind-mindmaps doc-version="3" generator="SimpleMindAndroid" gen-version="1.7.5">
+<mindmap>
+<meta>
+<guid guid="4C27DBB0A28DF0D3791C8FA45E538CB1"/>
+<title text="Leerplankundige thema´s"/>
+<page>
+<visual-area x="-669.24695" y="-439.13278" width="1871.3973" height="1816.9926"/>
+</page>
+<style key="system.soft-palette"/>
+<auto-numbering style="disabled"/>
+<scrollstate zoom="100" x="148.0" y="-42.0"/>
+<selection type="node" id="70"/>
+<main-centraltheme id="0"/>
+</meta>
+<topics>
+<topic id="0" parent="-1" x="539.93835" y="561.5862" palette="1" colorinfo="1" icon="" text="Leerplankundige thema´s"/>
+<topic id="1" parent="0" x="642.67456" y="620.901" palette="2" colorinfo="2" icon="" collapsed="true" text="Curriculum"/>
+<topic id="2" parent="1" x="729.5357" y="671.05035" icon="" text="Curriculumtheorie"/>
+<topic id="3" parent="1" x="779.17395" y="608.9589" icon="" text="Beleid (visie)"/>
+<topic id="4" parent="1" x="702.94434" y="750.14996" icon="" text="Schoolbeleid\N(mesoniveau)"/>
+<topic id="5" parent="1" x="856.9131" y="720.8022" icon="" text="Landelijk beleid\N(macroniveau)"/>
+<topic id="6" parent="1" x="891.7862" y="642.69556" icon="" text="Taalbeleid"/>
+<topic id="7" parent="1" x="875.0239" y="558.6433" icon="" text="Rekenbeleid"/>
+<topic id="8" parent="1" x="760.63617" y="825.2167" icon="" text="Vakwerkplan"/>
+<topic id="9" parent="1" x="899.0375" y="800.4084" icon="" text="Internationaal"/>
+<topic id="10" parent="0" x="420.9443" y="492.88495" palette="3" colorinfo="3" icon="" collapsed="true" text="Curriculummonitoring-\Nevaluatie"/>
+<topic id="11" parent="10" x="317.0877" y="432.9233" icon="" text="Onderzoek / evaluatie"/>
+<topic id="12" parent="0" x="440.80197" y="618.82263" palette="4" colorinfo="4" icon="" collapsed="true" text="Doelen"/>
+<topic id="13" parent="12" x="359.99606" y="665.47595" icon="" text="Eindtermen"/>
+<topic id="14" parent="12" x="328.16852" y="598.96234" icon="" text="Kerndoelen"/>
+<topic id="15" parent="12" x="411.8693" y="726.80084" icon="" text="Kennisbasis"/>
+<topic id="16" parent="12" x="272.22003" y="716.15344" icon="" text="Tussendoelen"/>
+<topic id="17" parent="12" x="211.66727" y="638.8693" icon="" text="Referentiekader"/>
+<topic id="18" parent="12" x="343.0243" y="788.1785" icon="" text="referentieniveaus"/>
+<topic id="19" parent="0" x="658.5871" y="493.0843" palette="5" colorinfo="5" icon="" collapsed="true" text="Doorlopende leerlijnen\Nen samenhang"/>
+<topic id="20" parent="19" x="762.2258" y="433.24844" icon="" text="Doorlopende leerlijnen"/>
+<topic id="21" parent="19" x="692.2412" y="367.4854" icon="" collapsed="true" text="Aansluiting\N(aansluitingsproblematiek)"/>
+<topic id="22" parent="21" x="714.5743" y="284.1373" icon="" text="Aansluiting vve-po\N(doorstroom vve-po)"/>
+<topic id="23" parent="21" x="649.20514" y="206.87254" icon="" text="Aansluiting po-vo\N(doorstroom po-vo)"/>
+<topic id="24" parent="21" x="836.16516" y="223.56146" icon="" text="Aansluiting ob-bb\N(doorstroom ob-bb)"/>
+<topic id="25" parent="21" x="755.99347" y="129.55876" icon="" text="Aansluiting vmbo-mbo\N(doorstroom vmbo-mbo)"/>
+<topic id="26" parent="21" x="556.2633" y="131.96466" icon="" text="Aansluiting vo-ho\N(doorstroom vo-ho)"/>
+<topic id="27" parent="21" x="936.88385" y="162.20586" icon="" text="Aansluiting vmbo-havo"/>
+<topic id="28" parent="21" x="609.91394" y="60.235718" icon="" text="Aansluiting havo-vwo"/>
+<topic id="29" parent="19" x="857.1044" y="475.71628" icon="" text="Leerlijn"/>
+<topic id="30" parent="19" x="881.27264" y="389.2443" icon="" text="Samenhang"/>
+<topic id="31" parent="19" x="990.1454" y="493.0843" icon="" text="Vakkenintegratie"/>
+<topic id="32" parent="19" x="912.86664" y="315.03583" icon="" text="Buitenschools leren"/>
+<topic id="33" parent="32" x="1106.2238" y="298.11926" icon="" text="(binnen- en buitenschools\Nleren, brede school)"/>
+<topic id="34" parent="0" x="539.93835" y="665.78613" palette="6" colorinfo="6" icon="" collapsed="true" text="Leraren"/>
+<topic id="35" parent="34" x="539.93835" y="776.4612" icon="" text="Professionalisering"/>
+<topic id="36" parent="35" x="539.93835" y="861.02124" icon="" text="(scholing,\Nnacholing,\Nopleiden)"/>
+<topic id="37" parent="0" x="539.93835" y="417.38617" palette="7" colorinfo="7" icon="" collapsed="true" text="Leermiddelen en ICT"/>
+<topic id="38" parent="37" x="501.7824" y="351.29816" icon="" text="Leermiddelen"/>
+<topic id="39" parent="37" x="539.93835" y="286.71118" icon="" text="Methode"/>
+<topic id="40" parent="39" x="490.05536" y="227.26295" icon="" text="(lesmethode)"/>
+<topic id="41" parent="37" x="401.6888" y="177.93097" icon="" text="Leerlingenmateriaal"/>
+<topic id="42" parent="41" x="360.37122" y="106.36678" icon="" text="(leerlingenboek,\Nwerkboek)"/>
+<topic id="43" parent="37" x="504.1329" y="8.128204" icon="" text="Docentenhandleiding"/>
+<topic id="44" parent="37" x="768.131" y="22.144897" icon="" text="leraarmateriaal"/>
+<topic id="45" parent="37" x="311.88873" y="22.39267" icon="" text="Lespakket"/>
+<topic id="46" parent="37" x="659.02484" y="-27.050629" icon="" text="Exemplarisch\Nlesmateriaal"/>
+<topic id="47" parent="46" x="679.1862" y="-102.29382" icon="" text="(lesvoorbeeld)"/>
+<topic id="48" parent="37" x="883.65674" y="73.667725" icon="" text="Leermiddelen arrangeren"/>
+<topic id="49" parent="37" x="417.8457" y="-38.269623" icon="" text="ICT"/>
+<topic id="50" parent="37" x="196.3555" y="73.803314" icon="" text="Planningsinstrument"/>
+<topic id="51" parent="37" x="494.71832" y="-99.480835" icon="" text="Gebruik van\N(ict-)hulpmiddelen"/>
+<topic id="52" parent="37" x="808.11694" y="-47.112823" icon="" text="Mediawijsheid"/>
+<topic id="53" parent="37" x="271.6806" y="-47.249817" icon="" text="Digitale geletterdheid"/>
+<topic id="54" parent="37" x="345.39478" y="-117.1178" icon="" text="digitale\Nbeelden\Ngebruiken"/>
+<topic id="55" parent="0" x="325.56378" y="568.6943" palette="2" colorinfo="2" icon="" collapsed="true" text="Omgaan met\Nverschillen\N(diversiteit)"/>
+<topic id="56" parent="55" x="74.50395" y="520.8657" icon="" text="Hoogbegaafdheid"/>
+<topic id="57" parent="56" x="-73.46921" y="507.91962" icon="" text="(excellentie)"/>
+<topic id="58" parent="55" x="122.69077" y="585.92883" icon="" text="Olympiaden"/>
+<topic id="59" parent="55" x="150.77097" y="466.0619" icon="" text="Compacten"/>
+<topic id="60" parent="55" x="103.44458" y="405.57495" icon="" text="Verrijken"/>
+<topic id="61" parent="55" x="21.822205" y="457.99048" icon="" text="Verdiepen"/>
+<topic id="62" parent="55" x="43.299713" y="643.96576" icon="" text="Talentontwikkeling"/>
+<topic id="63" parent="55" x="-64.50787" y="587.0758" icon="" text="Differentiatie (maatwerk)"/>
+<topic id="64" parent="55" x="45.772675" y="347.903" icon="" text="Passend onderwijs"/>
+<topic id="65" parent="55" x="11.813812" y="719.92523" icon="" text="Leerlingkenmerken"/>
+<topic id="66" parent="55" x="-57.128235" y="399.60852" icon="" text="Leerstijlen"/>
+<topic id="67" parent="55" x="-116.32785" y="661.6802" icon="" text="Jongerencultuur"/>
+<topic id="68" parent="55" x="13.488541" y="273.61023" icon="" text="Jongens en meisjes"/>
+<topic id="69" parent="68" x="-37.39043" y="212.97496" icon="" text="(sekseverschillen)"/>
+<topic id="70" parent="0" x="734.0914" y="407.73914" palette="3" colorinfo="3" icon="" collapsed="true" text="Toetsen &amp; Examens"/>
+<topic id="71" parent="70" x="267.53372" y="289.1815" icon="" text="Examens"/>
+<topic id="72" parent="70" x="209.85838" y="231.5061" icon="" text="Examenprogramma"/>
+<topic id="73" parent="70" x="214.44373" y="153.62764" icon="" text="Vernieuwing\Nexamenprogramma"/>
+<topic id="74" parent="70" x="58.769318" y="123.59012" icon="" text="Centraal examen"/>
+<topic id="75" parent="70" x="-134.46695" y="348.73898" icon="" text="Examensyllabus"/>
+<topic id="76" parent="70" x="98.54208" y="22.336853" icon="" text="Toetswijzer"/>
+<topic id="77" parent="76" x="49.623035" y="-47.52681" icon="" text="(toetswijzer rekenen,\Ntoetswijzer Nederlands)"/>
+<topic id="78" parent="70" x="-160.47269" y="262.7683" icon="" text="Schoolexamen"/>
+<topic id="79" parent="70" x="-111.68088" y="144.13615" icon="" text="Kwaliteitsborging\Nschoolexamens"/>
+<topic id="80" parent="70" x="-13.846497" y="62.658203" icon="" text="PTA"/>
+<topic id="81" parent="80" x="-134.54681" y="41.375443" icon="" text="(plan van toetsing\Nen afsluiting)"/>
+<topic id="82" parent="70" x="204.9376" y="-107.14502" icon="" text="Handreiking"/>
+<topic id="83" parent="70" x="-230.88165" y="199.23055" icon="" text="Staatsexamen"/>
+<topic id="84" parent="70" x="234.84824" y="-174.39783" icon="" text="Toetsen"/>
+<topic id="85" parent="70" x="-310.56018" y="292.95166" icon="" text="Centrale eindtoets\Nbasisonderwijs"/>
+<topic id="86" parent="85" x="-490.0053" y="277.2522" icon="" text="(eindtoets po, citotoets)"/>
+<topic id="87" parent="70" x="48.99594" y="-132.9364" icon="" text="Toetswijzer"/>
+<topic id="88" parent="87" x="7.484001" y="-204.83722" icon="" text="(Nederlands po, rekenen/wiskunde po,\Noriëntatie op jezelf en de wereld po)"/>
+<topic id="89" parent="70" x="327.09137" y="-221.93591" icon="" text="Formatieve toetsen"/>
+<topic id="90" parent="70" x="-107.91461" y="-86.267" icon="" text="Diagnostische\Ntussentijdse toets"/>
+<topic id="91" parent="70" x="-278.31757" y="128.38812" icon="" text="Toetsmateriaal"/>
+<topic id="92" parent="91" x="-386.16623" y="89.134384" icon="" text="(digitale toets)"/>
+<topic id="93" parent="70" x="163.51973" y="-261.7187" icon="" text="Toetsvoorbeeld"/>
+<topic id="94" parent="70" x="-211.03662" y="-28.062317" icon="" text="Meten  van resultaten"/>
+<topic id="95" parent="70" x="-387.90436" y="222.66588" icon="" text="Leerlingvolgsysteem"/>
+<topic id="96" parent="95" x="-569.40155" y="190.66296" icon="" text="(leerling- en\Nonderwijsvolgsysteem, lvs,\Nlovs)"/>
+<topic id="97" parent="70" x="-414.96698" y="348.7389" icon="" text="Entreetoets pabo"/>
+<topic id="98" parent="97" x="-590.3203" y="348.73883" icon="" text="(rekentoets, taaltoets"/>
+<topic id="99" parent="70" x="327.09137" y="-301.9359" icon="" text="Toelatingstoets pabo"/>
+<topic id="100" parent="99" x="327.09137" y="-378.49594" icon="" text="(Engels, aardrijkskunde,\Ngeschiedenis, natuur &amp; techniek)"/>
+<topic id="101" parent="70" x="83.18474" y="-321.38898" icon="" text="Landelijke eindtoets pabo"/>
+<topic id="102" parent="101" x="53.17038" y="-403.85278" icon="" text="(rekenen, Nederlandse taal,\NEngels en aardrijkskunde,\Ngeschiedenis, natuur &amp;techniek"/>
+<topic id="103" parent="0" x="413.44836" y="711.204" palette="4" colorinfo="4" icon="" collapsed="true" text="Vakvernieuwing &amp;\Nvakdidactiek"/>
+<topic id="104" parent="103" x="316.25217" y="949.022" icon="" text="Inhouden"/>
+<topic id="105" parent="103" x="200.27156" y="916.8553" icon="" text="Vaardigheden"/>
+<topic id="106" parent="103" x="359.44836" y="1014.379" icon="" text="Onderzoeken"/>
+<topic id="107" parent="106" x="359.44836" y="1082.9391" icon="" text="(onderzoeksvaardigheden)"/>
+<topic id="108" parent="103" x="221.00478" y="990.37195" icon="" text="Ontwerpen"/>
+<topic id="109" parent="108" x="155.03407" y="1045.7279" icon="" text="(ontwerpvaardigheden)"/>
+<topic id="110" parent="103" x="53.738068" y="956.11884" icon="" text="Praktische vaardigheden"/>
+<topic id="111" parent="103" x="215.99635" y="1122.6702" icon="" text="Informatievaardigheden"/>
+<topic id="112" parent="103" x="383.88184" y="1153.4805" icon="" text="21st century skills"/>
+<topic id="113" parent="103" x="242.16734" y="1196.4309" icon="" text="Vakdidactiek"/>
+<topic id="114" parent="113" x="217.95961" y="1262.941" icon="" text="(didactiek, aanpak)"/>
+<topic id="115" parent="103" x="32.35083" y="1103.2401" icon="" text="Competentiegericht\Nonderwijs"/>
+<topic id="116" parent="103" x="390.8545" y="1233.1782" icon="" text="Opbrengstgericht werken"/>
+<topic id="117" parent="103" x="-34.415375" y="1017.5587" icon="" text="taakgericht onderwijs"/>
+<topic id="118" parent="103" x="81.19357" y="1205.8151" icon="" text="Betekenisvol leren"/>
+<topic id="119" parent="103" x="359.44833" y="1314.379" icon="" text="Samenhangend leren"/>
+<topic id="120" parent="103" x="-56.81726" y="1165.6763" icon="" text="Directe instructie"/>
+<topic id="121" parent="103" x="101.693634" y="1320.6482" icon="" text="Onderzoekend en\Nontwerpend leren"/>
+<topic id="122" parent="103" x="229.66023" y="1358.5797" icon="" text="RTTI"/>
+<topic id="123" parent="103" x="-131.78625" y="1103.2705" icon="" text="OBIT-model"/>
+</topics>
+<relations/>
+</mindmap>
+</simplemind-mindmaps>

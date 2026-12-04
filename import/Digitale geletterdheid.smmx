@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><simplemind-mindmaps doc-version="3" generator="SimpleMindAndroid" gen-version="1.7.5">
+<mindmap>
+<meta>
+<guid guid="123055E628AA33A17256A441"/>
+<title text="Digitale geletterdheid"/>
+<page>
+<visual-area x="223.5619" y="308.59686" width="485.42065" height="250.42358"/>
+</page>
+<style key="system.bright-palette"/>
+<auto-numbering style="disabled"/>
+<scrollstate zoom="91" x="132.0" y="14.0"/>
+<selection type="node" id="3"/>
+<main-centraltheme id="0"/>
+</meta>
+<topics>
+<topic id="0" parent="-1" x="485.54034" y="436.7649" palette="1" colorinfo="1" icon="" text="Digitale geletterdheid">
+<note>- basiskennis ICT : basisbegrippen en functies van computers en computernetwerken ('knoppenkennis') en computational thinking (denkprocessen waarbij probleemformulering, gegevensorganisatie, -analyse en -representatie worden gebruikt voor het oplossen van problemen met behulp van ICT technieken en gereedschappen)
+- mediawijsheid: kennis, vaardigheden en mentaliteit die nodig zijn om bewust, kritisch en actief om te gaan met media.
+- informatievaardigheden: het kunnen signaleren en analyseren van een informatiebehoefte en op basis hiervan het kunnen zoeken, selecteren, verwerken en gebruiken van relevante informatie.</note>
+</topic>
+<topic id="1" parent="0" x="642.8508" y="498.35138" palette="2" colorinfo="2" icon="" text="Mediawijsheid"/>
+<topic id="2" parent="0" x="508.15167" y="329.99185" palette="3" colorinfo="3" icon="" text="Informatievaardigheden"/>
+<topic id="3" parent="0" x="292.19357" y="509.12543" palette="4" colorinfo="4" icon="" text="Basiskennis\NICT\NComputational\Nthinking"/>
+</topics>
+<relations/>
+</mindmap>
+</simplemind-mindmaps>

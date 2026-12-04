@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><simplemind-mindmaps doc-version="3" generator="SimpleMindAndroid" gen-version="1.7.5">
+<mindmap>
+<meta>
+<guid guid="Werkvormen SLO"/>
+<title text="Werkvormen SLO"/>
+<page>
+<visual-area x="-423.31186" y="-622.4473" width="903.912" height="996.6023"/>
+</page>
+<style key="system.soft-palette"/>
+<auto-numbering style="disabled"/>
+<scrollstate zoom="100" x="-511.0" y="-644.0"/>
+<selection type="node" id="0"/>
+<main-centraltheme id="0"/>
+</meta>
+<topics>
+<topic id="0" parent="-1" x="0.0" y="0.0" palette="1" colorinfo="1" icon="" text="Werkvormen SLO"/>
+<topic id="1" parent="0" x="99.90688" y="57.681267" palette="2" colorinfo="2" icon="" text="Opdracht"/>
+<topic id="2" parent="1" x="183.5283" y="105.96011" icon="" text="Casestudies"/>
+<topic id="3" parent="1" x="216.1477" y="37.184887" icon="" text="Zelfstudie"/>
+<topic id="4" parent="1" x="128.87036" y="165.77441" icon="" text="Huiswerkopdracht"/>
+<topic id="5" parent="1" x="315.8069" y="95.750275" icon="" text="Practicum"/>
+<topic id="6" parent="1" x="197.83484" y="227.29749" icon="" text="Klassikale taak"/>
+<topic id="7" parent="0" x="-100.01712" y="-57.74491" palette="3" colorinfo="3" icon="" text="Spelvorm"/>
+<topic id="8" parent="7" x="-182.88773" y="-105.5903" icon="" text="Rollenspel"/>
+<topic id="9" parent="7" x="-225.9426" y="-35.5409" icon="" text="Simulatiespel"/>
+<topic id="10" parent="7" x="-128.9655" y="-165.78177" icon="" text="Toneelspel"/>
+<topic id="11" parent="7" x="-270.42807" y="-156.13177" icon="" text="Creatief spel"/>
+<topic id="12" parent="0" x="-104.75938" y="60.48286" palette="4" colorinfo="4" icon="" text="Samenwerkingsvorm"/>
+<topic id="13" parent="12" x="-193.07504" y="111.47194" icon="" text="Groepswerk"/>
+<topic id="14" parent="12" x="-274.3177" y="60.482887" icon="" text="Tweetallen"/>
+<topic id="15" parent="12" x="-133.74664" y="168.66478" icon="" text="Gevalsmethode"/>
+<topic id="16" parent="12" x="-279.9126" y="161.60764" icon="" text="Hoekenwerk"/>
+<topic id="17" parent="12" x="-202.91704" y="230.4969" icon="" text="Contractwerk"/>
+<topic id="18" parent="12" x="-371.8852" y="107.58438" icon="" text="Projectwerk"/>
+<topic id="19" parent="0" x="102.874275" y="-59.394493" palette="5" colorinfo="5" icon="" text="Gespreksvorm"/>
+<topic id="20" parent="19" x="191.47136" y="-110.54604" icon="" text="(groeps)discussie"/>
+<topic id="21" parent="19" x="282.43262" y="-59.394493" icon="" text="Onderwijsleergesprek"/>
+<topic id="22" parent="19" x="159.681" y="-181.2169" icon="" text="Klassengesprek"/>
+<topic id="23" parent="19" x="309.1651" y="-155.58951" icon="" text="Leergesprek"/>
+<topic id="24" parent="19" x="336.94897" y="3.3256035" icon="" text="Discussie"/>
+<topic id="25" parent="19" x="210.551" y="-245.89606" icon="" text="Debat"/>
+<topic id="26" parent="19" x="422.67343" y="-115.78372" icon="" text="Tweegesprek\Nleraar leerling"/>
+<topic id="27" parent="19" x="352.2143" y="-233.98425" icon="" text="Tweegesprek\Nleerling leerling"/>
+<topic id="28" parent="0" x="11.668533" y="-133.37167" palette="6" colorinfo="6" icon="" text="Individualiserende\Nwerkvorm"/>
+<topic id="29" parent="28" x="20.065125" y="-229.34496" icon="" text="(begeleid)\Nzelfstandig\Nleren"/>
+<topic id="30" parent="28" x="-99.40824" y="-265.74786" icon="" text="Zelfstudiepakket"/>
+<topic id="31" parent="28" x="119.93924" y="-287.9982" icon="" text="Excursie"/>
+<topic id="32" parent="28" x="-4.0486126" y="-313.0199" icon="" text="Veldwerk"/>
+<topic id="33" parent="28" x="53.489647" y="-370.55078" icon="" text="Praktijkleren"/>
+<topic id="34" parent="28" x="-136.75526" y="-345.34293" icon="" text="Zelfverantwoordelijk\Nleren"/>
+<topic id="35" parent="28" x="187.1182" y="-342.4644" icon="" text="Zelfstandig werken"/>
+<topic id="36" parent="28" x="11.6685915" y="-433.5467" icon="" text="Ontdekkend leren"/>
+<topic id="37" parent="28" x="175.07062" y="-416.39224" icon="" text="Ontwerpend leren"/>
+<topic id="38" parent="28" x="-188.87416" y="-419.77646" icon="" text="Werkplekkenstructuur"/>
+<topic id="39" parent="28" x="105.28187" y="-482.7412" icon="" text="Drill&amp;practice"/>
+<topic id="40" parent="28" x="-81.95075" y="-482.7638" icon="" text="Blended learning"/>
+<topic id="41" parent="28" x="11.668612" y="-533.54675" icon="" text="Concept/context"/>
+<topic id="42" parent="28" x="257.9944" y="-485.16135" icon="" text="Onderzoek doen"/>
+<topic id="43" parent="28" x="-234.31807" y="-484.6771" icon="" text="Interview"/>
+<topic id="44" parent="28" x="366.12878" y="-430.79907" icon="" text="Probleemgestuurd leren"/>
+<topic id="45" parent="28" x="-188.34491" y="-562.3021" icon="" text="Stage/buitenschools\Nleren"/>
+<topic id="46" parent="28" x="93.09564" y="-595.1673" icon="" text="Practische\Nsectororientatie"/>
+<topic id="47" parent="28" x="255.0948" y="-554.99817" icon="" text="Onderzoekend leren"/>
+<topic id="48" parent="0" x="-5.428955E-6" y="124.200005" palette="7" colorinfo="7" icon="" text="Instructievorm"/>
+<topic id="49" parent="48" x="-1.6943373E-5" y="194.875" icon="" text="Presenteren"/>
+<topic id="50" parent="48" x="-2.9977025E-5" y="274.875" icon="" text="Demonstreren"/>
+<topic id="51" parent="48" x="-107.876686" y="311.04788" icon="" text="Doceren"/>
+<topic id="52" parent="48" x="107.91282" y="311.11057" icon="" text="Vertellen"/>
+<topic id="53" parent="48" x="-4.301068E-5" y="354.875" icon="" text="Begeleiden"/>
+</topics>
+<relations/>
+</mindmap>
+</simplemind-mindmaps>

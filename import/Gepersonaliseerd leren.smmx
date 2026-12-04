@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><simplemind-mindmaps doc-version="3" generator="SimpleMindAndroid" gen-version="1.8.3">
+<mindmap>
+<meta>
+<guid guid="A9D706E76592770177647AA5E0CBE4E9"/>
+<title text="Gepersonaliseerd leren"/>
+<page>
+<visual-area x="226.62549" y="327.0781" width="918.6072" height="410.7856"/>
+</page>
+<style key="system.soft-palette"/>
+<auto-numbering style="disabled"/>
+<scrollstate zoom="91" x="384.0" y="323.0"/>
+<selection type="node" explicit="false" id="0"/>
+<main-centraltheme id="0"/>
+</meta>
+<topics>
+<topic id="0" parent="-1" x="516.62" y="513.1725" palette="1" colorinfo="1" icon="" text="Gepersonaliseerd leren"/>
+<topic id="1" parent="0" x="623.2584" y="574.74023" palette="2" colorinfo="2" icon="" text="Gepersonaliseerd leren">
+<note>refereert in een onderwijscontext naar het creëren van optimale
+leerprocessen die aansluiten op de persoonlijke kwaliteiten en individuele behoeften van
+leerlingen. Leerlingen werken op eigen wijze en in eigen tempo aan leerdoelen, passend
+bij hun eigen niveau en talenten. Per vak, leerdoel, leerinhoud of onderdeel krijgt de
+leerling afhankelijk van de eigen prestaties en voorkeuren een aangepast programma.
+De leerling levert daarbij zelf een actieve bijdrage aan het (her)ontwerpen van zijn
+persoonlijke curriculum, waarbij de leraar een ondersteunde rol vervult door middel van
+effectieve feedback en door het faciliteren van rijke leersituaties.</note>
+</topic>
+<topic id="2" parent="0" x="411.15076" y="452.2798" palette="3" colorinfo="3" icon="" text="onderwijscontext"/>
+<topic id="3" parent="0" x="414.69147" y="572.02094" palette="4" colorinfo="4" icon="" text="Feedback"/>
+<topic id="4" parent="0" x="617.63684" y="454.85037" palette="5" colorinfo="5" icon="" text="Leerdoel"/>
+<topic id="5" parent="0" x="708.0666" y="513.1725" palette="6" colorinfo="6" icon="" text="Niveau"/>
+<topic id="6" parent="0" x="296.2984" y="513.1725" palette="7" colorinfo="7" icon="" text="Leerprocessen"/>
+<topic id="7" parent="0" x="516.62" y="408.95764" palette="2" colorinfo="2" icon="" text="Tempo"/>
+<topic id="8" parent="0" x="516.62" y="637.3873" palette="3" colorinfo="3" icon="" text="Leersituaties"/>
+<topic id="9" parent="0" x="709.8173" y="401.62994" palette="4" colorinfo="4" icon="" text="Persoonlijk curriculum"/>
+<topic id="10" parent="0" x="611.73883" y="348.42184" palette="5" colorinfo="5" icon="" text="Prestaties"/>
+<topic id="11" parent="0" x="421.58685" y="348.5703" palette="6" colorinfo="6" icon="" text="Talenten"/>
+<topic id="12" parent="0" x="328.52612" y="621.76855" palette="7" colorinfo="7" icon="" text="Voorkeur"/>
+<topic id="13" parent="0" x="883.01495" y="545.2279" palette="2" colorinfo="2" icon="" text="De feedback door de docent (en\Nwellicht &quot;een systeem"/>
+<topic id="14" parent="13" x="1090.8105" y="563.40765" icon="" text="Narcis 2014"/>
+<topic id="15" parent="13" x="973.1625" y="608.3499" icon="" text="Corbalan"/>
+<topic id="16" parent="13" x="1000.8147" y="490.297" icon="" text="Rekentuin"/>
+<topic id="17" parent="0" x="755.4511" y="651.0617" palette="3" colorinfo="3" icon="" text="Het krijgen van een\Nonderwijsprogramma op basis van\Neigen prestaties en voorkeuren"/>
+<topic id="18" parent="17" x="871.9066" y="718.2973" icon="" text="Rekentuin"/>
+</topics>
+<relations/>
+</mindmap>
+</simplemind-mindmaps>

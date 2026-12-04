@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><simplemind-mindmaps doc-version="3" generator="SimpleMindAndroid" gen-version="1.7.5">
+<mindmap>
+<meta>
+<guid guid="A36419C0C2685BD565D957BBBC92967E"/>
+<title text="Kenniskringen"/>
+<page>
+<visual-area x="123.05321" y="175.88333" width="907.67773" height="564.84204"/>
+</page>
+<style key="system.soft-palette"/>
+<auto-numbering style="disabled"/>
+<scrollstate zoom="100" x="-63.0" y="110.0"/>
+<selection type="node" id="6"/>
+<main-centraltheme id="0"/>
+</meta>
+<topics>
+<topic id="0" parent="-1" x="435.0818" y="482.69586" palette="1" colorinfo="1" icon="" text="Kenniskringen"/>
+<topic id="1" parent="0" x="618.865" y="420.4538" palette="2" colorinfo="2" icon="" text="Curriculum en ICT"/>
+<topic id="2" parent="1" x="768.27734" y="275.02487" icon="" text="Onderzoek"/>
+<topic id="3" parent="2" x="907.87476" y="233.73538" icon="" text="Trendanalyse"/>
+<topic id="4" parent="1" x="800.41046" y="409.31116" icon="" text="Projecten"/>
+<topic id="5" parent="1" x="794.92535" y="342.76718" icon="" text="Vroeger leerbronnen\Nen omgevingen"/>
+<topic id="6" parent="1" x="785.38336" y="513.6268" icon="" text="Focus">
+<note>Trendanalyse Curriculum en ICT (literatuurstudie)
+In de trendanalyse komt een overzicht van technologie die nu beschikbaar is en in de nabije toekomst verwacht wordt als kansrijke? ondersteuning van het onderwijs. Daarbij is aandacht voor zowel ICT als onderwijsinhoudelijk onderwerp (denk aan mediawijsheid, digitale geletterdheid, informatievaardigheden) als voor ICT als hulpmiddel voor leraren en scholen bij het realiseren van het curriculum (denk aan maatwerk, monitoring/learning analytics en vakspecifieke ICT-toepassingen). Daarnaast wordt literatuur gezocht over het inzetten van ICT als instrument bij leerplanontwikkeling. Naast literatuuronderzoek biedt de trendanalyse zicht op wat SLO op deze vlakken gedaan heeft / mee bezig is en indien er verschillen zitten tussen de trends en hetgeen SLO op dit gebied doet worden er concrete aanbevelingen gedaan om deze verschillen te minimaliseren.
+Identificatie “veelbelovende ICT projecten”
+Ronde langs SLO-projecten waarbij voorbeeldmateriaal voor scholen ontwikkeld wordt, waarbij leden van de Kenniskring er mede voor zorgen dat er bij (in eerste instantie) 1 à 2 projecten optimaal gebruik gemaakt wordt van ICT (integratie van ICT, vakinhoud en didactiek). Doel: zichtbaarheid expertise Kenniskring, kennisontwikkeling Kenniskring &amp; SLO-collega’s, deskundigheidsbevordering SLO-collega’s en hun opdrachtgevers.
+Onderzoeksbijdrage aan lopende projecten
+Op verzoek van projectleiders van lopende projecten binnen SLO kan de kenniskring een bijdrage leveren aan projecten. Voorwaarde is dat dat het project een duidelijk link heeft met Curriculum en ICT en dat de bijdrage een onderzoeksmatige invalshoek heeft.
+</note>
+</topic>
+<topic id="7" parent="1" x="642.264" y="535.82587" icon="" text="Thema's (Speerpunten)"/>
+<topic id="8" parent="7" x="570.36304" y="599.57605" icon="" text="Big data"/>
+<topic id="9" parent="8" x="505.7434" y="659.14685" icon="" text="Linked data"/>
+<topic id="10" parent="7" x="707.8183" y="592.19324" icon="" text="Learning analytics"/>
+<topic id="11" parent="10" x="762.1936" y="657.9788" icon="" text="Gepersonaliseerd leren"/>
+<topic id="12" parent="10" x="918.4373" y="573.4681" icon="" text="Leerplankundige\Nimplementatie"/>
+<topic id="13" parent="10" x="939.6716" y="628.4767" icon="" text="Keuzes"/>
+<topic id="14" parent="10" x="618.7341" y="721.44543" icon="" text="Visie op"/>
+<topic id="15" parent="1" x="775.93335" y="195.16333" icon="" text="Inventarisatie"/>
+<topic id="16" parent="1" x="826.8404" y="457.75848" icon="" text="Kennisnet"/>
+<topic id="17" parent="16" x="966.8042" y="411.93222" icon="" text="Programmering">
+<note>Samenwerking</note>
+</topic>
+<topic id="18" parent="16" x="962.7417" y="470.87317" icon="" text="Samenwerking"/>
+<topic id="19" parent="0" x="228.66492" y="528.6774" palette="3" colorinfo="3" icon="" text="Professionalisering"/>
+<topic id="20" parent="0" x="208.68488" y="472.04773" palette="4" colorinfo="4" icon="" text="Internationalisering"/>
+<topic id="21" parent="0" x="284.0017" y="399.7163" palette="5" colorinfo="5" icon="" text="Toetsen en examinering"/>
+<topic id="22" parent="0" x="283.96686" y="605.22644" palette="6" colorinfo="6" icon="" text="Beroepsgerichte vakken"/>
+<topic id="23" parent="0" x="388.65436" y="655.4998" palette="7" colorinfo="7" icon="" text="Vakdidactiek"/>
+<topic id="24" parent="0" x="379.6893" y="331.5224" palette="2" colorinfo="2" icon="" text="Maatwerk"/>
+</topics>
+<relations/>
+</mindmap>
+</simplemind-mindmaps>

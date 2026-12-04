@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><simplemind-mindmaps doc-version="3" generator="SimpleMindAndroid" gen-version="1.7.5">
+<mindmap>
+<meta>
+<guid guid="A7113388E8E949EDF26B311EFF1DAADD"/>
+<title text="Kernprogramma en\N professionalisering"/>
+<page>
+<visual-area x="135.15558" y="197.35817" width="660.69073" height="716.8848"/>
+</page>
+<style key="system.bright-palette"/>
+<auto-numbering style="disabled"/>
+<scrollstate zoom="100" x="681.0" y="481.0"/>
+<selection type="node" id="23"/>
+<main-centraltheme id="0"/>
+</meta>
+<topics>
+<topic id="0" parent="-1" x="499.2253" y="489.10852" palette="1" colorinfo="1" icon="" text="Kernprogramma en\N professionalisering"/>
+<topic id="1" parent="0" x="430.7835" y="703.2893" palette="2" colorinfo="2" icon="" text="Kennismanagement"/>
+<topic id="2" parent="1" x="344.9551" y="755.9288" icon="" text="Kennis delen"/>
+<topic id="3" parent="2" x="333.29898" y="813.192" icon="" text="Document management ">
+<note>Kennis delen</note>
+</topic>
+<topic id="4" parent="0" x="348.4233" y="383.73" palette="4" colorinfo="4" icon="" text="Leermiddelen"/>
+<topic id="5" parent="4" x="280.42474" y="331.5703" icon="" text="Ontwikkeling"/>
+<topic id="6" parent="4" x="200.08224" y="431.01874" icon="" text="Verantwoording"/>
+<topic id="7" parent="0" x="328.1795" y="595.8276" palette="5" colorinfo="5" icon="" text="Begrippenkader"/>
+<topic id="8" parent="7" x="204.8807" y="618.927" icon="" text="Slo"/>
+<topic id="9" parent="7" x="251.03096" y="540.0143" icon="" text="Onderwijs"/>
+<topic id="10" parent="7" x="248.55624" y="670.0287" icon="" text="Ocw"/>
+<topic id="11" parent="0" x="615.10223" y="398.32874" palette="6" colorinfo="6" icon="" text="Inhouden"/>
+<topic id="12" parent="11" x="719.93805" y="344.9732" icon="" text="Kennis"/>
+<topic id="13" parent="11" x="700.5201" y="453.10358" icon="" text="Vaardigheden"/>
+<topic id="14" parent="11" x="720.6023" y="395.52963" icon="" text="Attitude"/>
+<topic id="15" parent="11" x="666.4674" y="522.77875" icon="" text="Competenties"/>
+<topic id="16" parent="0" x="510.9648" y="384.53796" palette="7" colorinfo="7" icon="" text="TPACK"/>
+<topic id="17" parent="16" x="501.49158" y="216.63817" icon="" text="Technology knowledge"/>
+<topic id="18" parent="16" x="421.7093" y="274.13828" icon="" text="Pedagogical knowledge"/>
+<topic id="19" parent="16" x="612.7489" y="288.75766" icon="" text="Content knowledge"/>
+<topic id="20" parent="0" x="712.21466" y="220.8607" palette="2" colorinfo="2" icon="" text="Professionalisering"/>
+<topic id="21" parent="0" x="338.73108" y="473.73114" palette="3" colorinfo="3" icon="" text="Toetsing"/>
+<topic id="22" parent="0" x="640.4403" y="577.4349" palette="2" colorinfo="2" icon="" text="Doelen"/>
+<topic id="23" parent="22" x="701.631" y="652.79285" icon="" text="Wettelijk kader"/>
+<topic id="24" parent="0" x="535.2078" y="607.20996" palette="3" colorinfo="3" icon="" text="Adaptief leren"/>
+<topic id="25" parent="24" x="573.67206" y="733.4569" icon="" text="Leerlijnen"/>
+<topic id="26" parent="25" x="611.365" y="794.0732" icon="" text="Beredeneerde opbouw"/>
+<topic id="27" parent="26" x="614.341" y="866.9402" icon="" text="Niveaus"/>
+<topic id="28" parent="25" x="434.9832" y="852.8923" icon="" text="Inhouden"/>
+<topic id="29" parent="25" x="521.023" y="894.963" icon="" text="Doelen"/>
+</topics>
+<relations>
+<relation source="23" target="11"/>
+</relations>
+</mindmap>
+</simplemind-mindmaps>

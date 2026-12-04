@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><simplemind-mindmaps doc-version="3" generator="SimpleMindAndroid" gen-version="1.7.5">
+<mindmap>
+<meta>
+<guid guid="VakkeninVaksecties"/>
+<title text="Vakken in Vaksecties"/>
+<page>
+<visual-area x="-546.35474" y="-685.0662" width="1107.3248" height="1369.8964"/>
+</page>
+<style key="system.soft-palette"/>
+<auto-numbering style="disabled"/>
+<scrollstate zoom="100" x="-561.0" y="-302.0"/>
+<selection type="node" id="0"/>
+<main-centraltheme id="0"/>
+</meta>
+<topics>
+<topic id="0" parent="-1" x="0.0" y="0.0" palette="1" colorinfo="1" icon="" text="Vakken in Vaksecties"/>
+<topic id="1" parent="0" x="106.20286" y="61.31625" palette="2" colorinfo="2" icon="" text="Beroepsgerichte vakken"/>
+<topic id="2" parent="1" x="193.21912" y="111.555115" icon="" text="Techniek"/>
+<topic id="3" parent="1" x="296.7612" y="61.31625" icon="" text="Zorg &amp; Welzijn"/>
+<topic id="4" parent="1" x="135.17676" y="169.44829" icon="" text="Economie"/>
+<topic id="5" parent="1" x="280.9799" y="162.22382" icon="" text="Landbouw"/>
+<topic id="6" parent="1" x="339.3262" y="-1.1489372" icon="" text="Intersectoraal"/>
+<topic id="7" parent="1" x="204.26875" y="231.17139" icon="" text="Educaties"/>
+<topic id="8" parent="0" x="-117.148384" y="-67.63565" palette="3" colorinfo="3" icon="" text="Bewegingsonderwijs\Nen Sport"/>
+<topic id="9" parent="8" x="-218.96323" y="-126.4185" icon="" text="Bewegen en sport"/>
+<topic id="10" parent="8" x="-306.2067" y="-67.63571" icon="" text="Bewegen, sport en\Nmaatschappij"/>
+<topic id="11" parent="8" x="-148.66302" y="-185.24991" icon="" text="Bewegingsonderwijs"/>
+<topic id="12" parent="8" x="-368.67508" y="-0.23937988" icon="" text="Lichamelijke opvoeding"/>
+<topic id="13" parent="8" x="-220.68588" y="-246.96793" icon="" text="Lichamelijke opvoeding 1"/>
+<topic id="14" parent="8" x="-415.0683" y="-120.16706" icon="" text="Lichamelijke opvoeding 2"/>
+<topic id="15" parent="0" x="-104.369774" y="60.257923" palette="4" colorinfo="4" icon="" text="Kunst &amp; Cultuur"/>
+<topic id="16" parent="15" x="-186.19823" y="107.50161" icon="" text="Ckv 2"/>
+<topic id="17" parent="15" x="-234.55234" y="48.868446" icon="" text="Ckv 3"/>
+<topic id="18" parent="17" x="-323.97748" y="90.568085" icon="" text="kunstzinnige oriëntatie"/>
+<topic id="19" parent="15" x="-133.35349" y="168.42654" icon="" text="Handvaardigheid"/>
+<topic id="20" parent="19" x="-151.42622" y="235.87485" icon="" text="beeldende vormgeving"/>
+<topic id="21" parent="19" x="-88.75841" y="290.95062" icon="" text="dans"/>
+<topic id="22" parent="19" x="-246.58163" y="281.65463" icon="" text="drama"/>
+<topic id="23" parent="19" x="-177.26785" y="332.31702" icon="" text="muziek"/>
+<topic id="24" parent="15" x="-296.88336" y="171.4057" icon="" text="Kunst algemeen"/>
+<topic id="25" parent="15" x="-392.0423" y="226.34575" icon="" text="Kunst en cultuur\N(leergebied)"/>
+<topic id="26" parent="15" x="-486.4281" y="60.25798" icon="" text="Kunstvakken 1"/>
+<topic id="27" parent="15" x="-445.42438" y="151.64326" icon="" text="Kunstvakken 2"/>
+<topic id="28" parent="15" x="-347.34476" y="303.2329" icon="" text="Tekenen"/>
+<topic id="29" parent="0" x="105.98511" y="-61.19053" palette="5" colorinfo="5" icon="" text="Mens en Maatschappij"/>
+<topic id="30" parent="29" x="195.9357" y="-113.12353" icon="" text="Aardrijkskunde"/>
+<topic id="31" parent="29" x="277.54346" y="-61.19053" icon="" text="Economie"/>
+<topic id="32" parent="29" x="134.9514" y="-169.2942" icon="" text="Filosofie"/>
+<topic id="33" parent="29" x="281.8172" y="-162.70723" icon="" text="Geschiedenis"/>
+<topic id="34" parent="29" x="373.08832" y="-108.28804" icon="" text="Levensbeschouwing"/>
+<topic id="35" parent="29" x="204.24565" y="-231.38281" icon="" text="Maatschappijleer 1"/>
+<topic id="36" parent="29" x="486.54343" y="-61.19053" icon="" text="Maatschappijleer 2"/>
+<topic id="37" parent="29" x="171.22003" y="-304.65054" icon="" text="Maatschappij-wetenschappen"/>
+<topic id="38" parent="29" x="377.8498" y="-218.15167" icon="" text="Management en\Norganisatie"/>
+<topic id="39" parent="29" x="480.84576" y="39.253036" icon="" text="Mens en\Nmaatschappij\N(leergebied)"/>
+<topic id="40" parent="29" x="466.3162" y="-157.74095" icon="" text="Educaties"/>
+<topic id="41" parent="0" x="76.466095" y="285.37518" palette="6" colorinfo="6" icon="" text="Moderne Vreemde talen\Nen Klassieke talen"/>
+<topic id="42" parent="41" x="97.566414" y="364.12262" icon="" text="MVT"/>
+<topic id="43" parent="41" x="220.8973" y="368.76257" icon="" text="Alle moderne\Nvreemde talen"/>
+<topic id="44" parent="41" x="39.79407" y="422.23712" icon="" text="Arabisch"/>
+<topic id="45" parent="41" x="139.01212" y="457.21893" icon="" text="Chinees"/>
+<topic id="46" parent="41" x="19.123566" y="499.38052" icon="" text="Duits"/>
+<topic id="47" parent="41" x="260.52814" y="439.82153" icon="" text="Engels"/>
+<topic id="48" parent="41" x="144.17" y="538.04944" icon="" text="Frans"/>
+<topic id="49" parent="41" x="264.497" y="509.46167" icon="" text="Italiaans"/>
+<topic id="50" parent="41" x="-66.86958" y="533.63995" icon="" text="Russisch"/>
+<topic id="51" parent="41" x="52.033157" y="564.6452" icon="" text="Spaans"/>
+<topic id="52" parent="41" x="363.24435" y="450.94666" icon="" text="Turks"/>
+<topic id="53" parent="41" x="164.85367" y="615.24194" icon="" text="KT"/>
+<topic id="54" parent="41" x="-11.948715" y="615.34393" icon="" text="Grieks"/>
+<topic id="55" parent="41" x="249.5552" y="585.1742" icon="" text="Latijn"/>
+<topic id="56" parent="41" x="352.81912" y="561.72815" icon="" text="Klassieke\Nculturele\Nvorming"/>
+<topic id="57" parent="41" x="76.466125" y="665.5502" icon="" text="Vanaf 2014:"/>
+<topic id="58" parent="41" x="-131.35878" y="645.33856" icon="" text="Griekse Taal en\NCultuur (GTC)"/>
+<topic id="59" parent="41" x="464.7676" y="509.56116" icon="" text="Latijnse Taal en\NCultuur (LTC)"/>
+<topic id="60" parent="0" x="-52.934883" y="-300.20905" palette="7" colorinfo="7" icon="" text="Natuur &amp; Techniek"/>
+<topic id="61" parent="60" x="-66.71513" y="-378.36078" icon="" text="Algemene\Nnatuurwetenschappen"/>
+<topic id="62" parent="60" x="-0.64676666" y="-443.8695" icon="" text="Biologie"/>
+<topic id="63" parent="60" x="-169.43529" y="-439.0489" icon="" text="Informatica"/>
+<topic id="64" parent="60" x="-91.01955" y="-516.19794" icon="" text="Mens en natuur\N(leergebied)"/>
+<topic id="65" parent="60" x="45.96422" y="-512.2989" icon="" text="Nask1"/>
+<topic id="66" parent="60" x="-220.09558" y="-499.42346" icon="" text="Nask2"/>
+<topic id="67" parent="60" x="-52.93488" y="-590.88403" icon="" text="Natuur"/>
+<topic id="68" parent="60" x="-189.42468" y="-592.9124" icon="" text="Natuur, leven en\Ntechnologie"/>
+<topic id="69" parent="60" x="79.947334" y="-585.1759" icon="" text="Natuurkunde"/>
+<topic id="70" parent="60" x="-337.0306" y="-538.59375" icon="" text="Onderzoek en ontwerpen"/>
+<topic id="71" parent="60" x="8.056572" y="-646.1088" icon="" text="Scheikunde"/>
+<topic id="72" parent="60" x="-117.39598" y="-665.7862" icon="" text="Techniek"/>
+<topic id="73" parent="60" x="180.79178" y="-634.0054" icon="" text="Wetenschap en\Ntechnologie"/>
+<topic id="74" parent="0" x="196.23334" y="0.0" palette="2" colorinfo="2" icon="" text="Nederlands"/>
+<topic id="75" parent="74" x="384.8208" y="108.88101" icon="" text="Nederlands"/>
+<topic id="76" parent="74" x="380.90262" y="184.66925" icon="" text="Fries"/>
+<topic id="77" parent="0" x="-5.4289544E-6" y="124.2" palette="3" colorinfo="3" icon="" text="Rekenen/Wiskunde"/>
+<topic id="78" parent="77" x="-1.6943373E-5" y="194.875" icon="" text="Rekenen"/>
+<topic id="79" parent="77" x="-40.157864" y="351.94635" icon="" text="Rekenen/wiskunde"/>
+<topic id="80" parent="77" x="-80.732765" y="425.49866" icon="" text="Wiskunde"/>
+<topic id="81" parent="77" x="-205.60422" y="417.83325" icon="" text="Wiskunde A"/>
+<topic id="82" parent="77" x="-166.67633" y="481.6385" icon="" text="Wiskunde B"/>
+<topic id="83" parent="77" x="-328.67236" y="452.87238" icon="" text="Wiskunde C"/>
+<topic id="84" parent="77" x="-238.09445" y="536.5916" icon="" text="Wiskunde D"/>
+</topics>
+<relations/>
+</mindmap>
+</simplemind-mindmaps>

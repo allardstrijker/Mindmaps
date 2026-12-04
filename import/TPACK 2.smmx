@@ -1,0 +1,627 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><simplemind-mindmaps doc-version="3" generator="SimpleMindAndroid" gen-version="1.7.5">
+<mindmap>
+<meta>
+<guid guid="0DC404D87B30AE627BF2260DCAECC4AA"/>
+<title text="TPACK"/>
+<page>
+<visual-area x="-1559.3708" y="-1392.3944" width="4497.5156" height="11086.88"/>
+</page>
+<style key="system.soft-palette"/>
+<auto-numbering style="disabled"/>
+<scrollstate zoom="83" x="-245.0" y="-440.0"/>
+<selection type="node" id="0"/>
+<main-centraltheme id="0"/>
+</meta>
+<topics>
+<topic id="0" parent="-1" x="67.77166" y="-189.29727" palette="1" colorinfo="1" icon="" text="TPACK"/>
+<topic id="1" parent="0" x="161.28125" y="-135.30948" palette="2" colorinfo="2" icon="" text="Pedagogy"/>
+<topic id="2" parent="1" x="256.57358" y="-80.29243" icon="" text="Onderwijskundige\Nbenaderingen"/>
+<topic id="3" parent="2" x="352.464" y="-24.930061" icon="" text="Projectgericht leren"/>
+<topic id="4" parent="2" x="426.4269" y="-80.29243" icon="" text="Taakgericht leren"/>
+<topic id="5" parent="2" x="287.1205" y="33.710266" icon="" text="Competentiegericht leren"/>
+<topic id="6" parent="2" x="496.5523" y="-144.59451" icon="" text="Probleemgestuurd leren"/>
+<topic id="7" parent="2" x="357.9693" y="95.33012" icon="" text="Onderzoekend leren"/>
+<topic id="8" parent="2" x="473.30234" y="20.76986" icon="" text="Ontwerpend leren"/>
+<topic id="9" parent="2" x="555.7125" y="-54.121147" icon="" text="Training"/>
+<topic id="10" parent="2" x="323.3482" y="168.91391" icon="" text="Projectonderwijs"/>
+<topic id="11" parent="2" x="550.37964" y="89.336586" icon="" text="Beroepspraktijk\N- vorming"/>
+<topic id="12" parent="2" x="664.83105" y="-116.0103" icon="" text="Zelfstandig werken"/>
+<topic id="13" parent="1" x="303.372" y="-160.3639" icon="" text="Instructional Theories"/>
+<topic id="14" parent="13" x="377.89078" y="-222.89258" icon="" text="Learner-Centered\NApproaches"/>
+<topic id="15" parent="14" x="461.95535" y="-293.43115" icon="" text="Adaptive Instructional Design (Schwartz,\NLin, Brophy &amp; Bransford, 1992)"/>
+<topic id="16" parent="15" x="545.68585" y="-363.6894" icon="" text="1. Look Ahead &amp;\NReflect Back"/>
+<topic id="17" parent="15" x="665.89246" y="-311.27338" icon="" text="2. Present\NInitial\NChallenge"/>
+<topic id="18" parent="15" x="473.87198" y="-429.6388" icon="" text="3. Generate Ideas"/>
+<topic id="19" parent="15" x="790.42896" y="-264.6935" icon="" text="4. Present Multiple\NPerspectives"/>
+<topic id="20" parent="15" x="667.80804" y="-412.2803" icon="" text="5. Research and Revise"/>
+<topic id="21" parent="15" x="793.64746" y="-351.91748" icon="" text="6. Test Your Mettle"/>
+<topic id="22" parent="15" x="536.9574" y="-499.49777" icon="" text="7. Go Public"/>
+<topic id="23" parent="15" x="510.09915" y="-566.4683" icon="" text="8. Progressive Deepening"/>
+<topic id="24" parent="15" x="699.8573" y="-493.05466" icon="" text="9. General Reflection\Nand Decisions"/>
+<topic id="25" parent="15" x="841.2976" y="-431.50052" icon="" text="10. Assessment"/>
+<topic id="26" parent="14" x="592.24414" y="-222.8926" icon="" text="Collaborative\NProblem-Solving (Nelson,\N1992)"/>
+<topic id="27" parent="26" x="749.5346" y="-180.74675" icon="" text="1. Build Readiness"/>
+<topic id="28" parent="26" x="827.90186" y="-113.003624" icon="" text="2. Form and\NNorm Groups"/>
+<topic id="29" parent="26" x="907.42303" y="-195.31804" icon="" text="3. Determine\NPreliminary\NProblem"/>
+<topic id="30" parent="26" x="784.11786" y="-31.01892" icon="" text="4. Define and\NAssign Roles"/>
+<topic id="31" parent="26" x="967.078" y="-288.98593" icon="" text="5. Engage in\NProblem-Solving"/>
+<topic id="32" parent="26" x="932.4331" y="-64.25992" icon="" text="6. Finalize Solution"/>
+<topic id="33" parent="26" x="1069.5974" y="-222.89262" icon="" text="7. Synthesize and Reflect"/>
+<topic id="34" parent="26" x="855.9682" y="40.831406" icon="" text="8. Assess Products\Nand Processes"/>
+<topic id="35" parent="26" x="950.14233" y="-389.78326" icon="" text="9. Provide Closure"/>
+<topic id="36" parent="14" x="451.7459" y="-641.74585" icon="" text="Eight Events of Student-Centered\NLearning (Hirumi, 2002, 1998, 1996)"/>
+<topic id="37" parent="36" x="465.15952" y="-717.8182" icon="" text="1. Set Learning Challenge"/>
+<topic id="38" parent="36" x="480.4533" y="-804.5536" icon="" text="2. Negotiate Goals\Nand Objectives"/>
+<topic id="39" parent="36" x="629.527" y="-766.2295" icon="" text="3. Negotiate\NLearning Strategy"/>
+<topic id="40" parent="36" x="369.8676" y="-866.70465" icon="" text="4. Construct Knowledge"/>
+<topic id="41" parent="36" x="635.26685" y="-860.4576" icon="" text="5. Negotiate\NPerformance\NCriteria"/>
+<topic id="42" parent="36" x="499.88773" y="-914.7716" icon="" text="6. Assess Learning"/>
+<topic id="43" parent="36" x="336.89734" y="-957.2897" icon="" text="7. Provide\NFeedback (Steps\N1-6)"/>
+<topic id="44" parent="36" x="513.78076" y="-993.56305" icon="" text="8. Communicate Results"/>
+<topic id="45" parent="14" x="733.37994" y="-578.3817" icon="" text="Inquiry Training (Joyce,\NWeil, &amp; Showers, 1992)"/>
+<topic id="46" parent="45" x="805.92285" y="-650.9246" icon="" text="1. Confrontation\Nwith the Problem"/>
+<topic id="47" parent="45" x="918.4258" y="-594.57117" icon="" text="2. Data Verification"/>
+<topic id="48" parent="45" x="855.01917" y="-723.34564" icon="" text="3. Data Experimentation"/>
+<topic id="49" parent="45" x="1023.6549" y="-656.16064" icon="" text="4. Organizing,\NFormulating and\NExplanation"/>
+<topic id="50" parent="45" x="791.9241" y="-796.8713" icon="" text="5. Analysis of\Ninquiry process"/>
+<topic id="51" parent="14" x="889.9031" y="-518.50305" icon="" text="WebQuest (Dodge, 1998)"/>
+<topic id="52" parent="51" x="1071.2563" y="-518.50305" icon="" text="1. Introduction"/>
+<topic id="53" parent="51" x="1124.1879" y="-581.2795" icon="" text="2. Task"/>
+<topic id="54" parent="51" x="1130.6412" y="-453.9975" icon="" text="3. Process"/>
+<topic id="55" parent="51" x="1225.7563" y="-518.50305" icon="" text="4. Resources"/>
+<topic id="56" parent="51" x="1026.8662" y="-755.7302" icon="" text="5. Evaluation"/>
+<topic id="57" parent="14" x="1117.3684" y="-353.2824" icon="" text="Constructivist Learning\N(Jonassen, 1992)"/>
+<topic id="58" parent="57" x="1281.0049" y="-382.13593" icon="" text="1. Select Problem"/>
+<topic id="59" parent="57" x="1248.1575" y="-305.67908" icon="" text="2. Provide Related Cases"/>
+<topic id="60" parent="57" x="1320.8123" y="-448.14984" icon="" text="3. Provide Information"/>
+<topic id="61" parent="57" x="1292.5355" y="-230.62907" icon="" text="4. Provide\NCognitive Tools"/>
+<topic id="62" parent="57" x="1430.2217" y="-353.2824" icon="" text="5. Provide\NConversation\NTools"/>
+<topic id="63" parent="57" x="1462.7593" y="-260.73517" icon="" text="6. Provide Social Support"/>
+<topic id="64" parent="14" x="1134.4785" y="-156.69978" icon="" text="BSCS 5E Model\N(Bybee, 2002)"/>
+<topic id="65" parent="64" x="1270.5387" y="-144.79607" icon="" text="1. Engage"/>
+<topic id="66" parent="64" x="1198.4686" y="-92.70972" icon="" text="2. Explore"/>
+<topic id="67" parent="64" x="1241.937" y="-28.635803" icon="" text="3. Explain"/>
+<topic id="68" parent="64" x="1355.6835" y="-97.4281" icon="" text="4. Elaborate"/>
+<topic id="69" parent="64" x="1393.3545" y="-179.34851" icon="" text="5. Evaluate"/>
+<topic id="70" parent="14" x="711.515" y="-938.3522" icon="" text="Problem-Based Learning\N(Barrows, 1985)"/>
+<topic id="71" parent="70" x="745.7169" y="-1011.69836" icon="" text="1. Start New Class"/>
+<topic id="72" parent="70" x="699.59863" y="-1074.5569" icon="" text="2. Start a New Problem"/>
+<topic id="73" parent="70" x="915.84515" y="-1033.6329" icon="" text="3. Problem Follow-Up"/>
+<topic id="74" parent="70" x="799.9758" y="-1128.057" icon="" text="4. Performance\NPresentation(s)"/>
+<topic id="75" parent="70" x="650.90094" y="-1164.5671" icon="" text="5. After\NConclusion of\NProblem"/>
+<topic id="76" parent="14" x="916.3739" y="-864.6317" icon="" text="Inductive Thinking\N(Taba, 1967)"/>
+<topic id="77" parent="76" x="973.3379" y="-932.51874" icon="" text="1. Concept Formation"/>
+<topic id="78" parent="76" x="1097.6111" y="-880.4879" icon="" text="2. Interpretation of Data"/>
+<topic id="79" parent="76" x="1073.936" y="-996.842" icon="" text="3. Application\Nof Principles"/>
+<topic id="80" parent="14" x="451.5149" y="-1064.4197" icon="" text="Jurisprudential Inquiry\N(Oliver &amp; Shaver, 1971)"/>
+<topic id="81" parent="80" x="458.20184" y="-1140.8519" icon="" text="1. Orientation to the Case"/>
+<topic id="82" parent="80" x="465.1743" y="-1220.5471" icon="" text="2. Identifying the Issues"/>
+<topic id="83" parent="80" x="472.14664" y="-1300.2413" icon="" text="3. Taking Positions"/>
+<topic id="84" parent="80" x="278.45636" y="-1270.663" icon="" text="4. Exploring the Stance(s)"/>
+<topic id="85" parent="80" x="635.296" y="-1283.4415" icon="" text="5. Refining and\NQualifying the\NPositions"/>
+<topic id="86" parent="80" x="398.49432" y="-1365.1144" icon="" text="6. Testing Factual Assumptions\NBehind Qualified Positions"/>
+<topic id="87" parent="14" x="1194.6587" y="-694.45374" icon="" text="Case-Based Reasoning\N(Aamodt &amp; Plaza, 1994)"/>
+<topic id="88" parent="87" x="1299.6512" y="-755.0712" icon="" text="1. Present New\NCase/Problem"/>
+<topic id="89" parent="87" x="1405.012" y="-694.45374" icon="" text="2. Retrieve Similar Cases"/>
+<topic id="90" parent="87" x="1242.2974" y="-825.3399" icon="" text="3. Reuse Information"/>
+<topic id="91" parent="87" x="1417.7058" y="-798.4623" icon="" text="4. Revise\NProposed\NSolution"/>
+<topic id="92" parent="87" x="1459.8362" y="-623.39966" icon="" text="5. Retain Useful\NExperiences"/>
+<topic id="93" parent="13" x="738.0394" y="90.59143" icon="" text="Experiential Approaches"/>
+<topic id="94" parent="93" x="836.8601" y="147.64557" icon="" text="Experiential Learning\N(Pfeiffer &amp; Jones, 1975)"/>
+<topic id="95" parent="94" x="933.0263" y="203.16714" icon="" text="1. Experience"/>
+<topic id="96" parent="94" x="999.7134" y="147.64555" icon="" text="2. Publish"/>
+<topic id="97" parent="94" x="867.3964" y="261.60864" icon="" text="3. Process"/>
+<topic id="98" parent="94" x="1019.4914" y="253.08778" icon="" text="4. Internalize"/>
+<topic id="99" parent="94" x="1089.751" y="192.23706" icon="" text="5. Generalize"/>
+<topic id="100" parent="94" x="1063.4509" y="86.93076" icon="" text="6. Apply"/>
+<topic id="101" parent="93" x="1046.9047" y="7.8312683" icon="" text="Simulation Model (Joyce,\NWeil, &amp; Showers, 1992)"/>
+<topic id="102" parent="101" x="1189.562" y="46.056202" icon="" text="1. Orientation"/>
+<topic id="103" parent="101" x="1251.5146" y="103.2425" icon="" text="2. Participant Training"/>
+<topic id="104" parent="101" x="1383.2579" y="7.8312984" icon="" text="3. Simulation Operations"/>
+<topic id="105" parent="101" x="1319.606" y="165.27545" icon="" text="4. Participant Debriefing"/>
+<topic id="106" parent="101" x="1449.5098" y="78.82144" icon="" text="5. Appraise and\Nredesign the simulation"/>
+<topic id="107" parent="93" x="826.7466" y="334.31226" icon="" text="Learning by Doing (Schank,\NBerman &amp; Macpherson, 1999)"/>
+<topic id="108" parent="107" x="853.86505" y="408.81958" icon="" text="1. Define Goals"/>
+<topic id="109" parent="107" x="802.91907" y="469.44482" icon="" text="2. Set Mission"/>
+<topic id="110" parent="107" x="979.58014" y="462.5548" icon="" text="3. Present Cover Story"/>
+<topic id="111" parent="107" x="894.91846" y="521.6129" icon="" text="4. Establish Roles"/>
+<topic id="112" parent="107" x="785.55164" y="567.94055" icon="" text="5. Operate Scenarios"/>
+<topic id="113" parent="107" x="929.12866" y="615.6047" icon="" text="6. Provide Resources"/>
+<topic id="114" parent="13" x="1043.1799" y="357.65515" icon="" text="Teacher-Directed\NApproaches"/>
+<topic id="115" parent="114" x="1228.9316" y="373.9063" icon="" text="Nine Events of Instruction\N(Gagne, 1974, 1977)"/>
+<topic id="116" parent="115" x="1411.4741" y="389.8767" icon="" text="1. Gain Attention"/>
+<topic id="117" parent="115" x="1350.0322" y="317.43616" icon="" text="2. Inform Learner\Nof Objective(s)"/>
+<topic id="118" parent="115" x="1311.0271" y="442.79257" icon="" text="3. Recall Prior\NKnowledge"/>
+<topic id="119" parent="115" x="1359.5289" y="529.546" icon="" text="4. Present\NStimulus\NMaterials"/>
+<topic id="120" parent="115" x="1501.3911" y="325.86435" icon="" text="5. Provide\NLearning\NGuidance"/>
+<topic id="121" parent="115" x="1495.8302" y="445.42154" icon="" text="6. Elicit Performance"/>
+<topic id="122" parent="115" x="1431.6636" y="256.85898" icon="" text="7. Provide Feedback"/>
+<topic id="123" parent="115" x="1637.7849" y="373.90628" icon="" text="8. Assess Performance"/>
+<topic id="124" parent="115" x="1491.1692" y="557.527" icon="" text="9. Enhance\NRetention and\NTransfer"/>
+<topic id="125" parent="114" x="1114.771" y="511.1826" icon="" text="Direct Instruction (Joyce,\NWeil, &amp; Showers, 1992)"/>
+<topic id="126" parent="125" x="1148.9294" y="584.4354" icon="" text="1. Orientation"/>
+<topic id="127" parent="125" x="1102.855" y="647.3836" icon="" text="2. Presentation"/>
+<topic id="128" parent="125" x="1283.1859" y="629.1079" icon="" text="3. Structured Practice"/>
+<topic id="129" parent="125" x="1199.6824" y="693.2754" icon="" text="4. Guided Practice"/>
+<topic id="130" parent="125" x="1094.1392" y="747.0067" icon="" text="5. Independent Practice"/>
+<topic id="131" parent="114" x="1384.3069" y="698.7821" icon="" text="Elements of Lesson\NDesign (Hunter, 1990)"/>
+<topic id="132" parent="131" x="1450.0323" y="764.50757" icon="" text="1. Anticipatory Set"/>
+<topic id="133" parent="131" x="1578.723" y="715.7913" icon="" text="2. Objective and Purpose"/>
+<topic id="134" parent="131" x="1420.0005" y="831.9924" icon="" text="3. Input"/>
+<topic id="135" parent="131" x="1550.2943" y="815.00775" icon="" text="4. Modeling"/>
+<topic id="136" parent="131" x="1442.844" y="917.2454" icon="" text="5. Check for\NUnderstanding"/>
+<topic id="137" parent="131" x="1663.0892" y="773.4816" icon="" text="6. Guided Practice"/>
+<topic id="138" parent="131" x="1597.6421" y="877.7916" icon="" text="7. Independent Practice"/>
+<topic id="139" parent="13" x="1202.407" y="258.86298" icon="" text="Alternative Approaches"/>
+<topic id="140" parent="139" x="1539.8398" y="199.36446" icon="" text="4Mat System\N(McCarthy, 1987)"/>
+<topic id="141" parent="140" x="1699.7667" y="171.16502" icon="" text="1. Create an experience"/>
+<topic id="142" parent="140" x="1660.1012" y="255.44324" icon="" text="2.\NReflect/Analyze\Nexperience"/>
+<topic id="143" parent="140" x="1619.084" y="104.92494" icon="" text="3. Integrate\Nreflective\Nanalysis"/>
+<topic id="144" parent="140" x="1816.8457" y="223.59933" icon="" text="4. Develop\Nconcepts/skills"/>
+<topic id="145" parent="140" x="1763.5627" y="95.04075" icon="" text="5. Practice\Ndefined “givens”"/>
+<topic id="146" parent="140" x="1695.9347" y="13.337891" icon="" text="6. Practice\Nadding\Nsomething"/>
+<topic id="147" parent="140" x="1756.9734" y="324.72653" icon="" text="7. Analyze application"/>
+<topic id="148" parent="140" x="1906.1132" y="134.78058" icon="" text="8. Apply to new\Nexperience"/>
+<topic id="149" parent="139" x="1618.939" y="499.34778" icon="" text="SQR (Maier, 1996)"/>
+<topic id="150" parent="149" x="1704.1392" y="548.53815" icon="" text="1. Summarize"/>
+<topic id="151" parent="149" x="1765.8942" y="486.49084" icon="" text="2. Question"/>
+<topic id="152" parent="149" x="1674.7567" y="619.0492" icon="" text="3. Response"/>
+<topic id="153" parent="139" x="1523.4769" y="641.4992" icon="" text="SQ3R (Robinson, 1961)"/>
+<topic id="154" parent="153" x="1740.6863" y="679.7991" icon="" text="1. Survey"/>
+<topic id="155" parent="153" x="1802.518" y="743.0618" icon="" text="2. Question"/>
+<topic id="156" parent="153" x="1851.7212" y="670.21686" icon="" text="3. Read"/>
+<topic id="157" parent="153" x="1741.9331" y="824.80566" icon="" text="4. Recite"/>
+<topic id="158" parent="153" x="1577.1487" y="945.8867" icon="" text="5. Review"/>
+<topic id="159" parent="1" x="264.83377" y="251.15378" icon="" text="Pedagogical\Napproaches in HE"/>
+<topic id="160" parent="159" x="285.0138" y="326.46667" icon="" text="Open learning"/>
+<topic id="161" parent="159" x="217.24011" y="381.91632" icon="" text="Interactive groups"/>
+<topic id="162" parent="159" x="385.94333" y="372.2633" icon="" text="Traditional"/>
+<topic id="163" parent="159" x="316.07483" y="442.38806" icon="" text="Problem-based"/>
+<topic id="164" parent="159" x="153.52106" y="443.95313" icon="" text="Dual education"/>
+<topic id="165" parent="159" x="264.8338" y="507.71378" icon="" text="Collaborative learning"/>
+<topic id="166" parent="159" x="496.75558" y="413.54718" icon="" text="Experiental learning"/>
+<topic id="167" parent="159" x="428.26953" y="484.5642" icon="" text="Skills-based"/>
+<topic id="168" parent="159" x="352.3166" y="577.64404" icon="" text="Processed instruction"/>
+<topic id="169" parent="159" x="177.37608" y="577.5503" icon="" text="Role Play"/>
+<topic id="170" parent="159" x="578.41504" y="470.72577" icon="" text="Thematic learning"/>
+<topic id="171" parent="159" x="264.8338" y="627.7138" icon="" text="Project-based"/>
+<topic id="172" parent="159" x="514.3457" y="548.5105" icon="" text="Leittext method"/>
+<topic id="173" parent="159" x="408.17673" y="644.98535" icon="" text="Task-oriented"/>
+<topic id="174" parent="159" x="87.01575" y="632.48596" icon="" text="Processed instruction"/>
+<topic id="175" parent="1" x="519.9142" y="165.6193" icon="" text="Overdrachtsvorm"/>
+<topic id="176" parent="175" x="586.4262" y="221.42952" icon="" text="Blended learning"/>
+<topic id="177" parent="175" x="665.76746" y="165.61931" icon="" text="Klassikaal"/>
+<topic id="178" parent="175" x="564.6022" y="288.39847" icon="" text="Teleleren"/>
+<topic id="179" parent="175" x="691.3762" y="264.61295" icon="" text="Afstandsleren"/>
+<topic id="180" parent="175" x="592.00476" y="363.68652" icon="" text="Demonstreren"/>
+<topic id="181" parent="175" x="711.3487" y="393.76202" icon="" text="Doceren"/>
+<topic id="182" parent="181" x="711.3487" y="630.322" icon="" text="Complexe\Nopdracht (Unic)"/>
+<topic id="183" parent="182" x="711.3487" y="706.8821" icon="" text="Metadata"/>
+<topic id="184" parent="183" x="711.3487" y="775.44214" icon="" text="opleiding"/>
+<topic id="185" parent="183" x="711.3487" y="855.44214" icon="" text="Leerjaar"/>
+<topic id="186" parent="183" x="610.78143" y="826.73346" icon="" text="Profiel"/>
+<topic id="187" parent="183" x="811.2349" y="825.9219" icon="" text="Vak"/>
+<topic id="188" parent="182" x="617.9877" y="741.5854" icon="" text="Titel"/>
+<topic id="189" parent="188" x="535.0783" y="771.76196" icon="" text="Plaatje"/>
+<topic id="190" parent="188" x="517.95435" y="860.8005" icon="" text="Introductie"/>
+<topic id="191" parent="188" x="441.39063" y="805.86145" icon="" text="Thema"/>
+<topic id="192" parent="188" x="603.2878" y="909.6053" icon="" text="Hoofdvraag"/>
+<topic id="193" parent="188" x="466.72098" y="921.85803" icon="" text="Duur+slu"/>
+<topic id="194" parent="188" x="356.04495" y="764.50244" icon="" text="Werkvorm"/>
+<topic id="195" parent="182" x="817.6389" y="736.61224" icon="" text="Opdracht"/>
+<topic id="196" parent="195" x="924.53735" y="765.2556" icon="" text="Toelichting"/>
+<topic id="197" parent="196" x="989.61084" y="830.3291" icon="" text="Verwijzen naar\Nbronnen / kennisbank"/>
+<topic id="198" parent="195" x="861.5643" y="900.54395" icon="" text="Globale aanpak"/>
+<topic id="199" parent="198" x="881.74677" y="975.86597" icon="" text="Verwijzen naar\Ngereedschapskist"/>
+<topic id="200" parent="182" x="681.3028" y="973.7478" icon="" text="Benodigde voorkennis\Nen vaardigheden"/>
+<topic id="201" parent="200" x="674.61633" y="1050.174" icon="" text="Need to know"/>
+<topic id="202" parent="200" x="667.6439" y="1129.8689" icon="" text="Nice to know"/>
+<topic id="203" parent="182" x="1001.80273" y="920.7762" icon="" text="Leerdoelen"/>
+<topic id="204" parent="203" x="1058.939" y="977.9125" icon="" text="Eindtermen"/>
+<topic id="205" parent="203" x="1127.156" y="920.77625" icon="" text="Begrippen"/>
+<topic id="206" parent="203" x="1035.3799" y="1046.0879" icon="" text="Vaardigheden"/>
+<topic id="207" parent="182" x="500.36755" y="995.7521" icon="" text="Product"/>
+<topic id="208" parent="207" x="463.75964" y="1059.1588" icon="" text="Specificaties"/>
+<topic id="209" parent="207" x="500.36755" y="1124.3121" icon="" text="Beoordelingscriteria"/>
+<topic id="210" parent="182" x="824.68335" y="1053.2926" icon="" text="Werkwijze"/>
+<topic id="211" parent="210" x="842.7252" y="1120.6259" icon="" text="Stappenplan"/>
+<topic id="212" parent="211" x="860.7825" y="1188.0166" icon="" text="Taak vaststellen"/>
+<topic id="213" parent="211" x="881.49023" y="1265.2991" icon="" text="Informatie zoeken"/>
+<topic id="214" parent="211" x="1014.58453" y="1219.849" icon="" text="Informatie verwerken"/>
+<topic id="215" parent="211" x="788.4282" y="1323.2648" icon="" text="Informatie bewerken"/>
+<topic id="216" parent="211" x="978.1343" y="1314.0101" icon="" text="Informatie verstrekken"/>
+<topic id="217" parent="211" x="885.97437" y="1365.9043" icon="" text="Evalueren"/>
+<topic id="218" parent="210" x="973.96185" y="1139.4786" icon="" text="Deadlines"/>
+<topic id="219" parent="210" x="717.8157" y="1238.393" icon="" text="Verplicht docentcontact"/>
+<topic id="220" parent="182" x="364.16837" y="977.5023" icon="" text="Bronnenlijst"/>
+<topic id="221" parent="220" x="307.30737" y="1034.3633" icon="" text="Verplicht"/>
+<topic id="222" parent="220" x="234.31503" y="977.5023" icon="" text="Facultatief"/>
+<topic id="223" parent="182" x="561.7655" y="1188.5737" icon="" text="Leerversterkers"/>
+<topic id="224" parent="223" x="543.72455" y="1255.9034" icon="" text="Verplicht"/>
+<topic id="225" parent="223" x="606.4618" y="1311.3759" icon="" text="Facultatief"/>
+<topic id="226" parent="181" x="959.974" y="690.0621" icon="" text="Complexe\Nopdracht (Unic)"/>
+<topic id="227" parent="226" x="1155.6849" y="827.10034" icon="" text="Metadata"/>
+<topic id="228" parent="227" x="1226.9197" y="876.97943" icon="" text="opleiding"/>
+<topic id="229" parent="227" x="1263.9076" y="808.01776" icon="" text="Leerjaar"/>
+<topic id="230" parent="227" x="1219.6874" y="964.35394" icon="" text="Profiel"/>
+<topic id="231" parent="227" x="1331.8324" y="858.1599" icon="" text="Vak"/>
+<topic id="232" parent="226" x="1150.593" y="1020.2239" icon="" text="Titel"/>
+<topic id="233" parent="232" x="1186.5786" y="1082.5527" icon="" text="Plaatje"/>
+<topic id="234" parent="232" x="1150.593" y="1148.7839" icon="" text="Introductie"/>
+<topic id="235" parent="232" x="1289.6023" y="1070.8191" icon="" text="Thema"/>
+<topic id="236" parent="232" x="1261.8414" y="1179.103" icon="" text="Hoofdvraag"/>
+<topic id="237" parent="232" x="1345.5977" y="1132.8098" icon="" text="Duur+slu"/>
+<topic id="238" parent="232" x="1168.7788" y="1228.0889" icon="" text="Werkvorm"/>
+<topic id="239" parent="226" x="1323.2455" y="994.88306" icon="" text="Opdracht"/>
+<topic id="240" parent="239" x="1438.1885" y="1015.15063" icon="" text="Toelichting"/>
+<topic id="241" parent="240" x="1585.5178" y="1041.1288" icon="" text="Verwijzen naar\Nbronnen / kennisbank"/>
+<topic id="242" parent="239" x="1434.102" y="1087.9028" icon="" text="Globale aanpak"/>
+<topic id="243" parent="242" x="1508.0908" y="1149.9868" icon="" text="Verwijzen naar\Ngereedschapskist"/>
+<topic id="244" parent="226" x="1346.759" y="1242.4484" icon="" text="Benodigde voorkennis\Nen vaardigheden"/>
+<topic id="245" parent="244" x="1395.7212" y="1312.3735" icon="" text="Need to know"/>
+<topic id="246" parent="244" x="1498.7987" y="1269.2571" icon="" text="Nice to know"/>
+<topic id="247" parent="226" x="1185.3604" y="1309.3059" icon="" text="Leerdoelen"/>
+<topic id="248" parent="247" x="1209.5162" y="1375.6737" icon="" text="Eindtermen"/>
+<topic id="249" parent="247" x="1162.9501" y="1436.4008" icon="" text="Begrippen"/>
+<topic id="250" parent="247" x="1311.8059" y="1415.4064" icon="" text="Vaardigheden"/>
+<topic id="251" parent="226" x="1077.5553" y="1356.8984" icon="" text="Product"/>
+<topic id="252" parent="251" x="1034.4904" y="1418.4016" icon="" text="Specificaties"/>
+<topic id="253" parent="251" x="1077.5553" y="1485.4585" icon="" text="Beoordelingscriteria"/>
+<topic id="254" parent="226" x="1710.2638" y="963.14514" icon="" text="Werkwijze"/>
+<topic id="255" parent="254" x="1811.3296" y="999.93005" icon="" text="Stappenplan"/>
+<topic id="256" parent="255" x="1918.525" y="1038.9459" icon="" text="Taak vaststellen"/>
+<topic id="257" parent="255" x="1933.8617" y="967.09766" icon="" text="Informatie zoeken"/>
+<topic id="258" parent="255" x="1858.7172" y="1101.553" icon="" text="Informatie verwerken"/>
+<topic id="259" parent="255" x="2034.0522" y="1080.9944" icon="" text="Informatie bewerken"/>
+<topic id="260" parent="255" x="2099.183" y="999.93" icon="" text="Informatie verstrekken"/>
+<topic id="261" parent="255" x="1938.4952" y="1151.4802" icon="" text="Evalueren"/>
+<topic id="262" parent="254" x="1807.8523" y="927.62585" icon="" text="Deadlines"/>
+<topic id="263" parent="254" x="1896.3763" y="876.35944" icon="" text="Verplicht docentcontact"/>
+<topic id="264" parent="226" x="894.0226" y="1443.8906" icon="" text="Bronnenlijst"/>
+<topic id="265" parent="264" x="888.03656" y="1512.3113" icon="" text="Verplicht"/>
+<topic id="266" parent="264" x="982.64355" y="1549.505" icon="" text="Facultatief"/>
+<topic id="267" parent="226" x="1584.9332" y="1214.4651" icon="" text="Leerversterkers"/>
+<topic id="268" parent="267" x="1649.6609" y="1268.7781" icon="" text="Verplicht"/>
+<topic id="269" parent="267" x="1724.2865" y="1214.4651" icon="" text="Facultatief"/>
+<topic id="270" parent="181" x="711.34875" y="1390.322" icon="" text="Write a Lesson\NPlan Guide"/>
+<topic id="271" parent="270" x="711.34875" y="1474.8821" icon="" text="How to Develop a\NLesson Plan"/>
+<topic id="272" parent="271" x="711.34875" y="1575.4421" icon="" text="We have received several questions regarding how to\Nwrite a good lesson plan. We went ahead and asked our\Nexperts, did some research, and have included some tips\Nand guidelines below."/>
+<topic id="273" parent="271" x="711.34875" y="1679.4421" icon="" text="To begin, ask yourself\Nthree basic questions:"/>
+<topic id="274" parent="273" x="711.34875" y="1764.0022" icon="" text="Where are your\Nstudents going?"/>
+<topic id="275" parent="273" x="711.34875" y="1864.0022" icon="" text="How are they\Ngoing to get there?"/>
+<topic id="276" parent="273" x="525.2331" y="1865.5579" icon="" text="How will you know\Nwhen they've arrived?"/>
+<topic id="277" parent="271" x="453.11893" y="1733.1119" icon="" text="Then begin to think about each of the following\Ncategories which form the organization of the plan.\NWhile planning, use the questions below to guide\Nyou during each stage."/>
+<topic id="278" parent="270" x="560.5877" y="1651.4478" icon="" text="Goals"/>
+<topic id="279" parent="278" x="589.9455" y="1987.0098" icon="" text="Goals determine purpose, aim, and rationale for what you and your\Nstudents will engage in during class time. Use this section to express the\Nintermediate lesson goals that draw upon previous plans and activities\Nand set the stage by preparing students for future activities and further\Nknowledge acquisition. The goals are typically written as broad\Neducational or unit goals adhering to State or National curriculum\Nstandards."/>
+<topic id="280" parent="278" x="276.05087" y="1815.7252" icon="" text="What are the broader objectives, aims, or\Ngoals of the unit plan/curriculum?"/>
+<topic id="281" parent="278" x="259.42023" y="1904.1572" icon="" text="What are your\Ngoals for this unit?"/>
+<topic id="282" parent="278" x="442.07132" y="2093.7568" icon="" text="What do you expect students to be able\Nto do by the end of this unit?"/>
+<topic id="283" parent="270" x="862.4123" y="1651.9717" icon="" text="Objectives"/>
+<topic id="284" parent="283" x="1030.8531" y="1713.2792" icon="" text="This section focuses on what your students will do to acquire further\Nknowledge and skills. The objectives for the daily lesson plan are\Ndrawn from the broader aims of the unit plan but are achieved over a\Nwell defined time period."/>
+<topic id="285" parent="283" x="916.8579" y="1801.5598" icon="" text="What will students be able to\Ndo during this lesson?"/>
+<topic id="286" parent="283" x="993.8733" y="1879.6688" icon="" text="Under what conditions will students'\Nperformance be accomplished?"/>
+<topic id="287" parent="283" x="1205.2563" y="1811.8424" icon="" text="What is the degree or criterion on the basis\Nof which satisfactory attainment of the\Nobjectives will be judged?"/>
+<topic id="288" parent="283" x="1048.368" y="1974.0564" icon="" text="How will students demonstrate that\Nthey have learned and understood the\Nobjectives of the lesson?"/>
+<topic id="289" parent="270" x="886.80444" y="2045.1313" icon="" text="Prerequisites"/>
+<topic id="290" parent="289" x="913.4203" y="2144.463" icon="" text="Prerequisites can be useful when considering the readiness\Nstate of your students. Prerequisites allow you, and other\Nteachers replicating your lesson plan, to factor in necessary\Nprep activities to make sure that students can meet the\Nlesson objectives."/>
+<topic id="291" parent="289" x="943.24457" y="2255.7686" icon="" text="What must students already be able\Nto do before this lesson?"/>
+<topic id="292" parent="289" x="810.62476" y="2329.438" icon="" text="What concepts have to be\Nmastered in advance to\Naccomplish the lesson\Nobjectives?"/>
+<topic id="293" parent="270" x="648.88416" y="2104.2966" icon="" text="Materials"/>
+<topic id="294" parent="293" x="483.83502" y="2242.7893" icon="" text="This section has two functions: it helps other teachers quickly\Ndetermine a) how much preparation time, resources, and\Nmanagement will be involved in carrying out this plan and b) what\Nmaterials, books, equipment, and resources they will need to have\Nready. A complete list of materials, including full citations of textbooks\Nor story books used, worksheets, and any other special considerations\Nare most useful."/>
+<topic id="295" parent="293" x="626.5109" y="2360.0234" icon="" text="What materials\Nwill be needed?"/>
+<topic id="296" parent="293" x="678.9304" y="2447.727" icon="" text="What textbooks or story books are\Nneeded? (please include full\Nbibliographic citations)"/>
+<topic id="297" parent="293" x="405.4947" y="2394.357" icon="" text="What needs to be prepared in advance?\N(typical for science classes and cooking\Nor baking activities)"/>
+<topic id="298" parent="270" x="1228.5947" y="1907.568" icon="" text="Lesson Description"/>
+<topic id="299" parent="298" x="1439.5258" y="1964.0868" icon="" text="This section provides an opportunity for the author of the lesson to\Nshare some thoughts, experience, and advice with other teachers. It\Nalso provides a general overview of the lesson in terms of topic\Nfocus, activities, and purpose."/>
+<topic id="300" parent="298" x="1264.3131" y="2040.8707" icon="" text="What is unique\Nabout this lesson?"/>
+<topic id="301" parent="298" x="1228.5947" y="2124.128" icon="" text="How did your\Nstudents like it?"/>
+<topic id="302" parent="298" x="1500.5261" y="2097.9763" icon="" text="What level of learning is covered by this lesson\Nplan? (Think of Bloom's Taxonomy: knowledge,\Ncomprehension, application, analysis,\Nsynthesis, or evaluation.)"/>
+<topic id="303" parent="270" x="217.81876" y="1978.4884" icon="" text="Lesson Procedure"/>
+<topic id="304" parent="303" x="-9.914337" y="2061.3765" icon="" text="This section provides a detailed, step-by-step description of how to\Nreplicate the lesson and achieve lesson plan objectives. This is usually\Nintended for the teacher and provides suggestions on how to proceed with\Nimplementation of the lesson plan. It also focuses on what the teacher\Nshould have students do during the lesson. This section is basically\Ndivided into several components: an introduction, a main activity, and\Nclosure. There are several elaborations on this. We have linked to some\Nsample lesson plans to guide you through this stage of planning."/>
+<topic id="305" parent="303" x="184.98346" y="2164.7065" icon="" text="Introduction"/>
+<topic id="306" parent="305" x="98.73746" y="2225.0967" icon="" text="How will you introduce the ideas and\Nobjectives of this lesson?"/>
+<topic id="307" parent="305" x="141.95467" y="2325.292" icon="" text="How will you get students'\Nattention and motivate them in\Norder to hold their attention?"/>
+<topic id="308" parent="305" x="138.91252" y="2425.9875" icon="" text="How can you tie lesson objectives\Nwith student interests and past\Nclassroom activities?"/>
+<topic id="309" parent="305" x="-45.05133" y="2357.7288" icon="" text="What will be\Nexpected of\Nstudents?"/>
+<topic id="310" parent="303" x="-86.37775" y="2191.489" icon="" text="Main Activity"/>
+<topic id="311" parent="310" x="-169.23764" y="2249.508" icon="" text="What is the focus\Nof the lesson?"/>
+<topic id="312" parent="310" x="-281.86072" y="2174.3865" icon="" text="How would you describe the flow\Nof the lesson to another teacher\Nwho will replicate it?"/>
+<topic id="313" parent="310" x="-230.07146" y="2335.1826" icon="" text="What does the teacher do to\Nfacilitate learning and manage\Nthe various activities?"/>
+<topic id="314" parent="310" x="-427.00195" y="2251.5503" icon="" text="What are some good and bad\Nexamples to illustrate what you are\Npresenting to students?"/>
+<topic id="315" parent="310" x="-200.3229" y="2435.8452" icon="" text="How can this material be presented to\Nensure each student will benefit from\Nthe learning experience?"/>
+<topic id="316" parent="303" x="-346.8633" y="2027.8917" icon="" text="Rule of Thumb # 1:"/>
+<topic id="317" parent="316" x="-581.5349" y="2048.4229" icon="" text="Take into consideration what students are\Nlearning (a new skill, a rule or formula, a\Nconcept/fact/idea, an attitude, or a value)."/>
+<topic id="318" parent="316" x="-458.94" y="1963.1842" icon="" text="Choose one of the following techniques\Nto plan the lesson content based on\Nwhat your objectives are:"/>
+<topic id="319" parent="316" x="-551.55426" y="2146.07" icon="" text="Demonstration ==&gt; list in detail and\Nsequence of the steps to be performed"/>
+<topic id="320" parent="316" x="-529.90686" y="1874.2999" icon="" text="Explanation ==&gt; outline the\Ninformation to be explained"/>
+<topic id="321" parent="316" x="-750.69556" y="1956.6852" icon="" text="Discussion ==&gt; list of key questions\Nto guide the discussion"/>
+<topic id="322" parent="303" x="217.81866" y="2507.0483" icon="" text="Closure/Conclusion"/>
+<topic id="323" parent="322" x="217.81865" y="2583.6084" icon="" text="What will you use to draw the ideas\Ntogether for students at the end?"/>
+<topic id="324" parent="322" x="217.81862" y="2691.6084" icon="" text="How will you provide feedback to students\Nto correct their misunderstandings and\Nreinforce their learning?"/>
+<topic id="325" parent="322" x="169.68375" y="2780.0347" icon="" text="Follow up\NLessons/Activities"/>
+<topic id="326" parent="322" x="393.40326" y="2757.8093" icon="" text="What activities might you suggest for\Nenrichment and remediation?"/>
+<topic id="327" parent="322" x="-32.434708" y="2757.3015" icon="" text="What lessons might follow as a\Nresult of this lesson?"/>
+<topic id="328" parent="303" x="-24.031311" y="2497.1375" icon="" text="Assessment/Evaluation"/>
+<topic id="329" parent="328" x="-186.19904" y="2590.7651" icon="" text="This section focuses on ensuring that your students have arrived at their\Nintended destination. You will need to gather some evidence that they did.\NThis usually is done by gathering students' work and assessing this work\Nusing some kind of grading rubric that is based on lesson objectives. You\Ncould also replicate some of the activities practiced as part of the lesson,\Nwithout providing the same level of guidance as during the lesson. You\Ncould always quiz students on various concepts and problems as well."/>
+<topic id="330" parent="328" x="-284.278" y="2715.5103" icon="" text="How will you evaluate the\Nobjectives that were identified?"/>
+<topic id="331" parent="328" x="-176.64809" y="2824.425" icon="" text="Have students practiced what you are\Nasking them to do for evaluation?"/>
+<topic id="332" parent="303" x="-440.27457" y="2358.4387" icon="" text="Rule of Thumb # 2:"/>
+<topic id="333" parent="332" x="-776.12787" y="2358.4387" icon="" text="Be sure to provide students with the opportunity to practice what you\Nwill be assessing them on. You should never introduce new material\Nduring this activity. Also, avoid asking higher level thinking questions\Nif students have not yet engaged in such practice during the lesson. For\Nexample, if you expect students to apply knowledge and skills, they\Nshould first be provided with the opportunity to practice application."/>
+<topic id="334" parent="303" x="-401.44235" y="2498.11" icon="" text="--------------------------------------------------------------------------------"/>
+<topic id="335" parent="181" x="671.99835" y="4110.0796" icon="" text="Lesvoorbereiding ZML"/>
+<topic id="336" parent="181" x="671.99835" y="4152.639" icon="" text="Lesvoorbereidingsformulier"/>
+<topic id="337" parent="175" x="653.4606" y="532.5349" icon="" text="Stage"/>
+<topic id="338" parent="337" x="352.73248" y="1177.4487" icon="" text="Functionaliteiten"/>
+<topic id="339" parent="338" x="322.20813" y="1242.9084" icon="" text="Informatie aanbieden"/>
+<topic id="340" parent="338" x="375.15286" y="1304.601" icon="" text="Oefeningen aanbieden"/>
+<topic id="341" parent="338" x="287.45276" y="1356.8033" icon="" text="Evaluatie (voor een cijfer)"/>
+<topic id="342" parent="338" x="161.7296" y="1287.7244" icon="" text="Onderwijsleerpakketten"/>
+<topic id="343" parent="338" x="412.21475" y="1399.4396" icon="" text="Informatie bestuderen"/>
+<topic id="344" parent="338" x="237.67949" y="1424.1808" icon="" text="Oefenen (zonder cijfer)"/>
+<topic id="345" parent="338" x="378.59332" y="1473.0388" icon="" text="Evaluatieopdrachten\Nvoor een cijfer"/>
+<topic id="346" parent="338" x="79.8212" y="1368.5433" icon="" text="Onderwijsleerpakketten"/>
+<topic id="347" parent="337" x="576.0076" y="1417.8269" icon="" text="Ondersteuning"/>
+<topic id="348" parent="347" x="551.80927" y="1484.3114" icon="" text="Vakinformatie"/>
+<topic id="349" parent="347" x="417.41016" y="1550.906" icon="" text="Planning &amp; begeleiding"/>
+<topic id="350" parent="347" x="459.36874" y="1619.8513" icon="" text="Agenda"/>
+<topic id="351" parent="347" x="326.31598" y="1627.343" icon="" text="Mededelingen"/>
+<topic id="352" parent="347" x="609.8827" y="1805.0208" icon="" text="Tools"/>
+<topic id="353" parent="347" x="237.78177" y="1701.6321" icon="" text="Help"/>
+<topic id="354" parent="175" x="559.0193" y="612.59265" icon="" text="Project"/>
+<topic id="355" parent="354" x="565.0052" y="681.0117" icon="" text="Functionaliteiten"/>
+<topic id="356" parent="355" x="317.9973" y="1108.842" icon="" text="Informatie aanbieden"/>
+<topic id="357" parent="356" x="224.04446" y="1152.653" icon="" text="Basisstof"/>
+<topic id="358" parent="356" x="145.31723" y="1208.539" icon="" text="Herhalingsstof"/>
+<topic id="359" parent="356" x="4.8816833" y="1192.7412" icon="" text="Extra stof"/>
+<topic id="360" parent="355" x="187.92953" y="1489.6533" icon="" text="Oefeningen aanbieden"/>
+<topic id="361" parent="360" x="157.38734" y="1555.1512" icon="" text="Bestuderingsvraag"/>
+<topic id="362" parent="360" x="123.56551" y="1627.6824" icon="" text="Verwerkingsopdracht"/>
+<topic id="363" parent="360" x="-30.23085" y="1569.0573" icon="" text="Uitwerking van de\Nstudent inzien"/>
+<topic id="364" parent="355" x="27.927612" y="1448.0383" icon="" text="Evaluatie (voor een cijfer)"/>
+<topic id="365" parent="364" x="-62.090324" y="1490.0144" icon="" text="Toets"/>
+<topic id="366" parent="364" x="-172.09451" y="1483.3077" icon="" text="Opdracht"/>
+<topic id="367" parent="364" x="-192.10107" y="1550.6394" icon="" text="Verslag"/>
+<topic id="368" parent="364" x="-47.0439" y="1654.021" icon="" text="Uitwerking van de\Nstudent inzien"/>
+<topic id="369" parent="355" x="834.8517" y="5328.4795" icon="" text="Onderwijsleerpakketten"/>
+<topic id="370" parent="369" x="1529.9423" y="1382.9293" icon="" text="Complete toepassing"/>
+<topic id="371" parent="369" x="1454.2587" y="1441.1672" icon="" text="Oefenprogramma"/>
+<topic id="372" parent="369" x="1393.2467" y="1501.1179" icon="" text="Simulatieprogramma"/>
+<topic id="373" parent="369" x="1693.705" y="1354.2603" icon="" text="Toetsprogramma"/>
+<topic id="374" parent="355" x="834.8517" y="5434.8794" icon="" text="Informatie bestuderen"/>
+<topic id="375" parent="355" x="834.8517" y="5477.439" icon="" text="Oefenen (zonder cijfer)"/>
+<topic id="376" parent="355" x="834.8517" y="5527.9985" icon="" text="Evaluatieopdrachten\Nvoor een cijfer"/>
+<topic id="377" parent="355" x="834.8517" y="5578.558" icon="" text="Onderwijsleerpakketten"/>
+<topic id="378" parent="354" x="378.31985" y="870.6583" icon="" text="Ondersteuning"/>
+<topic id="379" parent="378" x="283.2576" y="914.9866" icon="" text="Vakinformatie"/>
+<topic id="380" parent="378" x="89.970764" y="921.50214" icon="" text="Planning &amp; begeleiding"/>
+<topic id="381" parent="378" x="212.79675" y="1067.9211" icon="" text="Agenda"/>
+<topic id="382" parent="378" x="101.99609" y="999.51025" icon="" text="Mededelingen"/>
+<topic id="383" parent="378" x="116.04077" y="1090.7367" icon="" text="Tools"/>
+<topic id="384" parent="378" x="-13.548279" y="975.65924" icon="" text="Help"/>
+<topic id="385" parent="175" x="491.14502" y="6161.12" icon="" text="Practicum"/>
+<topic id="386" parent="385" x="1844.767" y="29.468727" icon="" text="Functionaliteiten"/>
+<topic id="387" parent="386" x="1996.4423" y="2.724289" icon="" text="Informatie aanbieden"/>
+<topic id="388" parent="386" x="1900.01" y="-49.42639" icon="" text="Oefeningen aanbieden"/>
+<topic id="389" parent="386" x="2018.3938" y="75.9919" icon="" text="Evaluatie (voor een cijfer)"/>
+<topic id="390" parent="386" x="1945.909" y="-114.97707" icon="" text="Onderwijsleerpakketten"/>
+<topic id="391" parent="386" x="2112.1855" y="-42.185867" icon="" text="Informatie bestuderen"/>
+<topic id="392" parent="386" x="2166.6204" y="29.468756" icon="" text="Oefenen (zonder cijfer)"/>
+<topic id="393" parent="386" x="2099.1396" y="148.08461" icon="" text="Evaluatieopdrachten\Nvoor een cijfer"/>
+<topic id="394" parent="386" x="1991.7952" y="-180.50928" icon="" text="Onderwijsleerpakketten"/>
+<topic id="395" parent="385" x="1731.3921" y="-66.772766" icon="" text="Ondersteuning"/>
+<topic id="396" parent="395" x="1743.3896" y="-134.81398" icon="" text="Vakinformatie"/>
+<topic id="397" parent="395" x="1757.2847" y="-213.61644" icon="" text="Planning &amp; begeleiding"/>
+<topic id="398" parent="395" x="1884.0596" y="-248.71465" icon="" text="Agenda"/>
+<topic id="399" parent="395" x="1771.1733" y="-292.38324" icon="" text="Mededelingen"/>
+<topic id="400" parent="395" x="1877.8501" y="-320.44525" icon="" text="Tools"/>
+<topic id="401" parent="395" x="1731.3922" y="-355.33276" icon="" text="Help"/>
+<topic id="402" parent="175" x="491.14502" y="6772.96" icon="" text="Werkstuk"/>
+<topic id="403" parent="402" x="1979.8215" y="203.21423" icon="" text="Functionaliteiten"/>
+<topic id="404" parent="403" x="2093.869" y="244.72412" icon="" text="Informatie aanbieden"/>
+<topic id="405" parent="403" x="2027.2551" y="304.9358" icon="" text="Oefeningen aanbieden"/>
+<topic id="406" parent="403" x="2230.1748" y="203.21423" icon="" text="Evaluatie (voor een cijfer)"/>
+<topic id="407" parent="403" x="2092.435" y="364.04315" icon="" text="Onderwijsleerpakketten"/>
+<topic id="408" parent="403" x="2225.6675" y="292.69482" icon="" text="Informatie bestuderen"/>
+<topic id="409" parent="403" x="2224.3696" y="89.1796" icon="" text="Oefenen (zonder cijfer)"/>
+<topic id="410" parent="403" x="2143.5432" y="437.0331" icon="" text="Evaluatieopdrachten\Nvoor een cijfer"/>
+<topic id="411" parent="403" x="2331.9304" y="141.12793" icon="" text="Onderwijsleerpakketten"/>
+<topic id="412" parent="402" x="2128.4697" y="-117.45453" icon="" text="Ondersteuning"/>
+<topic id="413" parent="412" x="2235.737" y="-156.49667" icon="" text="Vakinformatie"/>
+<topic id="414" parent="412" x="2278.9458" y="-90.92152" icon="" text="Planning &amp; begeleiding"/>
+<topic id="415" parent="412" x="2185.1086" y="-215.55585" icon="" text="Agenda"/>
+<topic id="416" parent="412" x="2348.5002" y="-197.5391" icon="" text="Mededelingen"/>
+<topic id="417" parent="412" x="2254.9463" y="-268.18335" icon="" text="Tools"/>
+<topic id="418" parent="412" x="2322.2407" y="-27.097694" icon="" text="Help"/>
+<topic id="419" parent="175" x="491.14502" y="7384.8" icon="" text="Groepswerk"/>
+<topic id="420" parent="419" x="2024.3281" y="-268.7119" icon="" text="Functionaliteiten"/>
+<topic id="421" parent="420" x="2091.1448" y="-324.77768" icon="" text="Informatie aanbieden"/>
+<topic id="422" parent="420" x="2057.929" y="-394.1121" icon="" text="Oefeningen aanbieden"/>
+<topic id="423" parent="420" x="2096.4482" y="-466.86035" icon="" text="Evaluatie (voor een cijfer)"/>
+<topic id="424" parent="420" x="2250.9912" y="-374.40665" icon="" text="Onderwijsleerpakketten"/>
+<topic id="425" parent="420" x="2354.04" y="-326.84897" icon="" text="Informatie bestuderen"/>
+<topic id="426" parent="420" x="2071.0593" y="-533.7375" icon="" text="Oefenen (zonder cijfer)"/>
+<topic id="427" parent="420" x="2305.8987" y="-465.86963" icon="" text="Evaluatieopdrachten\Nvoor een cijfer"/>
+<topic id="428" parent="420" x="2449.1816" y="-268.71188" icon="" text="Onderwijsleerpakketten"/>
+<topic id="429" parent="419" x="2277.023" y="374.87595" icon="" text="Ondersteuning"/>
+<topic id="430" parent="429" x="2372.0852" y="419.20422" icon="" text="Vakinformatie"/>
+<topic id="431" parent="429" x="2446.0474" y="360.08823" icon="" text="Planning &amp; begeleiding"/>
+<topic id="432" parent="429" x="2314.8381" y="478.77203" icon="" text="Agenda"/>
+<topic id="433" parent="429" x="2447.8264" y="473.48944" icon="" text="Mededelingen"/>
+<topic id="434" parent="429" x="2388.6687" y="534.32263" icon="" text="Tools"/>
+<topic id="435" parent="429" x="2505.5964" y="415.17963" icon="" text="Help"/>
+<topic id="436" parent="175" x="491.14502" y="7996.6396" icon="" text="Doceren"/>
+<topic id="437" parent="436" x="2150.3584" y="522.9384" icon="" text="Functionaliteiten"/>
+<topic id="438" parent="437" x="2217.175" y="579.0042" icon="" text="Informatie aanbieden"/>
+<topic id="439" parent="437" x="2183.9592" y="648.33856" icon="" text="Oefeningen aanbieden"/>
+<topic id="440" parent="437" x="2222.4785" y="721.0868" icon="" text="Evaluatie (voor een cijfer)"/>
+<topic id="441" parent="437" x="2377.0215" y="628.6332" icon="" text="Onderwijsleerpakketten"/>
+<topic id="442" parent="437" x="2480.0703" y="581.07556" icon="" text="Informatie bestuderen"/>
+<topic id="443" parent="437" x="2197.0896" y="787.964" icon="" text="Oefenen (zonder cijfer)"/>
+<topic id="444" parent="437" x="2431.9287" y="720.0962" icon="" text="Evaluatieopdrachten\Nvoor een cijfer"/>
+<topic id="445" parent="437" x="2575.212" y="522.9385" icon="" text="Onderwijsleerpakketten"/>
+<topic id="446" parent="436" x="2401.1362" y="70.180786" icon="" text="Ondersteuning"/>
+<topic id="447" parent="446" x="2549.9897" y="70.18079" icon="" text="Vakinformatie"/>
+<topic id="448" parent="446" x="2467.8083" y="14.236156" icon="" text="Planning &amp; begeleiding"/>
+<topic id="449" parent="446" x="2473.1487" y="120.604385" icon="" text="Agenda"/>
+<topic id="450" parent="446" x="2515.5945" y="184.6391" icon="" text="Mededelingen"/>
+<topic id="451" parent="446" x="2566.0242" y="-25.017311" icon="" text="Tools"/>
+<topic id="452" parent="446" x="2619.138" y="128.59418" icon="" text="Help"/>
+<topic id="453" parent="175" x="491.14502" y="8608.4795" icon="" text="Demonstreren"/>
+<topic id="454" parent="453" x="2407.4539" y="277.69934" icon="" text="Functionaliteiten"/>
+<topic id="455" parent="454" x="2559.129" y="304.44376" icon="" text="Informatie aanbieden"/>
+<topic id="456" parent="454" x="2619.994" y="240.22284" icon="" text="Oefeningen aanbieden"/>
+<topic id="457" parent="454" x="2677.673" y="350.10443" icon="" text="Evaluatie (voor een cijfer)"/>
+<topic id="458" parent="454" x="2734.3071" y="190.11926" icon="" text="Onderwijsleerpakketten"/>
+<topic id="459" parent="454" x="2667.471" y="427.8203" icon="" text="Informatie bestuderen"/>
+<topic id="460" parent="454" x="2809.3074" y="277.69937" icon="" text="Oefenen (zonder cijfer)"/>
+<topic id="461" parent="454" x="2770.5835" y="108.36932" icon="" text="Evaluatieopdrachten\Nvoor een cijfer"/>
+<topic id="462" parent="454" x="2850.2183" y="396.33774" icon="" text="Onderwijsleerpakketten"/>
+<topic id="463" parent="453" x="2450.504" y="-76.39785" icon="" text="Ondersteuning"/>
+<topic id="464" parent="463" x="2584.467" y="-100.019165" icon="" text="Vakinformatie"/>
+<topic id="465" parent="463" x="2505.698" y="-155.22324" icon="" text="Planning &amp; begeleiding"/>
+<topic id="466" parent="463" x="2676.1404" y="-56.65721" icon="" text="Agenda"/>
+<topic id="467" parent="463" x="2551.3975" y="-220.48892" icon="" text="Mededelingen"/>
+<topic id="468" parent="463" x="2658.6348" y="-152.15129" icon="" text="Tools"/>
+<topic id="469" parent="463" x="2644.275" y="13.958984" icon="" text="Help"/>
+<topic id="470" parent="175" x="491.14502" y="8935.68" icon="" text="Voordrachtsvormen"/>
+<topic id="471" parent="1" x="642.9655" y="-6.242569" icon="" text="Werkvormen"/>
+<topic id="472" parent="471" x="769.8341" y="213.50021" icon="" text="Werkvormen HO"/>
+<topic id="473" parent="471" x="1509.1183" y="-82.0211" icon="" text="Werkvormen MBO"/>
+<topic id="474" parent="471" x="1544.1703" y="-165.14925" icon="" text="Werkvormen VO"/>
+<topic id="475" parent="471" x="1471.6936" y="-484.7088" icon="" text="Werkvormen PO"/>
+<topic id="476" parent="1" x="306.2917" y="9148.4795" icon="" text="Leerplanontwikkeling"/>
+<topic id="477" parent="1" x="432.99725" y="252.74118" icon="" text="Pedagogy /\NDidactiek\Nvoorbeeld"/>
+<topic id="478" parent="477" x="484.14502" y="9191.04" icon="" text="Klassikale Instructie"/>
+<topic id="479" parent="477" x="477.60602" y="330.0058" icon="" text="Oefenen"/>
+<topic id="480" parent="477" x="432.99728" y="717.3012" icon="" text="Excursie"/>
+<topic id="481" parent="477" x="484.14502" y="9318.722" icon="" text="Samenwerkend Leren"/>
+<topic id="482" parent="477" x="484.14502" y="9361.282" icon="" text="Onderzoekend Leren"/>
+<topic id="483" parent="477" x="484.14502" y="9403.843" icon="" text="Practicum"/>
+<topic id="484" parent="477" x="484.14502" y="9446.403" icon="" text="Leren A.H.V. Een Casus"/>
+<topic id="485" parent="477" x="484.14502" y="9488.964" icon="" text="Discussie"/>
+<topic id="486" parent="477" x="484.14502" y="9531.524" icon="" text="Discussie"/>
+<topic id="487" parent="477" x="484.14502" y="9582.085" icon="" text="Probleemoplossend\NLeren"/>
+<topic id="488" parent="477" x="484.14502" y="9632.6455" icon="" text="Simulatie"/>
+<topic id="489" parent="477" x="484.14502" y="9675.206" icon="" text="Zelfstandig Werken"/>
+<topic id="490" parent="0" x="-29.780075" y="-245.61879" palette="3" colorinfo="3" icon="" text="Content Knowledge"/>
+<topic id="491" parent="490" x="-116.61263" y="-295.75162" icon="" text="Leerlijnen"/>
+<topic id="492" parent="490" x="-214.83841" y="-245.61885" icon="" text="Leerplanevaluatie"/>
+<topic id="493" parent="492" x="-377.69174" y="-245.6189" icon="" text="Projectnummer"/>
+<topic id="494" parent="492" x="-289.53278" y="-297.92044" icon="" text="Projectleden"/>
+<topic id="495" parent="492" x="-289.2889" y="-183.14752" icon="" text="Titel van het te\Nevalueren leerplan"/>
+<topic id="496" parent="492" x="-387.29163" y="-345.1848" icon="" text="Evaluatievragen"/>
+<topic id="497" parent="496" x="-472.75882" y="-394.52936" icon="" text="Kwaliteitsaspect"/>
+<topic id="498" parent="497" x="-555.7378" y="-442.43732" icon="" text="Relevantie"/>
+<topic id="499" parent="497" x="-617.2688" y="-381.88647" icon="" text="Consistentie"/>
+<topic id="500" parent="497" x="-539.76587" y="-510.58917" icon="" text="Verwachte effectiviteit"/>
+<topic id="501" parent="497" x="-727.60565" y="-439.46588" icon="" text="Werkelijke bruikbaarheid"/>
+<topic id="502" parent="497" x="-720.1751" y="-328.23453" icon="" text="Werkelijke effectiviteit"/>
+<topic id="503" parent="496" x="-535.9328" y="-332.18045" icon="" text="Ontwikkelfase"/>
+<topic id="504" parent="503" x="-611.5467" y="-279.2351" icon="" text="Ontwerp-specificaties"/>
+<topic id="505" parent="503" x="-637.94244" y="-210.61024" icon="" text="Globaal ontwerp"/>
+<topic id="506" parent="503" x="-806.8734" y="-259.58224" icon="" text="Gedeeltelijk in detail\Nuitgewerkt product"/>
+<topic id="507" parent="503" x="-698.6914" y="-138.21246" icon="" text="Volledig\Nuitgewerkt\Nproduct"/>
+<topic id="508" parent="492" x="-445.95938" y="-183.69026" icon="" text="Methode"/>
+<topic id="509" parent="508" x="-549.5517" y="-155.93283" icon="" text="Screening"/>
+<topic id="510" parent="509" x="-627.124" y="-45.148155" icon="" text="Het ontwikkelteam vergelijkt zelf het ontwikkelde\Nmateriaal met een checklist van gewenste kenmerken\Nvan onderdelen van het leerplan."/>
+<topic id="511" parent="508" x="-572.58887" y="35.6382" icon="" text="Focusgroep"/>
+<topic id="512" parent="511" x="-623.22107" y="123.33563" icon="" text="Respondenten (bijvoorbeeld deskundigen, docenten)\Ngeven een reactie op het leerplan aan de hand van een\Nrichtlijn met punten waarop het team commentaar en\Nsuggesties wenst."/>
+<topic id="513" parent="508" x="-829.7776" y="-150.11066" icon="" text="Walk through"/>
+<topic id="514" parent="513" x="-1036.1509" y="-132.0554" icon="" text="Respondent(en) doorlopen samen met\Nontwikkelaar(s) het leerplan."/>
+<topic id="515" parent="508" x="-748.1167" y="27.88237" icon="" text="Micro-evaluatie"/>
+<topic id="516" parent="515" x="-984.8312" y="48.592125" icon="" text="Een kleine groep eindgebruikers gebruikt een\Ngedeelte van het ontwikkelde materiaal buiten\Nde normale praktijksituatie."/>
+<topic id="517" parent="508" x="-853.13855" y="-74.58709" icon="" text="Try-out"/>
+<topic id="518" parent="517" x="-1133.6116" y="-50.048973" icon="" text="Eindgebruikers zetten de\Nontwikkelde materialen binnen de\Nwerkelijke praktijksituatie in."/>
+<topic id="519" parent="492" x="-379.94003" y="-107.082275" icon="" text="Activiteiten en\Nrespondenten"/>
+<topic id="520" parent="519" x="-415.638" y="26.143997" icon="" text="Checklist nalopen"/>
+<topic id="521" parent="520" x="-369.53958" y="198.18613" icon="" text="Een leerplan langslopen aan de hand van\Neen lijst met aandachtspunten."/>
+<topic id="522" parent="520" x="-480.27655" y="267.37775" icon="" text="Voordelen"/>
+<topic id="523" parent="522" x="-500.47473" y="342.75818" icon="" text="Doelmatig: het bevordert systematische\Nreflectie op ontwikkelde materiaal."/>
+<topic id="524" parent="520" x="-581.4049" y="223.697" icon="" text="Nadelen"/>
+<topic id="525" parent="524" x="-706.00397" y="269.04724" icon="" text="Resultaten afhankelijk van de\Nontwikkelaar die de checklist invult."/>
+<topic id="526" parent="519" x="-805.05347" y="190.58508" icon="" text="Interviewen"/>
+<topic id="527" parent="526" x="-1043.8005" y="211.47267" icon="" text="Het houden van een vraaggesprek met als doel het\Nverzamelen van informatie uit mededelingen van de\Nondervraagde persoon of personen."/>
+<topic id="528" parent="526" x="-926.6267" y="275.7115" icon="" text="Voordelen"/>
+<topic id="529" parent="528" x="-1023.4319" y="343.4951" icon="" text="Geschikt voor veel, open en ingewikkelde vragen,\Nmogelijkheid tot doorvragen, respondenten kunnen op\Nelkaar reageren (in groepsinterview)."/>
+<topic id="530" parent="526" x="-883.90173" y="407.21857" icon="" text="Nadelen"/>
+<topic id="531" parent="530" x="-910.9745" y="481.6002" icon="" text="Niet anoniem, gevoelig voor sociale\Nwenselijkheid, weinig respondenten"/>
+<topic id="532" parent="519" x="-424.9746" y="407.66144" icon="" text="Vragenlijst afnemen"/>
+<topic id="533" parent="532" x="-431.66193" y="484.0973" icon="" text="Het schriftelijk of digitaal afnemen\Nvan een lijst met vragen."/>
+<topic id="534" parent="532" x="-439.67703" y="575.70935" icon="" text="Voordelen"/>
+<topic id="535" parent="534" x="-447.06332" y="660.1342" icon="" text="Veel respondenten, anoniem, makkelijk te\Norganiseren, geen directe invloed van de\Nonderzoeker op de respondent."/>
+<topic id="536" parent="532" x="-539.3885" y="544.01434" icon="" text="Nadelen"/>
+<topic id="537" parent="536" x="-739.6621" y="579.3278" icon="" text="Ongeschikt voor open en ingewikkelde vragen,\Nminder mogelijkheid tot doorvragen, geen\Ncontrole op het invullen, respondenten kunnen\Nniet op elkaar reageren."/>
+<topic id="538" parent="519" x="-897.0375" y="134.04398" icon="" text="Observeren"/>
+<topic id="539" parent="538" x="-1146.8907" y="134.0439" icon="" text="Elke gerichte vorm van\Nwaarnemen van gedrag."/>
+<topic id="540" parent="538" x="-1151.0902" y="280.72125" icon="" text="Voordelen"/>
+<topic id="541" parent="540" x="-1358.4435" y="280.7212" icon="" text="Kan op directe manier rijke informatie\Nopleveren over de lesuitvoering."/>
+<topic id="542" parent="538" x="-1214.783" y="48.90423" icon="" text="Nadelen"/>
+<topic id="543" parent="542" x="-1331.9135" y="17.519176" icon="" text="kost veel tijd en\Norganisatie;"/>
+<topic id="544" parent="542" x="-1414.9442" y="102.537186" icon="" text="afhankelijk van kwaliteit en betrokkenheid\Nvan observator (de observator heeft\Ninvloed op de lesuitvoering)."/>
+<topic id="545" parent="519" x="-712.657" y="368.08618" icon="" text="Toets of\Nleerverslag\Nmaken"/>
+<topic id="546" parent="545" x="-742.3555" y="707.5394" icon="" text="Het afnemen van een\Ntentamen/examen/overhoring of laten\Nmaken een werkstuk/verslag/portfolio."/>
+<topic id="547" parent="545" x="-992.6117" y="564.11224" icon="" text="Voordelen"/>
+<topic id="548" parent="547" x="-1086.4087" y="629.7894" icon="" text="biedt inzicht in leereffecten bij\Nleerlingen en/of docenten\Nzonder directe toetsing;"/>
+<topic id="549" parent="547" x="-1202.642" y="545.7368" icon="" text="kan inzicht geven in de manier waarop de\Nrespondenten de aangeboden leerstof\Ninterpreteren en verwerken;"/>
+<topic id="550" parent="547" x="-1069.0249" y="727.9805" icon="" text="kan wijzen op leerervaringen en\N-effecten die niet voorzien waren."/>
+<topic id="551" parent="545" x="-1063.9995" y="430.03714" icon="" text="Nadelen"/>
+<topic id="552" parent="551" x="-1254.7195" y="446.72287" icon="" text="afhankelijk van de eerlijkheid van de\Nverslaglegger (kans op sociaal\Nwenselijke antwoorden);"/>
+<topic id="553" parent="551" x="-1421.4448" y="367.0097" icon="" text="moeilijk om bijvoorbeeld tegenvallende\Nresultaten terug te koppelen naar\Ntekortkomingen in het lesmateriaal."/>
+<topic id="554" parent="519" x="-577.9837" y="437.03748" icon="" text="Logboek bijhouden"/>
+<topic id="555" parent="554" x="-547.9362" y="780.48474" icon="" text="In een logboek houden docenten en/of cursisten gedurende\Nof direct na afloop van de les bij welke activiteiten ze\Nuitvoeren en wat hun reactie daarop is."/>
+<topic id="556" parent="554" x="-881.42786" y="649.5111" icon="" text="Voordelen"/>
+<topic id="557" parent="556" x="-914.9924" y="774.77515" icon="" text="doelmatig;"/>
+<topic id="558" parent="556" x="-974.73755" y="849.6141" icon="" text="geeft informatie over\Nlesuitvoering en voorbereiding;"/>
+<topic id="559" parent="556" x="-1165.0107" y="813.23755" icon="" text="geeft gedetailleerde\Ninformatie per les;"/>
+<topic id="560" parent="556" x="-958.5596" y="937.3695" icon="" text="kan als kapstok dienen bij het\Nhouden van interviews."/>
+<topic id="561" parent="554" x="-725.2721" y="841.7084" icon="" text="Nadelen"/>
+<topic id="562" parent="561" x="-702.9589" y="924.9825" icon="" text="opbrengst hangt af van\Nvraagstelling door de evaluator en\Nbereidheid van leerkrachten;"/>
+<topic id="563" parent="561" x="-789.4142" y="1017.937" icon="" text="afhankelijk van de eerlijkheid van\Nde respondent (kans op sociaal\Nwenselijke antwoorden);"/>
+<topic id="564" parent="561" x="-680.61115" y="1094.9939" icon="" text="veel werk voor de respondent, dat tevens\Nom de nodige discipline vraagt;"/>
+<topic id="565" parent="561" x="-841.27405" y="1160.4204" icon="" text="verwerken en interpreteren van\Nlogboekgegevens kost relatief veel tijd."/>
+<topic id="566" parent="492" x="-556.2749" y="-587.0555" icon="" text="Planning en begroting"/>
+<topic id="567" parent="492" x="-725.9226" y="-540.6936" icon="" text="Leerplanevaluatie\NTaakhulp"/>
+<topic id="568" parent="490" x="-58.764656" y="-353.79074" icon="" text="Kerndoelen PO"/>
+<topic id="569" parent="490" x="-222.91331" y="-357.1244" icon="" text="Kerndoelen VO"/>
+<topic id="570" parent="490" x="-127.867516" y="-415.5113" icon="" text="Eindtermen"/>
+<topic id="571" parent="490" x="-97.13911" y="-497.00616" icon="" text="Content / Inhoudsdomein\N/ Vak voorbreeld"/>
+<topic id="572" parent="571" x="-117.33923" y="-572.3941" icon="" text="Aardrijkskunde"/>
+<topic id="573" parent="571" x="-49.521034" y="-627.83575" icon="" text="Geschiedenis"/>
+<topic id="574" parent="571" x="-219.82988" y="-619.69696" icon="" text="Natuur-/Scheikunde"/>
+<topic id="575" parent="571" x="-148.40651" y="-688.33875" icon="" text="Nederlands – Schrijven"/>
+<topic id="576" parent="571" x="-30.34237" y="-746.29504" icon="" text="Nederlands – Literatuur"/>
+<topic id="577" parent="571" x="-309.1703" y="-674.9215" icon="" text="Wiskunde"/>
+<topic id="578" parent="571" x="-192.5912" y="-759.25867" icon="" text="Biologie"/>
+<topic id="579" parent="571" x="-124.74334" y="-812.5241" icon="" text="Maatschappijleer"/>
+<topic id="580" parent="571" x="-347.23816" y="-747.10535" icon="" text="Lichamelijke Opvoeding"/>
+<topic id="581" parent="571" x="74.45191" y="-794.2106" icon="" text="Tekenen/Handvaardigheid"/>
+<topic id="582" parent="571" x="-278.32767" y="-810.83405" icon="" text="Muziek"/>
+<topic id="583" parent="571" x="-434.67764" y="-691.8842" icon="" text="Economie"/>
+<topic id="584" parent="571" x="-4.505829" y="-842.7183" icon="" text="Engels"/>
+<topic id="585" parent="571" x="-200.10632" y="-881.28516" icon="" text="Duits"/>
+<topic id="586" parent="0" x="-26.760056" y="-134.71936" palette="4" colorinfo="4" icon="" text="Technology"/>
+<topic id="587" parent="586" x="-107.63638" y="-88.02539" icon="" text="Rollen"/>
+<topic id="588" parent="586" x="-55.723454" y="-26.626534" icon="" text="Leerobjecten"/>
+<topic id="589" parent="586" x="-224.42268" y="-117.426094" icon="" text="Standaarden"/>
+<topic id="590" parent="586" x="-197.5735" y="-36.10016" icon="" text="Scenario's"/>
+<topic id="591" parent="586" x="-124.62844" y="34.79364" icon="" text="Flexibility"/>
+<topic id="592" parent="586" x="-113.22506" y="102.84122" icon="" text="Evaluatie"/>
+<topic id="593" parent="586" x="-262.71143" y="63.26735" icon="" text="Instrumenten"/>
+<topic id="594" parent="586" x="-220.50046" y="141.97058" icon="" text="Systemen"/>
+<topic id="595" parent="586" x="-116.887535" y="201.64084" icon="" text="Technology /\NTechnologie / ICT\Nvoorbeeld"/>
+<topic id="596" parent="595" x="-143.34225" y="300.37112" icon="" text="Video Clips\N(Opnemen En\NBewerken)"/>
+<topic id="597" parent="595" x="-262.1226" y="285.4923" icon="" text="Wiki"/>
+<topic id="598" parent="595" x="-54.348366" y="373.46594" icon="" text="Concept\NMapping\NSoftware"/>
+<topic id="599" parent="595" x="-187.79959" y="396.46997" icon="" text="Tekenprogramma"/>
+<topic id="600" parent="595" x="-48.02089" y="458.65488" icon="" text="Tekstverwerker"/>
+<topic id="601" parent="595" x="-190.92487" y="477.95166" icon="" text="Spreadsheet"/>
+<topic id="602" parent="595" x="-88.58562" y="525.1339" icon="" text="Presentatiesoftware"/>
+<topic id="603" parent="595" x="58.33828" y="505.14102" icon="" text="Weblog"/>
+<topic id="604" parent="595" x="-272.83456" y="536.07007" icon="" text="Virtuele Werkruimte"/>
+<topic id="605" parent="595" x="-151.11804" y="592.8961" icon="" text="Podcast (Opnemen\NEn Bewerken)"/>
+<topic id="606" parent="595" x="-116.88761" y="666.20087" icon="" text="Smartboard"/>
+<topic id="607" parent="595" x="14.097282" y="690.4832" icon="" text="Digitale Camera"/>
+</topics>
+<relations/>
+</mindmap>
+</simplemind-mindmaps>

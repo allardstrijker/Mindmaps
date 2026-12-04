@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><simplemind-mindmaps doc-version="3" generator="SimpleMindAndroid" gen-version="1.7.5">
+<mindmap>
+<meta>
+<guid guid="354968070FFEF26AC3868A2B319A4E02"/>
+<title text="Arrangeren"/>
+<page>
+<visual-area x="-440.554" y="-662.0274" width="1373.3728" height="975.8722"/>
+</page>
+<style key="system.soft-palette"/>
+<auto-numbering style="disabled"/>
+<scrollstate zoom="152" x="-255.0" y="-482.0"/>
+<selection type="node" id="0"/>
+<main-centraltheme id="0"/>
+</meta>
+<topics>
+<topic id="0" parent="-1" x="9.61156" y="-14.722024" palette="1" colorinfo="1" icon="" text="Arrangeren"/>
+<topic id="1" parent="0" x="110.49504" y="43.523083" palette="2" colorinfo="2" icon="" text="Leerarrangement"/>
+<topic id="2" parent="0" x="-100.4118" y="-78.24403" palette="3" colorinfo="3" icon="" text="Taakgebaseerd\Narrangement"/>
+<topic id="3" parent="0" x="-82.569016" y="38.498463" palette="4" colorinfo="4" icon="" text="Taak"/>
+<topic id="4" parent="3" x="-160.64793" y="83.577354" icon="" text="Introductie"/>
+<topic id="5" parent="3" x="-182.60791" y="11.693142" icon="" text="Onderwerp"/>
+<topic id="6" parent="3" x="-111.48902" y="146.42934" icon="" text="Korte samenvatting"/>
+<topic id="7" parent="3" x="-272.7458" y="55.1368" icon="" text="Leerdoelen"/>
+<topic id="8" parent="3" x="-184.51363" y="215.07169" icon="" text="Vereiste kennis en\Nvaardigheden"/>
+<topic id="9" parent="3" x="-310.44873" y="-22.561676" icon="" text="Doel en eindprodukt"/>
+<topic id="10" parent="3" x="-291.48712" y="135.9186" icon="" text="wat wordt er van de\Nstudent verwacht"/>
+<topic id="11" parent="3" x="-175.76956" y="294.56482" icon="" text="Beoordeling"/>
+<topic id="12" parent="3" x="-403.12732" y="38.498512" icon="" text="Criteria"/>
+<topic id="13" parent="3" x="-370.32288" y="204.63324" icon="" text="Ondersteuning"/>
+<topic id="14" parent="3" x="-309.61572" y="265.54517" icon="" text="Voorbeelden"/>
+<topic id="15" parent="0" x="112.16554" y="-73.931595" palette="5" colorinfo="5" icon="" text="Complexe opdracht (Unic)"/>
+<topic id="16" parent="15" x="198.56448" y="-123.81406" icon="" text="Product"/>
+<topic id="17" parent="16" x="278.35413" y="-169.88063" icon="" text="Specificaties"/>
+<topic id="18" parent="16" x="340.25208" y="-111.418015" icon="" text="Beoordelingscriteria"/>
+<topic id="19" parent="15" x="265.37848" y="-46.91604" icon="" text="Werkwijze"/>
+<topic id="20" parent="19" x="386.38098" y="-25.580051" icon="" text="Stappenplan"/>
+<topic id="21" parent="20" x="520.4759" y="-1.9355202" icon="" text="Taak vaststellen"/>
+<topic id="22" parent="20" x="482.0839" y="-70.20706" icon="" text="Informatie zoeken"/>
+<topic id="23" parent="20" x="441.47424" y="53.101223" icon="" text="Informatie verwerken"/>
+<topic id="24" parent="20" x="642.1938" y="-47.960815" icon="" text="Informatie bewerken"/>
+<topic id="25" parent="20" x="558.4302" y="-124.91272" icon="" text="Informatie verstrekken"/>
+<topic id="26" parent="20" x="500.69092" y="110.64917" icon="" text="Evalueren"/>
+<topic id="27" parent="19" x="377.3187" y="112.95109" icon="" text="Deadlines"/>
+<topic id="28" parent="19" x="454.5935" y="-179.40585" icon="" text="Verplicht docentcontact"/>
+<topic id="29" parent="15" x="141.14885" y="-182.09875" icon="" text="Bronnenlijst"/>
+<topic id="30" parent="29" x="159.18277" y="-249.40225" icon="" text="Verplicht"/>
+<topic id="31" parent="29" x="96.46997" y="-304.85303" icon="" text="Facultatief"/>
+<topic id="32" parent="15" x="338.76105" y="-232.59547" icon="" text="Leerversterkers"/>
+<topic id="33" parent="32" x="411.59222" y="-283.5924" icon="" text="Verplicht"/>
+<topic id="34" parent="32" x="514.47723" y="-247.96864" icon="" text="Facultatief"/>
+<topic id="35" parent="15" x="240.22911" y="-295.7442" icon="" text="Metadata"/>
+<topic id="36" parent="35" x="276.80963" y="-359.10352" icon="" text="opleiding"/>
+<topic id="37" parent="35" x="240.22911" y="-424.3042" icon="" text="Leerjaar"/>
+<topic id="38" parent="35" x="386.21283" y="-380.02795" icon="" text="Profiel"/>
+<topic id="39" parent="35" x="339.85272" y="-438.02148" icon="" text="Vak"/>
+<topic id="40" parent="15" x="480.65576" y="-331.95123" icon="" text="Titel"/>
+<topic id="41" parent="40" x="546.80286" y="-378.26794" icon="" text="Plaatje"/>
+<topic id="42" parent="40" x="581.15326" y="-314.23083" icon="" text="Introductie"/>
+<topic id="43" parent="40" x="499.57028" y="-439.2207" icon="" text="Thema"/>
+<topic id="44" parent="40" x="662.5792" y="-364.02927" icon="" text="Hoofdvraag"/>
+<topic id="45" parent="40" x="629.92914" y="-436.4736" icon="" text="Duur+slu"/>
+<topic id="46" parent="40" x="561.4293" y="-505.17072" icon="" text="Werkvorm"/>
+<topic id="47" parent="15" x="609.7123" y="-207.24884" icon="" text="Opdracht"/>
+<topic id="48" parent="47" x="716.6107" y="-235.8922" icon="" text="Toelichting"/>
+<topic id="49" parent="48" x="850.39215" y="-271.73883" icon="" text="Verwijzen naar\Nbronnen / kennisbank"/>
+<topic id="50" parent="47" x="701.4829" y="-164.45552" icon="" text="Globale aanpak"/>
+<topic id="51" parent="50" x="807.91125" y="-114.827194" icon="" text="Verwijzen naar\Ngereedschapskist"/>
+<topic id="52" parent="15" x="270.02136" y="-507.6369" icon="" text="Benodigde voorkennis\Nen vaardigheden"/>
+<topic id="53" parent="52" x="297.10602" y="-582.0514" icon="" text="Need to know"/>
+<topic id="54" parent="52" x="246.19774" y="-642.7474" icon="" text="Nice to know"/>
+<topic id="55" parent="15" x="612.9917" y="60.264297" icon="" text="Leerdoelen"/>
+<topic id="56" parent="55" x="723.44806" y="89.86097" icon="" text="Eindtermen"/>
+<topic id="57" parent="55" x="702.63763" y="18.461693" icon="" text="Begrippen"/>
+<topic id="58" parent="55" x="679.3092" y="154.9755" icon="" text="Vaardigheden"/>
+</topics>
+<relations/>
+</mindmap>
+</simplemind-mindmaps>

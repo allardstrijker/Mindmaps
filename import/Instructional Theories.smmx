@@ -1,0 +1,165 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><simplemind-mindmaps doc-version="3" generator="SimpleMindAndroid" gen-version="1.7.5">
+<mindmap>
+<meta>
+<guid guid="FB455237E7B4FED380D62EDFD5058AA7"/>
+<title text="Instructional Theories"/>
+<page>
+<visual-area x="-674.6969" y="-578.8395" width="2367.9673" height="1799.2511"/>
+</page>
+<style key="system.soft-palette"/>
+<auto-numbering style="disabled"/>
+<scrollstate zoom="10" x="-138.0" y="-410.0"/>
+<selection type="node" id="0"/>
+<main-centraltheme id="0"/>
+</meta>
+<topics>
+<topic id="0" parent="-1" x="235.60037" y="28.93337" palette="1" colorinfo="1" icon="" text="Instructional Theories"/>
+<topic id="1" parent="0" x="351.22977" y="95.69203" palette="2" colorinfo="2" icon="" text="Learner-Centered\NApproaches"/>
+<topic id="2" parent="1" x="466.15945" y="162.04672" icon="" text="Adaptive Instructional Design (Schwartz,\NLin, Brophy &amp; Bransford, 1992)"/>
+<topic id="3" parent="2" x="575.144" y="224.96896" icon="" text="1. Look Ahead &amp;\NReflect Back"/>
+<topic id="4" parent="2" x="683.0128" y="162.04672" icon="" text="2. Present\NInitial\NChallenge"/>
+<topic id="5" parent="2" x="513.82605" y="293.00952" icon="" text="3. Generate Ideas"/>
+<topic id="6" parent="2" x="697.7566" y="295.7594" icon="" text="4. Present Multiple\NPerspectives"/>
+<topic id="7" parent="2" x="577.85223" y="355.50427" icon="" text="5. Research and Revise"/>
+<topic id="8" parent="2" x="849.01276" y="162.04672" icon="" text="6. Test Your Mettle"/>
+<topic id="9" parent="2" x="784.6665" y="218.20813" icon="" text="7. Go Public"/>
+<topic id="10" parent="2" x="769.9008" y="80.65951" icon="" text="8. Progressive Deepening"/>
+<topic id="11" parent="2" x="564.5791" y="432.45255" icon="" text="9. General Reflection\Nand Decisions"/>
+<topic id="12" parent="2" x="766.5223" y="372.36304" icon="" text="10. Assessment"/>
+<topic id="13" parent="1" x="550.2643" y="78.27878" icon="" text="Collaborative\NProblem-Solving (Nelson,\N1992)"/>
+<topic id="14" parent="13" x="645.1321" y="11.851639" icon="" text="1. Build Readiness"/>
+<topic id="15" parent="13" x="670.42993" y="-64.929016" icon="" text="2. Form and\NNorm Groups"/>
+<topic id="16" parent="13" x="806.01056" y="-14.805237" icon="" text="3. Determine\NPreliminary\NProblem"/>
+<topic id="17" parent="13" x="734.6531" y="-141.46716" icon="" text="4. Define and\NAssign Roles"/>
+<topic id="18" parent="13" x="938.6211" y="44.30198" icon="" text="5. Engage in\NProblem-Solving"/>
+<topic id="19" parent="13" x="848.73254" y="-94.04193" icon="" text="6. Finalize Solution"/>
+<topic id="20" parent="13" x="996.93976" y="117.357834" icon="" text="7. Synthesize and Reflect"/>
+<topic id="21" parent="13" x="943.22876" y="221.30617" icon="" text="8. Assess Products\Nand Processes"/>
+<topic id="22" parent="13" x="977.6602" y="-36.2416" icon="" text="9. Provide Closure"/>
+<topic id="23" parent="1" x="462.5227" y="511.04285" icon="" text="Eight Events of Student-Centered\NLearning (Hirumi, 2002, 1998, 1996)"/>
+<topic id="24" parent="23" x="482.7433" y="586.5071" icon="" text="1. Set Learning Challenge"/>
+<topic id="25" parent="23" x="386.51096" y="642.6991" icon="" text="2. Negotiate Goals\Nand Objectives"/>
+<topic id="26" parent="23" x="592.39453" y="640.9146" icon="" text="3. Negotiate\NLearning Strategy"/>
+<topic id="27" parent="23" x="513.8005" y="702.4141" icon="" text="4. Construct Knowledge"/>
+<topic id="28" parent="23" x="418.54224" y="760.4686" icon="" text="5. Negotiate\NPerformance\NCriteria"/>
+<topic id="29" parent="23" x="581.30664" y="765.7758" icon="" text="6. Assess Learning"/>
+<topic id="30" parent="23" x="750.8274" y="677.49567" icon="" text="7. Provide\NFeedback (Steps\N1-6)"/>
+<topic id="31" parent="23" x="517.61163" y="823.4677" icon="" text="8. Communicate Results"/>
+<topic id="32" parent="1" x="775.091" y="451.35382" icon="" text="Inquiry Training (Joyce,\NWeil, &amp; Showers, 1992)"/>
+<topic id="33" parent="32" x="857.82965" y="520.7798" icon="" text="1. Confrontation\Nwith the Problem"/>
+<topic id="34" parent="32" x="960.13684" y="467.54324" icon="" text="2. Data Verification"/>
+<topic id="35" parent="32" x="787.0073" y="587.5579" icon="" text="3. Data Experimentation"/>
+<topic id="36" parent="32" x="973.7602" y="590.4635" icon="" text="4. Organizing,\NFormulating and\NExplanation"/>
+<topic id="37" parent="32" x="1096.8677" y="508.09174" icon="" text="5. Analysis of\Ninquiry process"/>
+<topic id="38" parent="1" x="896.2058" y="294.0471" icon="" text="WebQuest (Dodge, 1998)"/>
+<topic id="39" parent="38" x="1009.9195" y="335.4355" icon="" text="1. Introduction"/>
+<topic id="40" parent="38" x="1070.2664" y="263.3555" icon="" text="2. Task"/>
+<topic id="41" parent="38" x="943.56616" y="395.61172" icon="" text="3. Process"/>
+<topic id="42" parent="38" x="1162.9976" y="317.38834" icon="" text="4. Resources"/>
+<topic id="43" parent="38" x="1102.9658" y="390.46088" icon="" text="5. Evaluation"/>
+<topic id="44" parent="1" x="1118.929" y="28.527115" icon="" text="Constructivist Learning\N(Jonassen, 1992)"/>
+<topic id="45" parent="44" x="1298.3325" y="12.831352" icon="" text="1. Select Problem"/>
+<topic id="46" parent="44" x="1232.3253" y="81.404724" icon="" text="2. Provide Related Cases"/>
+<topic id="47" parent="44" x="1194.5228" y="-34.90364" icon="" text="3. Provide Information"/>
+<topic id="48" parent="44" x="1233.2832" y="-107.75491" icon="" text="4. Provide\NCognitive Tools"/>
+<topic id="49" parent="44" x="1298.405" y="154.19762" icon="" text="5. Provide\NConversation\NTools"/>
+<topic id="50" parent="44" x="1418.5737" y="54.742653" icon="" text="6. Provide Social Support"/>
+<topic id="51" parent="1" x="1077.9711" y="-99.03763" icon="" text="BSCS 5E Model\N(Bybee, 2002)"/>
+<topic id="52" parent="51" x="1141.9612" y="-163.0277" icon="" text="1. Engage"/>
+<topic id="53" parent="51" x="1185.4296" y="-227.10161" icon="" text="2. Explore"/>
+<topic id="54" parent="51" x="1301.6017" y="-180.4325" icon="" text="3. Explain"/>
+<topic id="55" parent="51" x="1359.5498" y="-74.40266" icon="" text="4. Elaborate"/>
+<topic id="56" parent="51" x="1236.9723" y="-288.52783" icon="" text="5. Evaluate"/>
+<topic id="57" parent="1" x="759.1482" y="802.2276" icon="" text="Problem-Based Learning\N(Barrows, 1985)"/>
+<topic id="58" parent="57" x="800.6754" y="874.1548" icon="" text="1. Start New Class"/>
+<topic id="59" parent="57" x="759.1482" y="938.78766" icon="" text="2. Start a New Problem"/>
+<topic id="60" parent="57" x="988.38275" y="863.6509" icon="" text="3. Problem Follow-Up"/>
+<topic id="61" parent="57" x="951.00226" y="936.5653" icon="" text="4. Performance\NPresentation(s)"/>
+<topic id="62" parent="57" x="759.1482" y="1034.7876" icon="" text="5. After\NConclusion of\NProblem"/>
+<topic id="63" parent="1" x="935.79724" y="680.2595" icon="" text="Inductive Thinking\N(Taba, 1967)"/>
+<topic id="64" parent="63" x="1001.2787" y="745.74097" icon="" text="1. Concept Formation"/>
+<topic id="65" parent="63" x="1117.0344" y="696.1157" icon="" text="2. Interpretation of Data"/>
+<topic id="66" parent="63" x="1093.3594" y="812.46985" icon="" text="3. Application\Nof Principles"/>
+<topic id="67" parent="1" x="1236.6459" y="251.81482" icon="" text="Jurisprudential Inquiry\N(Oliver &amp; Shaver, 1971)"/>
+<topic id="68" parent="67" x="1412.2291" y="282.77487" icon="" text="1. Orientation to the Case"/>
+<topic id="69" parent="67" x="1342.9207" y="340.99" icon="" text="2. Identifying the Issues"/>
+<topic id="70" parent="67" x="1442.5603" y="215.50656" icon="" text="3. Taking Positions"/>
+<topic id="71" parent="67" x="1371.1372" y="412.09537" icon="" text="4. Exploring the Stance(s)"/>
+<topic id="72" parent="67" x="1486.8531" y="135.1413" icon="" text="5. Refining and\NQualifying the\NPositions"/>
+<topic id="73" parent="67" x="1580.8435" y="344.04233" icon="" text="6. Testing Factual Assumptions\NBehind Qualified Positions"/>
+<topic id="74" parent="1" x="566.0375" y="897.3652" icon="" text="Case-Based Reasoning\N(Aamodt &amp; Plaza, 1994)"/>
+<topic id="75" parent="74" x="588.3445" y="980.61597" icon="" text="1. Present New\NCase/Problem"/>
+<topic id="76" parent="74" x="525.12463" y="1050.054" icon="" text="2. Retrieve Similar Cases"/>
+<topic id="77" parent="74" x="622.47656" y="1107.9987" icon="" text="3. Reuse Information"/>
+<topic id="78" parent="74" x="478.85065" y="1136.909" icon="" text="4. Revise\NProposed\NSolution"/>
+<topic id="79" parent="74" x="645.28784" y="1193.1316" icon="" text="5. Retain Useful\NExperiences"/>
+<topic id="80" parent="0" x="129.30548" y="-32.436012" palette="3" colorinfo="3" icon="" text="Experiential Approaches"/>
+<topic id="81" parent="80" x="26.995857" y="-91.50453" icon="" text="Experiential Learning\N(Pfeiffer &amp; Jones, 1975)"/>
+<topic id="82" parent="81" x="-69.17031" y="-147.02612" icon="" text="1. Experience"/>
+<topic id="83" parent="81" x="-135.85748" y="-91.504585" icon="" text="2. Publish"/>
+<topic id="84" parent="81" x="-3.540453" y="-205.46762" icon="" text="3. Process"/>
+<topic id="85" parent="81" x="-155.6354" y="-196.9468" icon="" text="4. Internalize"/>
+<topic id="86" parent="81" x="-225.89493" y="-136.09607" icon="" text="5. Generalize"/>
+<topic id="87" parent="81" x="-199.59497" y="-30.789791" icon="" text="6. Apply"/>
+<topic id="88" parent="80" x="-58.439545" y="0.6684303" icon="" text="Simulation Model (Joyce,\NWeil, &amp; Showers, 1992)"/>
+<topic id="89" parent="88" x="-133.4505" y="63.610035" icon="" text="1. Orientation"/>
+<topic id="90" parent="88" x="-277.02325" y="19.79195" icon="" text="2. Participant Training"/>
+<topic id="91" parent="88" x="-167.32156" y="130.42883" icon="" text="3. Simulation Operations"/>
+<topic id="92" parent="88" x="-303.61993" y="89.90669" icon="" text="4. Participant Debriefing"/>
+<topic id="93" parent="88" x="-362.5639" y="-52.95699" icon="" text="5. Appraise and\Nredesign the simulation"/>
+<topic id="94" parent="80" x="39.830315" y="-278.26706" icon="" text="Learning by Doing (Schank,\NBerman &amp; Macpherson, 1999)"/>
+<topic id="95" parent="94" x="12.71188" y="-352.77435" icon="" text="1. Define Goals"/>
+<topic id="96" parent="94" x="63.65783" y="-413.39963" icon="" text="2. Set Mission"/>
+<topic id="97" parent="94" x="-113.00323" y="-406.50967" icon="" text="3. Present Cover Story"/>
+<topic id="98" parent="94" x="-28.341545" y="-465.56775" icon="" text="4. Establish Roles"/>
+<topic id="99" parent="94" x="81.02528" y="-511.89536" icon="" text="5. Operate Scenarios"/>
+<topic id="100" parent="94" x="-62.551727" y="-559.55945" icon="" text="6. Provide Resources"/>
+<topic id="101" parent="0" x="120.15379" y="95.586494" palette="4" colorinfo="4" icon="" text="Teacher-Directed\NApproaches"/>
+<topic id="102" parent="101" x="72.24423" y="178.56827" icon="" text="Nine Events of Instruction\N(Gagne, 1974, 1977)"/>
+<topic id="103" parent="102" x="30.7373" y="250.46037" icon="" text="1. Gain Attention"/>
+<topic id="104" parent="102" x="72.244225" y="323.12827" icon="" text="2. Inform Learner\Nof Objective(s)"/>
+<topic id="105" parent="102" x="-134.20007" y="233.88487" icon="" text="3. Recall Prior\NKnowledge"/>
+<topic id="106" parent="102" x="-73.72989" y="324.5424" icon="" text="4. Present\NStimulus\NMaterials"/>
+<topic id="107" parent="102" x="11.698448" y="404.5281" icon="" text="5. Provide\NLearning\NGuidance"/>
+<topic id="108" parent="102" x="-246.33167" y="294.52045" icon="" text="6. Elicit Performance"/>
+<topic id="109" parent="102" x="144.21454" y="447.1653" icon="" text="7. Provide Feedback"/>
+<topic id="110" parent="102" x="-149.52592" y="400.33844" icon="" text="8. Assess Performance"/>
+<topic id="111" parent="102" x="-70.282455" y="484.21768" icon="" text="9. Enhance\NRetention and\NTransfer"/>
+<topic id="112" parent="101" x="-311.417" y="211.22559" icon="" text="Direct Instruction (Joyce,\NWeil, &amp; Showers, 1992)"/>
+<topic id="113" parent="112" x="-453.06323" y="249.1796" icon="" text="1. Orientation"/>
+<topic id="114" parent="112" x="-455.13712" y="172.71593" icon="" text="2. Presentation"/>
+<topic id="115" parent="112" x="-419.95898" y="319.76758" icon="" text="3. Structured Practice"/>
+<topic id="116" parent="112" x="-603.77026" y="211.22563" icon="" text="4. Guided Practice"/>
+<topic id="117" parent="112" x="-555.63837" y="122.33633" icon="" text="5. Independent Practice"/>
+<topic id="118" parent="101" x="-6.650543" y="568.82654" icon="" text="Elements of Lesson\NDesign (Hunter, 1990)"/>
+<topic id="119" parent="118" x="-26.848812" y="644.20746" icon="" text="1. Anticipatory Set"/>
+<topic id="120" parent="118" x="-47.559673" y="721.50134" icon="" text="2. Objective and Purpose"/>
+<topic id="121" parent="118" x="-154.26253" y="672.18555" icon="" text="3. Input"/>
+<topic id="122" parent="118" x="49.769917" y="779.39075" icon="" text="4. Modeling"/>
+<topic id="123" parent="118" x="-91.289986" y="801.37134" icon="" text="5. Check for\NUnderstanding"/>
+<topic id="124" parent="118" x="-219.62209" y="747.5308" icon="" text="6. Guided Practice"/>
+<topic id="125" parent="118" x="70.49229" y="856.7278" icon="" text="7. Independent Practice"/>
+<topic id="126" parent="0" x="359.09027" y="-42.363564" palette="5" colorinfo="5" icon="" text="Alternative Approaches"/>
+<topic id="127" parent="126" x="458.64188" y="-99.83972" icon="" text="4Mat System\N(McCarthy, 1987)"/>
+<topic id="128" parent="127" x="554.65344" y="-155.27203" icon="" text="1. Create an experience"/>
+<topic id="129" parent="127" x="493.37747" y="-229.47476" icon="" text="2.\NReflect/Analyze\Nexperience"/>
+<topic id="130" parent="127" x="665.8561" y="-219.47491" icon="" text="3. Integrate\Nreflective\Nanalysis"/>
+<topic id="131" parent="127" x="584.25476" y="-317.40768" icon="" text="4. Develop\Nconcepts/skills"/>
+<topic id="132" parent="127" x="747.1441" y="-301.8512" icon="" text="5. Practice\Ndefined “givens”"/>
+<topic id="133" parent="127" x="573.2081" y="-414.60788" icon="" text="6. Practice\Nadding\Nsomething"/>
+<topic id="134" parent="127" x="830.8595" y="-199.57516" icon="" text="7. Analyze application"/>
+<topic id="135" parent="127" x="713.9407" y="-404.09305" icon="" text="8. Apply to new\Nexperience"/>
+<topic id="136" parent="126" x="445.0237" y="-363.07147" icon="" text="SQR (Maier, 1996)"/>
+<topic id="137" parent="136" x="426.96072" y="-430.48352" icon="" text="1. Summarize"/>
+<topic id="138" parent="136" x="500.82846" y="-482.74512" icon="" text="2. Question"/>
+<topic id="139" parent="136" x="368.13477" y="-496.24707" icon="" text="3. Response"/>
+<topic id="140" parent="126" x="947.3098" y="-146.08258" icon="" text="SQ3R (Robinson, 1961)"/>
+<topic id="141" parent="140" x="1012.8311" y="-201.06148" icon="" text="1. Survey"/>
+<topic id="142" parent="140" x="1049.3173" y="-267.65033" icon="" text="2. Question"/>
+<topic id="143" parent="140" x="1100.2308" y="-328.32678" icon="" text="3. Read"/>
+<topic id="144" parent="140" x="1151.8182" y="-389.80627" icon="" text="4. Recite"/>
+<topic id="145" parent="140" x="1340.2335" y="-251.3662" icon="" text="5. Review"/>
+</topics>
+<relations/>
+</mindmap>
+</simplemind-mindmaps>

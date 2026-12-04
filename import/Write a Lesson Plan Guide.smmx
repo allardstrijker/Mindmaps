@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><simplemind-mindmaps doc-version="3" generator="SimpleMindAndroid" gen-version="1.7.5">
+<mindmap>
+<meta>
+<guid guid="E451289BC9E627EA2465AFAB8C4AA80D"/>
+<title text="Write a Lesson\NPlan Guide"/>
+<page>
+<visual-area x="69.44406" y="-2136.4084" width="1759.7708" height="2030.2444"/>
+</page>
+<style key="system.soft-palette"/>
+<auto-numbering style="disabled"/>
+<scrollstate zoom="80" x="616.0" y="-2058.0"/>
+<selection type="node" id="0"/>
+<main-centraltheme id="0"/>
+</meta>
+<topics>
+<topic id="0" parent="-1" x="671.4984" y="-1481.7595" palette="1" colorinfo="1" icon="" text="Write a Lesson\NPlan Guide"/>
+<topic id="1" parent="0" x="795.7174" y="-1410.0416" palette="2" colorinfo="2" icon="" text="How to Develop a\NLesson Plan"/>
+<topic id="2" parent="1" x="935.4103" y="-1329.3899" icon="" text="We have received several questions regarding how to\Nwrite a good lesson plan. We went ahead and asked our\Nexperts, did some research, and have included some tips\Nand guidelines below."/>
+<topic id="3" parent="1" x="968.985" y="-1440.5934" icon="" text="To begin, ask yourself\Nthree basic questions:"/>
+<topic id="4" parent="3" x="1130.3573" y="-1469.0477" icon="" text="Where are your\Nstudents going?"/>
+<topic id="5" parent="3" x="1034.7255" y="-1534.4805" icon="" text="How are they\Ngoing to get there?"/>
+<topic id="6" parent="3" x="1222.1163" y="-1395.9595" icon="" text="How will you know\Nwhen they've arrived?"/>
+<topic id="7" parent="1" x="866.99567" y="-1214.2062" icon="" text="Then begin to think about each of the following\Ncategories which form the organization of the plan.\NWhile planning, use the questions below to guide\Nyou during each stage."/>
+<topic id="8" parent="0" x="565.6536" y="-1542.869" palette="3" colorinfo="3" icon="" text="Goals"/>
+<topic id="9" parent="8" x="409.41995" y="-1633.0706" icon="" text="Goals determine purpose, aim, and rationale for what you and your\Nstudents will engage in during class time. Use this section to express the\Nintermediate lesson goals that draw upon previous plans and activities\Nand set the stage by preparing students for future activities and further\Nknowledge acquisition. The goals are typically written as broad\Neducational or unit goals adhering to State or National curriculum\Nstandards."/>
+<topic id="10" parent="8" x="421.812" y="-1504.3268" icon="" text="What are the broader objectives, aims, or\Ngoals of the unit plan/curriculum?"/>
+<topic id="11" parent="8" x="490.06683" y="-1750.5421" icon="" text="What are your\Ngoals for this unit?"/>
+<topic id="12" parent="8" x="210.58334" y="-1447.7283" icon="" text="What do you expect students to be able\Nto do by the end of this unit?"/>
+<topic id="13" parent="0" x="561.13434" y="-1418.0408" palette="4" colorinfo="4" icon="" text="Objectives"/>
+<topic id="14" parent="13" x="433.83234" y="-1344.543" icon="" text="This section focuses on what your students will do to acquire further\Nknowledge and skills. The objectives for the daily lesson plan are\Ndrawn from the broader aims of the unit plan but are achieved over a\Nwell defined time period."/>
+<topic id="15" parent="13" x="499.08676" y="-1247.5665" icon="" text="What will students be able to\Ndo during this lesson?"/>
+<topic id="16" parent="13" x="418.48447" y="-1170.964" icon="" text="Under what conditions will students'\Nperformance be accomplished?"/>
+<topic id="17" parent="13" x="214.87073" y="-1256.5754" icon="" text="What is the degree or criterion on the basis\Nof which satisfactory attainment of the\Nobjectives will be judged?"/>
+<topic id="18" parent="13" x="470.94983" y="-1081.4678" icon="" text="How will students demonstrate that\Nthey have learned and understood the\Nobjectives of the lesson?"/>
+<topic id="19" parent="0" x="783.4849" y="-1546.4149" palette="5" colorinfo="5" icon="" text="Prerequisites"/>
+<topic id="20" parent="19" x="904.16296" y="-1630.9146" icon="" text="Prerequisites can be useful when considering the readiness\Nstate of your students. Prerequisites allow you, and other\Nteachers replicating your lesson plan, to factor in necessary\Nprep activities to make sure that students can meet the\Nlesson objectives."/>
+<topic id="21" parent="19" x="835.3135" y="-1739.8414" icon="" text="What must students already be able\Nto do before this lesson?"/>
+<topic id="22" parent="19" x="944.73083" y="-1825.7008" icon="" text="What concepts have to be\Nmastered in advance to\Naccomplish the lesson\Nobjectives?"/>
+<topic id="23" parent="0" x="645.7991" y="-1775.5051" palette="6" colorinfo="6" icon="" text="Materials"/>
+<topic id="24" parent="23" x="568.103" y="-1886.4668" icon="" text="This section has two functions: it helps other teachers quickly\Ndetermine a) how much preparation time, resources, and\Nmanagement will be involved in carrying out this plan and b) what\Nmaterials, books, equipment, and resources they will need to have\Nready. A complete list of materials, including full citations of textbooks\Nor story books used, worksheets, and any other special considerations\Nare most useful."/>
+<topic id="25" parent="23" x="624.9842" y="-2013.4218" icon="" text="What materials\Nwill be needed?"/>
+<topic id="26" parent="23" x="839.22925" y="-2006.0261" icon="" text="What textbooks or story books are\Nneeded? (please include full\Nbibliographic citations)"/>
+<topic id="27" parent="23" x="674.2876" y="-2101.1284" icon="" text="What needs to be prepared in advance?\N(typical for science classes and cooking\Nor baking activities)"/>
+<topic id="28" parent="0" x="671.4984" y="-1147.0594" palette="7" colorinfo="7" icon="" text="Lesson Description"/>
+<topic id="29" parent="28" x="671.4984" y="-992.3844" icon="" text="This section provides an opportunity for the author of the lesson to\Nshare some thoughts, experience, and advice with other teachers. It\Nalso provides a general overview of the lesson in terms of topic\Nfocus, activities, and purpose."/>
+<topic id="30" parent="28" x="671.4984" y="-888.3844" icon="" text="What is unique\Nabout this lesson?"/>
+<topic id="31" parent="28" x="506.5639" y="-911.50854" icon="" text="How did your\Nstudents like it?"/>
+<topic id="32" parent="28" x="939.09045" y="-879.46735" icon="" text="What level of learning is covered by this lesson\Nplan? (Think of Bloom's Taxonomy: knowledge,\Ncomprehension, application, analysis,\Nsynthesis, or evaluation.)"/>
+<topic id="33" parent="0" x="840.2871" y="-1119.7911" palette="2" colorinfo="2" icon="" text="Lesson Procedure"/>
+<topic id="34" parent="33" x="1166.8436" y="-1000.9343" icon="" text="This section provides a detailed, step-by-step description of how to\Nreplicate the lesson and achieve lesson plan objectives. This is usually\Nintended for the teacher and provides suggestions on how to proceed with\Nimplementation of the lesson plan. It also focuses on what the teacher\Nshould have students do during the lesson. This section is basically\Ndivided into several components: an introduction, a main activity, and\Nclosure. There are several elaborations on this. We have linked to some\Nsample lesson plans to guide you through this stage of planning."/>
+<topic id="35" parent="33" x="786.2415" y="-813.28265" icon="" text="Introduction"/>
+<topic id="36" parent="35" x="772.83276" y="-737.2378" icon="" text="How will you introduce the ideas and\Nobjectives of this lesson?"/>
+<topic id="37" parent="35" x="754.0643" y="-630.79596" icon="" text="How will you get students'\Nattention and motivate them in\Norder to hold their attention?"/>
+<topic id="38" parent="35" x="884.62823" y="-542.9677" icon="" text="How can you tie lesson objectives\Nwith student interests and past\Nclassroom activities?"/>
+<topic id="39" parent="35" x="556.2068" y="-620.2604" icon="" text="What will be\Nexpected of\Nstudents?"/>
+<topic id="40" parent="33" x="998.52185" y="-780.4559" icon="" text="Main Activity"/>
+<topic id="41" parent="40" x="1032.57" y="-707.43964" icon="" text="What is the focus\Nof the lesson?"/>
+<topic id="42" parent="40" x="1094.4982" y="-614.2201" icon="" text="How would you describe the flow\Nof the lesson to another teacher\Nwho will replicate it?"/>
+<topic id="43" parent="40" x="1250.1627" y="-688.86615" icon="" text="What does the teacher do to\Nfacilitate learning and manage\Nthe various activities?"/>
+<topic id="44" parent="40" x="1129.3536" y="-499.88644" icon="" text="What are some good and bad\Nexamples to illustrate what you are\Npresenting to students?"/>
+<topic id="45" parent="40" x="966.73193" y="-417.09436" icon="" text="How can this material be presented to\Nensure each student will benefit from\Nthe learning experience?"/>
+<topic id="46" parent="33" x="1214.0203" y="-858.10046" icon="" text="Rule of Thumb # 1:"/>
+<topic id="47" parent="46" x="1311.9099" y="-789.55743" icon="" text="Take into consideration what students are\Nlearning (a new skill, a rule or formula, a\Nconcept/fact/idea, an attitude, or a value)."/>
+<topic id="48" parent="46" x="1441.9463" y="-878.04144" icon="" text="Choose one of the following techniques\Nto plan the lesson content based on\Nwhat your objectives are:"/>
+<topic id="49" parent="46" x="1511.8171" y="-719.2356" icon="" text="Demonstration ==&gt; list in detail and\Nsequence of the steps to be performed"/>
+<topic id="50" parent="46" x="1355.5803" y="-612.9113" icon="" text="Explanation ==&gt; outline the\Ninformation to be explained"/>
+<topic id="51" parent="46" x="1637.5487" y="-783.421" icon="" text="Discussion ==&gt; list of key questions\Nto guide the discussion"/>
+<topic id="52" parent="33" x="630.59784" y="-543.6739" icon="" text="Closure/Conclusion"/>
+<topic id="53" parent="52" x="603.4518" y="-469.0907" icon="" text="What will you use to draw the ideas\Ntogether for students at the end?"/>
+<topic id="54" parent="52" x="659.31055" y="-380.8363" icon="" text="How will you provide feedback to students\Nto correct their misunderstandings and\Nreinforce their learning?"/>
+<topic id="55" parent="52" x="394.72128" y="-433.68277" icon="" text="Follow up\NLessons/Activities"/>
+<topic id="56" parent="52" x="541.8858" y="-299.93933" icon="" text="What activities might you suggest for\Nenrichment and remediation?"/>
+<topic id="57" parent="52" x="685.6849" y="-231.26016" icon="" text="What lessons might follow as a\Nresult of this lesson?"/>
+<topic id="58" parent="33" x="1238.536" y="-430.0041" icon="" text="Assessment/Evaluation"/>
+<topic id="59" parent="58" x="1238.536" y="-313.4441" icon="" text="This section focuses on ensuring that your students have arrived at their\Nintended destination. You will need to gather some evidence that they did.\NThis usually is done by gathering students' work and assessing this work\Nusing some kind of grading rubric that is based on lesson objectives. You\Ncould also replicate some of the activities practiced as part of the lesson,\Nwithout providing the same level of guidance as during the lesson. You\Ncould always quiz students on various concepts and problems as well."/>
+<topic id="60" parent="58" x="1370.1711" y="-202.0055" icon="" text="How will you evaluate the\Nobjectives that were identified?"/>
+<topic id="61" parent="58" x="1238.536" y="-133.44409" icon="" text="Have students practiced what you are\Nasking them to do for evaluation?"/>
+<topic id="62" parent="33" x="1355.6794" y="-505.57074" icon="" text="Rule of Thumb # 2:"/>
+<topic id="63" parent="62" x="1596.2881" y="-441.09988" icon="" text="Be sure to provide students with the opportunity to practice what you\Nwill be assessing them on. You should never introduce new material\Nduring this activity. Also, avoid asking higher level thinking questions\Nif students have not yet engaged in such practice during the lesson. For\Nexample, if you expect students to apply knowledge and skills, they\Nshould first be provided with the opportunity to practice application."/>
+<topic id="64" parent="33" x="1507.936" y="-559.56744" icon="" text="--------------------------------------------------------------------------------"/>
+</topics>
+<relations/>
+</mindmap>
+</simplemind-mindmaps>

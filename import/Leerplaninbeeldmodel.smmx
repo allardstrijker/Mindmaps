@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><simplemind-mindmaps doc-version="3" generator="SimpleMindAndroid" gen-version="1.8.3">
+<mindmap>
+<meta>
+<guid guid="6583D1BA22BFB1766D3933313E27D266"/>
+<title text="Vakkernen"/>
+<page>
+<visual-area x="109.68236" y="128.8408" width="768.1509" height="614.22253"/>
+</page>
+<style key="system.soft-palette"/>
+<auto-numbering style="disabled"/>
+<scrollstate zoom="104" x="741.0" y="250.0"/>
+<selection type="node" explicit="false" id="13"/>
+<main-centraltheme id="0"/>
+</meta>
+<topics>
+<topic id="0" parent="-1" x="583.70856" y="421.99146" palette="1" colorinfo="1" icon="" text="Vakkernen"/>
+<topic id="1" parent="0" x="421.90906" y="447.90567" palette="2" colorinfo="2" icon="" text="Kerndoelen vo"/>
+<topic id="2" parent="0" x="416.78815" y="281.45337" palette="3" colorinfo="3" icon="" text="Kerndoelen po"/>
+<topic id="3" parent="2" x="406.4573" y="395.18988" icon="" text="Referentiekader TR"/>
+<topic id="4" parent="0" x="416.922" y="557.0331" palette="4" colorinfo="4" icon="" text="Eindtermen"/>
+<topic id="5" parent="0" x="591.8406" y="514.1131" palette="6" colorinfo="6" icon="" text="Vaksubkernen"/>
+<topic id="6" parent="5" x="581.9723" y="602.6367" icon="" text="Inhouden"/>
+<topic id="7" parent="6" x="507.23737" y="723.49695" icon="" text="Tussendoelen"/>
+<topic id="8" parent="0" x="760.33276" y="283.3458" palette="7" colorinfo="7" icon="" text="Werkwijzen"/>
+<topic id="9" parent="0" x="674.3487" y="221.60483" palette="2" colorinfo="2" icon="" text="Denkwijzen"/>
+<topic id="10" parent="0" x="384.9339" y="501.08594" palette="3" colorinfo="3" icon="" text="ERK"/>
+<topic id="11" parent="0" x="779.413" y="603.7893" palette="4" colorinfo="4" icon="" text="Niveau"/>
+<topic id="12" parent="0" x="817.6103" y="359.238" palette="5" colorinfo="5" icon="" text="Technologie"/>
+<topic id="13" parent="0" x="736.0998" y="453.752" palette="6" colorinfo="6" icon="" text="Didactiek"/>
+<topic id="14" parent="0" x="541.5145" y="226.61838" palette="7" colorinfo="7" icon="" text="Vakgebied"/>
+<topic id="15" parent="14" x="545.5737" y="148.40721" icon="" text="Vakspecifieke doelen"/>
+<topic id="16" parent="0" x="438.38217" y="338.32648" palette="2" colorinfo="2" icon="" text="Kennisbasis science"/>
+<topic id="17" parent="-1" x="208.78105" y="387.73114" palette="1" colorinfo="1" icon="" text="Doorlopende leerlijn"/>
+</topics>
+<relations>
+<relation source="17" target="2"/>
+<relation source="17" target="3"/>
+<relation source="17" target="1"/>
+<relation source="17" target="10"/>
+<relation source="17" target="4"/>
+<relation source="7" target="4"/>
+<relation source="7" target="10"/>
+<relation source="7" target="1"/>
+<relation source="7" target="3"/>
+<relation source="7" target="2"/>
+<relation source="7" target="11"/>
+<relation source="13" target="11"/>
+<relation source="12" target="11"/>
+<relation source="14" target="16"/>
+</relations>
+</mindmap>
+</simplemind-mindmaps>

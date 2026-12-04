@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><simplemind-mindmaps doc-version="3" generator="SimpleMindAndroid" gen-version="1.8.1">
+<mindmap>
+<meta>
+<guid guid="CE14CF8E6BA2667BBBC693DBEC86BCE3"/>
+<title text="Curriculum Vitae"/>
+<page>
+<visual-area x="-522.53314" y="-415.04523" width="1085.0319" height="784.2777"/>
+</page>
+<style key="system.soft-palette"/>
+<auto-numbering style="disabled"/>
+<scrollstate zoom="100" x="-314.0" y="-303.0"/>
+<selection type="node" explicit="false" id="0"/>
+<main-centraltheme id="0"/>
+</meta>
+<topics>
+<topic id="0" parent="-1" x="0.0" y="0.0" palette="1" colorinfo="1" icon="" text="Curriculum Vitae"/>
+<topic id="1" parent="0" x="101.25759" y="58.461098" palette="2" colorinfo="2" icon="" text="Personalia"/>
+<topic id="2" parent="1" x="182.77339" y="105.52426" icon="" text="Naam:"/>
+<topic id="3" parent="1" x="214.68584" y="38.460648" icon="" text="Adres:"/>
+<topic id="4" parent="1" x="130.2978" y="166.84065" icon="" text="Postcode + woonplaats:"/>
+<topic id="5" parent="1" x="278.91577" y="106.06447" icon="" text="Tel:"/>
+<topic id="6" parent="1" x="322.9998" y="39.061188" icon="" text="Mobiel:"/>
+<topic id="7" parent="1" x="198.79355" y="227.39835" icon="" text="Fax:"/>
+<topic id="8" parent="1" x="304.6468" y="175.88791" icon="" text="E-mail:"/>
+<topic id="9" parent="1" x="408.36404" y="85.329445" icon="" text="Geboortedatum:"/>
+<topic id="10" parent="1" x="187.85498" y="296.38547" icon="" text="Geboorteplaats:"/>
+<topic id="11" parent="1" x="394.30154" y="-20.059753" icon="" text="Nationaliteit:"/>
+<topic id="12" parent="1" x="301.85654" y="259.06006" icon="" text="Rijbewijs:"/>
+<topic id="13" parent="1" x="457.89893" y="154.02286" icon="" text="Burgerlijke staat:"/>
+<topic id="14" parent="1" x="269.38486" y="349.66608" icon="" text="Sofi-nummer:"/>
+<topic id="15" parent="0" x="-101.93327" y="-58.8512" palette="3" colorinfo="3" icon="" text="Opleidingen"/>
+<topic id="16" parent="15" x="-185.04834" y="-106.83774" icon="" text="Periode"/>
+<topic id="17" parent="16" x="-264.2083" y="-152.5408" icon="" text="Opleiding"/>
+<topic id="18" parent="16" x="-280.86298" y="-81.164345" icon="" text="Plaats"/>
+<topic id="19" parent="0" x="-101.16544" y="58.4079" palette="4" colorinfo="4" icon="" text="Cursussen"/>
+<topic id="20" parent="19" x="-183.51273" y="105.95113" icon="" text="Periode"/>
+<topic id="21" parent="20" x="-260.45538" y="150.37401" icon="" text="Cursus"/>
+<topic id="22" parent="20" x="-279.32733" y="80.27771" icon="" text="Plaats"/>
+<topic id="23" parent="0" x="102.77196" y="-59.33542" palette="5" colorinfo="5" icon="" text="Werkervaring"/>
+<topic id="24" parent="23" x="186.72575" y="-107.80617" icon="" text="Periode"/>
+<topic id="25" parent="24" x="266.29565" y="-153.74586" icon="" text="Werkgever"/>
+<topic id="26" parent="25" x="344.60446" y="-198.95746" icon="" text="Plaats"/>
+<topic id="27" parent="25" x="381.23303" y="-133.47931" icon="" text="Branche:"/>
+<topic id="28" parent="25" x="294.82562" y="-260.22104" icon="" text="Functie:"/>
+<topic id="29" parent="25" x="491.27658" y="-173.42914" icon="" text="Werkzaamheden:"/>
+<topic id="30" parent="25" x="436.781" y="-252.17561" icon="" text="Voltijd/deeltijd:"/>
+<topic id="31" parent="25" x="363.0649" y="-321.35516" icon="" text="Adres:"/>
+<topic id="32" parent="25" x="491.23456" y="-93.47368" icon="" text="Postcode:"/>
+<topic id="33" parent="25" x="331.06784" y="-395.47882" icon="" text="Telefoon:"/>
+<topic id="34" parent="0" x="-166.7716" y="-1.45796375E-5" palette="6" colorinfo="6" icon="" text="Stages"/>
+<topic id="35" parent="34" x="-303.5417" y="-2.6536458E-5" icon="" text="Naam opdracht"/>
+<topic id="36" parent="35" x="-460.761" y="-4.0281007E-5" icon="" text="opdrachtgever"/>
+<topic id="37" parent="35" x="-375.7781" y="-50.58051" icon="" text="Plaats"/>
+<topic id="38" parent="35" x="-435.8166" y="76.36894" icon="" text="Geef een omschrijving\Nvan de opdracht."/>
+<topic id="39" parent="0" x="-5.4296033E-6" y="-124.21484" palette="7" colorinfo="7" icon="" text="Automatiseringskennis"/>
+<topic id="40" parent="39" x="-4.5840084E-6" y="-195.125" icon="" text="MS Word        Uitgebreid"/>
+<topic id="41" parent="39" x="-3.6300178E-6" y="-275.125" icon="" text="Talen"/>
+<topic id="42" parent="39" x="122.92245" y="-247.13733" icon="" text="Nederlands\NMoedertaal"/>
+<topic id="43" parent="39" x="-103.32555" y="-247.35345" icon="" text="Engels"/>
+</topics>
+<relations/>
+</mindmap>
+</simplemind-mindmaps>

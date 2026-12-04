@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><simplemind-mindmaps doc-version="3" generator="SimpleMindAndroid" gen-version="1.8.1">
+<mindmap>
+<meta>
+<guid guid="F01EAD519CEB9BF832DBE966A932A74A"/>
+<title text="ICT en leerplanontwikkeling"/>
+<page>
+<visual-area x="-533.4605" y="-200.61311" width="1108.6677" height="465.90228"/>
+</page>
+<style key="system.soft-palette"/>
+<auto-numbering style="disabled"/>
+<scrollstate zoom="130" x="-273.0" y="-406.0"/>
+<selection type="node" explicit="false" id="23"/>
+<main-centraltheme id="0"/>
+</meta>
+<topics>
+<topic id="0" parent="-1" x="-13.096748" y="-2.3111904" palette="1" colorinfo="1" icon="" text="ICT en leerplanontwikkeling"/>
+<topic id="1" parent="0" x="103.863304" y="59.965508" palette="2" colorinfo="2" icon="" text="Cursusinformatie"/>
+<topic id="2" parent="1" x="185.54642" y="107.125275" icon="" text="Doel"/>
+<topic id="3" parent="1" x="280.53336" y="59.965508" icon="" text="Uitgangspunten"/>
+<topic id="4" parent="1" x="132.8734" y="168.23264" icon="" text="Auteur"/>
+<topic id="5" parent="1" x="293.5143" y="128.99283" icon="" text="Orgasnisatie"/>
+<topic id="6" parent="1" x="201.99167" y="229.92883" icon="" text="Planning"/>
+<topic id="7" parent="0" x="-101.23474" y="-58.447903" palette="3" colorinfo="3" icon="" text="Introductie"/>
+<topic id="8" parent="7" x="-185.86661" y="-107.31016" icon="" text="Doelgroep"/>
+<topic id="9" parent="7" x="-244.33632" y="-45.928185" icon="" text="Samenvatting"/>
+<topic id="10" parent="0" x="-101.485405" y="58.592632" palette="4" colorinfo="4" icon="" text="Sudiewijzer"/>
+<topic id="11" parent="10" x="-190.23697" y="109.833374" icon="" text="Leerplan in Nederland"/>
+<topic id="12" parent="10" x="-289.18045" y="58.59266" icon="" text="Onderwijsbegrippenkader"/>
+<topic id="13" parent="10" x="-158.34833" y="180.53555" icon="" text="Leermiddelen"/>
+<topic id="14" parent="10" x="-305.86383" y="153.89587" icon="" text="Arrangeren"/>
+<topic id="15" parent="10" x="-209.52505" y="245.72278" icon="" text="Leerlijnen"/>
+<topic id="16" parent="10" x="-338.8072" y="-4.9974937" icon="" text="Ict"/>
+<topic id="17" parent="10" x="-448.0634" y="119.70372" icon="" text="Leerplanontwikkeling"/>
+<topic id="18" parent="0" x="102.48332" y="-59.168774" palette="5" colorinfo="5" icon="" text="Leermiddelen"/>
+<topic id="19" parent="18" x="192.2328" y="-110.98566" icon="" text="Leerplan in Nederland"/>
+<topic id="20" parent="18" x="297.52838" y="-59.168774" icon="" text="Onderwijsbegrippenkader"/>
+<topic id="21" parent="18" x="159.31593" y="-181.0467" icon="" text="Leerlijnen"/>
+<topic id="22" parent="18" x="292.85065" y="-169.0774" icon="" text="Arrangeren"/>
+<topic id="23" parent="0" x="195.5437" y="-3.202855" palette="6" colorinfo="6" icon="" text="Opdrachten"/>
+<topic id="24" parent="23" x="377.09167" y="0.0" icon="" text="Leerplan in Nederland"/>
+<topic id="25" parent="23" x="475.63507" y="51.961525" icon="" text="Onderwijsbegrippenkader"/>
+<topic id="26" parent="23" x="387.02704" y="-118.98059" icon="" text="Leerlijnen"/>
+<topic id="27" parent="23" x="487.46112" y="-54.04678" icon="" text="Arrangeren"/>
+<topic id="28" parent="23" x="368.6325" y="187.68588" icon="" text="Gepersonaliseerd leren"/>
+</topics>
+<relations>
+<relation source="21" target="26"/>
+<relation source="22" target="27"/>
+<relation source="20" target="25"/>
+<relation source="24" target="19"/>
+</relations>
+</mindmap>
+</simplemind-mindmaps>

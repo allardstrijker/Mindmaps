@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><simplemind-mindmaps doc-version="3" generator="SimpleMindAndroid" gen-version="1.7.5">
+<mindmap>
+<meta>
+<guid guid="66847082020A528B327B35E6DFB84EB7"/>
+<title text="Kcl"/>
+<page>
+<visual-area x="-724.5786" y="-567.96936" width="1342.8551" height="993.822"/>
+</page>
+<style key="system.bright-palette"/>
+<auto-numbering style="disabled"/>
+<scrollstate zoom="100" x="-610.0" y="-276.0"/>
+<selection type="node" id="0"/>
+<main-centraltheme id="0"/>
+</meta>
+<topics>
+<topic id="0" parent="-1" x="0.0" y="0.0" palette="1" colorinfo="-1" icon="" text="Kcl">
+<style borderwidth="4.75">
+<fillcolor r="253" g="39" b="0"/>
+</style>
+<fillcolor r="253" g="39" b="0"/>
+<strokecolor r="0" g="51" b="255"/>
+</topic>
+<topic id="1" parent="0" x="83.621574" y="48.27894" palette="2" colorinfo="2" icon="" text="Slo"/>
+<topic id="2" parent="1" x="164.1359" y="94.7639" icon="" text="Analyse instrumenten"/>
+<topic id="3" parent="2" x="248.79768" y="143.6434" icon="" text="Kerndoelen"/>
+<topic id="4" parent="2" x="338.98923" y="94.7639" icon="" text="Referentiekader"/>
+<topic id="5" parent="2" x="219.92393" y="214.40173" icon="" text="Methodes"/>
+<topic id="6" parent="2" x="332.9884" y="192.25095" icon="" text="Monitor"/>
+<topic id="7" parent="2" x="397.66415" y="32.19022" icon="" text="Analyse"/>
+<topic id="8" parent="1" x="181.65802" y="22.010162" icon="" text="Monitoring"/>
+<topic id="9" parent="1" x="143.58658" y="272.07138" icon="" text="Kennismanagement"/>
+<topic id="10" parent="0" x="-89.37449" y="-51.600384" palette="3" colorinfo="3" icon="" text="Expertise"/>
+<topic id="11" parent="0" x="-93.95743" y="54.246353" palette="4" colorinfo="4" icon="" text="Slo begrippenkader"/>
+<topic id="12" parent="11" x="-179.75769" y="103.78317" icon="" text="Thema's"/>
+<topic id="13" parent="12" x="-261.16098" y="150.78139" icon="" text="Leerplankundig"/>
+<topic id="14" parent="12" x="-295.9961" y="83.28723" icon="" text="Vakspecifiek"/>
+<topic id="15" parent="11" x="-226.61823" y="30.8547" icon="" text="Topics"/>
+<topic id="16" parent="15" x="-361.11285" y="7.1396923" icon="" text="Relevante ontwikkelingen"/>
+<topic id="17" parent="15" x="-280.54944" y="-46.167" icon="" text="Trends"/>
+<topic id="18" parent="15" x="-365.1334" y="-85.37326" icon="" text="Nieuws"/>
+<topic id="19" parent="11" x="-128.1211" y="181.74683" icon="" text="Kernprogramma"/>
+<topic id="20" parent="19" x="-146.16324" y="249.08096" icon="" text="Leerplan"/>
+<topic id="21" parent="19" x="-83.4263" y="304.54486" icon="" text="Leerlijnen"/>
+<topic id="22" parent="11" x="-267.27747" y="227.56639" icon="" text="Vocabulaires"/>
+<topic id="23" parent="22" x="-324.9098" y="285.19873" icon="" text="Standaarden"/>
+<topic id="24" parent="23" x="-381.96915" y="342.2581" icon="" text="Metadata"/>
+<topic id="25" parent="22" x="-408.6308" y="227.5664" icon="" text="Ontwikkeling"/>
+<topic id="26" parent="22" x="-267.2775" y="356.1264" icon="" text="Vakken"/>
+<topic id="27" parent="22" x="-471.9168" y="282.39935" icon="" text="Niveaus"/>
+<topic id="28" parent="22" x="-332.43045" y="406.5727" icon="" text="Doelen"/>
+<topic id="29" parent="22" x="-557.1308" y="227.56644" icon="" text="Inhouden"/>
+<topic id="30" parent="11" x="-416.34668" y="111.092316" icon="" text="Linked data"/>
+<topic id="31" parent="30" x="-532.0136" y="131.48753" icon="" text="Examens"/>
+<topic id="32" parent="30" x="-500.57886" y="62.46088" icon="" text="Learning analytics"/>
+<topic id="33" parent="30" x="-635.2341" y="91.942184" icon="" text="Big data"/>
+<topic id="34" parent="30" x="-638.6519" y="170.65884" icon="" text="Gepersonaliseerd leren"/>
+<topic id="35" parent="30" x="-569.33936" y="3.9657364" icon="" text="Context"/>
+<topic id="36" parent="11" x="-470.28778" y="-46.59098" icon="" text="Onderwijsbegrippenkader"/>
+<topic id="37" parent="0" x="94.744286" y="-54.700638" palette="5" colorinfo="5" icon="" text="Documentmanagement"/>
+<topic id="38" parent="37" x="179.9171" y="-103.87518" icon="" text="Beheer"/>
+<topic id="39" parent="37" x="273.8026" y="-54.700638" icon="" text="Publicaties"/>
+<topic id="40" parent="39" x="426.65594" y="-54.700638" icon="" text="Externe publicaties"/>
+<topic id="41" parent="39" x="345.2768" y="-104.747406" icon="" text="Portalen"/>
+<topic id="42" parent="41" x="414.97873" y="-153.55324" icon="" text="Wwlmp"/>
+<topic id="43" parent="41" x="526.6301" y="-104.74743" icon="" text="Hoogbegaafdheid"/>
+<topic id="44" parent="41" x="400.95453" y="-224.14873" icon="" text="Vakportalen"/>
+<topic id="45" parent="39" x="546.34985" y="-6.6432076" icon="" text="Interne publicaties"/>
+<topic id="46" parent="37" x="123.72984" y="-162.87622" icon="" text="Leermiddelen"/>
+<topic id="47" parent="46" x="141.75421" y="-230.14407" icon="" text="Lessen"/>
+<topic id="48" parent="47" x="159.77173" y="-297.38635" icon="" text="Rekenboog"/>
+<topic id="49" parent="47" x="75.11404" y="-345.5683" icon="" text="Hoogbegaafdheid"/>
+<topic id="50" parent="47" x="180.41907" y="-374.44324" icon="" text="Vox"/>
+<topic id="51" parent="46" x="257.27704" y="-239.97974" icon="" text="Methodes"/>
+<topic id="52" parent="51" x="338.92682" y="-287.12027" icon="" text="Hoofdstukken"/>
+<topic id="53" parent="51" x="323.941" y="-355.4451" icon="" text="Paragrafen"/>
+<topic id="54" parent="46" x="53.896286" y="-423.49863" icon="" text="Professionaliseringsmateriaal"/>
+<topic id="55" parent="54" x="35.827686" y="-490.93158" icon="" text="Instrumenten"/>
+<topic id="56" parent="54" x="87.44103" y="-548.68933" icon="" text="Sites"/>
+<topic id="57" parent="46" x="203.91365" y="-462.12625" icon="" text="Toetsing en examinering"/>
+<topic id="58" parent="0" x="-5.4289544E-6" y="124.2" palette="6" colorinfo="6" icon="" text="Ketenpartners"/>
+<topic id="59" parent="58" x="-4.3010685E-5" y="354.875" icon="" text="Levernciers Leeromgevingen"/>
+<topic id="60" parent="58" x="180.32663" y="339.105" icon="" text="Uitgevers"/>
+<topic id="61" parent="58" x="-100.17387" y="399.42535" icon="" text="Kennisnet"/>
+</topics>
+<relations>
+<relation source="22" target="19"/>
+<relation source="22" target="46"/>
+<relation source="11" target="37"/>
+<relation source="37" target="1"/>
+<relation source="45" target="41"/>
+<relation source="40" target="41"/>
+</relations>
+</mindmap>
+</simplemind-mindmaps>

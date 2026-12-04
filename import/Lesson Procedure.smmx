@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="UTF-8"?><simplemind-mindmaps doc-version="3" generator="SimpleMindAndroid" gen-version="1.7.5">
+<mindmap>
+<meta>
+<guid guid="C30F41B0C16CF2397DA5BD8BA4F586CF"/>
+<title text="Lesson Procedure"/>
+<page>
+<visual-area x="759.25" y="-1452.3748" width="1062.2351" height="1858.7314"/>
+</page>
+<style key="system.soft-palette"/>
+<auto-numbering style="disabled"/>
+<scrollstate zoom="100"/>
+<selection type="node" id="0"/>
+<main-centraltheme id="0"/>
+</meta>
+<topics>
+<topic id="0" parent="-1" x="845.3517" y="-517.75903" palette="1" colorinfo="1" icon="" text="Lesson Procedure"/>
+<topic id="1" parent="0" x="1210.2051" y="-1364.4797" palette="2" colorinfo="2" icon="" text="This section provides a detailed, step-by-step description of how to\Nreplicate the lesson and achieve lesson plan objectives. This is usually\Nintended for the teacher and provides suggestions on how to proceed with\Nimplementation of the lesson plan. It also focuses on what the teacher\Nshould have students do during the lesson. This section is basically\Ndivided into several components: an introduction, a main activity, and\Nclosure. There are several elaborations on this. We have linked to some\Nsample lesson plans to guide you through this stage of planning."/>
+<topic id="2" parent="0" x="1210.2051" y="-1146.0796" palette="3" colorinfo="3" icon="" text="Introduction"/>
+<topic id="3" parent="2" x="1431.5583" y="-1257.9197" icon="" text="How will you introduce the ideas and\Nobjectives of this lesson?"/>
+<topic id="4" parent="2" x="1431.5583" y="-1191.3596" icon="" text="How will you get students'\Nattention and motivate them in\Norder to hold their attention?"/>
+<topic id="5" parent="2" x="1431.5583" y="-1116.7996" icon="" text="How can you tie lesson objectives\Nwith student interests and past\Nclassroom activities?"/>
+<topic id="6" parent="2" x="1431.5583" y="-1042.2395" icon="" text="What will be\Nexpected of\Nstudents?"/>
+<topic id="7" parent="0" x="1210.2051" y="-826.5593" palette="4" colorinfo="4" icon="" text="Main Activity"/>
+<topic id="8" parent="7" x="1436.0583" y="-975.67944" icon="" text="What is the focus\Nof the lesson?"/>
+<topic id="9" parent="7" x="1436.0583" y="-909.1194" icon="" text="How would you describe the flow\Nof the lesson to another teacher\Nwho will replicate it?"/>
+<topic id="10" parent="7" x="1436.0583" y="-834.5593" icon="" text="What does the teacher do to\Nfacilitate learning and manage\Nthe various activities?"/>
+<topic id="11" parent="7" x="1436.0583" y="-759.99927" icon="" text="What are some good and bad\Nexamples to illustrate what you are\Npresenting to students?"/>
+<topic id="12" parent="7" x="1436.0583" y="-685.4392" icon="" text="How can this material be presented to\Nensure each student will benefit from\Nthe learning experience?"/>
+<topic id="13" parent="0" x="1210.2051" y="-485.75903" palette="5" colorinfo="5" icon="" text="Rule of Thumb # 1:"/>
+<topic id="14" parent="13" x="1467.0583" y="-610.87915" icon="" text="Take into consideration what students are\Nlearning (a new skill, a rule or formula, a\Nconcept/fact/idea, an attitude, or a value)."/>
+<topic id="15" parent="13" x="1467.0583" y="-536.3191" icon="" text="Choose one of the following techniques\Nto plan the lesson content based on\Nwhat your objectives are:"/>
+<topic id="16" parent="13" x="1467.0583" y="-469.75903" icon="" text="Demonstration ==&gt; list in detail and\Nsequence of the steps to be performed"/>
+<topic id="17" parent="13" x="1467.0583" y="-411.19897" icon="" text="Explanation ==&gt; outline the\Ninformation to be explained"/>
+<topic id="18" parent="13" x="1467.0583" y="-352.63892" icon="" text="Discussion ==&gt; list of key questions\Nto guide the discussion"/>
+<topic id="19" parent="0" x="1210.2051" y="-168.95874" palette="6" colorinfo="6" icon="" text="Closure/Conclusion"/>
+<topic id="20" parent="19" x="1472.0583" y="-294.07886" icon="" text="What will you use to draw the ideas\Ntogether for students at the end?"/>
+<topic id="21" parent="19" x="1472.0583" y="-227.5188" icon="" text="How will you provide feedback to students\Nto correct their misunderstandings and\Nreinforce their learning?"/>
+<topic id="22" parent="19" x="1472.0583" y="-160.95874" icon="" text="Follow up\NLessons/Activities"/>
+<topic id="23" parent="19" x="1472.0583" y="-102.39868" icon="" text="What activities might you suggest for\Nenrichment and remediation?"/>
+<topic id="24" parent="19" x="1472.0583" y="-43.838623" icon="" text="What lessons might follow as a\Nresult of this lesson?"/>
+<topic id="25" parent="0" x="1210.2051" y="113.281494" palette="7" colorinfo="7" icon="" text="Assessment/Evaluation"/>
+<topic id="26" parent="25" x="1580.0583" y="54.721436" icon="" text="This section focuses on ensuring that your students have arrived at their\Nintended destination. You will need to gather some evidence that they did.\NThis usually is done by gathering students' work and assessing this work\Nusing some kind of grading rubric that is based on lesson objectives. You\Ncould also replicate some of the activities practiced as part of the lesson,\Nwithout providing the same level of guidance as during the lesson. You\Ncould always quiz students on various concepts and problems as well."/>
+<topic id="27" parent="25" x="1580.0583" y="153.2815" icon="" text="How will you evaluate the\Nobjectives that were identified?"/>
+<topic id="28" parent="25" x="1580.0583" y="211.84155" icon="" text="Have students practiced what you are\Nasking them to do for evaluation?"/>
+<topic id="29" parent="0" x="1210.2051" y="302.4016" palette="2" colorinfo="2" icon="" text="Rule of Thumb # 2:"/>
+<topic id="30" parent="29" x="1556.0583" y="302.4016" icon="" text="Be sure to provide students with the opportunity to practice what you\Nwill be assessing them on. You should never introduce new material\Nduring this activity. Also, avoid asking higher level thinking questions\Nif students have not yet engaged in such practice during the lesson. For\Nexample, if you expect students to apply knowledge and skills, they\Nshould first be provided with the opportunity to practice application."/>
+<topic id="31" parent="0" x="1210.2051" y="384.96167" palette="3" colorinfo="3" icon="" text="--------------------------------------------------------------------------------"/>
+</topics>
+<relations/>
+</mindmap>
+</simplemind-mindmaps>
