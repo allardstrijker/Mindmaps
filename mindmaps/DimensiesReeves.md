@@ -1,5 +1,5 @@
 ---
-title: DimensiesReeves
+title: DimePedagogische dimensies (Reeves, 2005)
 tags: Overig
 image: images/default.png
 wat_doet_het: 

@@ -1,6 +1,6 @@
 ---
-title: ChangeManagementFactors
-tags: Overig
+title: Change Management Factors
+tags: Organisatie ontwikkeling
 image: images/default.png
 wat_doet_het: 
 ---
@@ -10,7 +10,8 @@ wat_doet_het:
 ### If   the   organizational   leaders   support   the   knowledge management program, it has a much greater chance of success. 
 ## 2. Success stories
 ### By sharing success stories, buy-in can occur more easily. 
-## 3. Consequences and  incentives:   in essence,   this  is  the cost-benefit  analysis all  of  us go through before we adopt any change. If knowledge management makes life easier and people have  incentives  to engage  in  the knowledge management  processes,   they are more  likely  to welcome the change. 
+## 3. Consequences and  incentives
+### In essence,   this  is  the cost-benefit  analysis all  of  us go through before we adopt any change. If knowledge management makes life easier and people have  incentives  to engage  in  the knowledge management  processes,   they are more  likely  to welcome the change. 
 ## 4. Value proposition
 ### Prepare  specific and defendable propositions as   to how knowledge management will add lasting value to all parts of the organization. Rosenburg (2004) adds that the greater the specificity, the more likely buy-in will occur. 
 ## 5. Level of participation

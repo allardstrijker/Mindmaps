@@ -1,7 +1,7 @@
 ---
-title: Digitale geletterdheid
-tags: Overig
-image: images/default.png
+title: Digitale Geletterdheid op hoofdonderdelen
+tags: Curriculum
+image: images/OnderwijsOntwikkelingInstelling.png
 wat_doet_het: 
 ---
 

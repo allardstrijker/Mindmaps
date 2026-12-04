@@ -1,5 +1,5 @@
 ---
-title: HBS FB 2026-06-22 Deeltaken en prestaties
+title: Facility management Deeltaken en prestaties
 tags: Overig
 image: images/default.png
 wat_doet_het: 

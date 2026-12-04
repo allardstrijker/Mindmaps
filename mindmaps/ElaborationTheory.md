@@ -1,6 +1,6 @@
 ---
-title: ElaborationTheory
-tags: Overig
+title: Elabolaboration Theory (C. Reigeluth)
+tags: Onderwijsmodellen
 image: images/default.png
 wat_doet_het: 
 ---

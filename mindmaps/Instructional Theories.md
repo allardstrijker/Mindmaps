@@ -1,6 +1,6 @@
 ---
 title: Instructional Theories
-tags: Overig
+tags: Onderwijsmodellen
 image: images/default.png
 wat_doet_het: 
 ---
