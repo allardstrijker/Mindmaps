@@ -93,18 +93,36 @@ function switchMode(mode) {
   if (mode === "folders") renderFolders();
 }
 
-function renderMarkmap() {
+function loadScript(parts) {
+  const url = parts.join("/");
+  return new Promise((resolve, reject) => {
+    if (document.querySelector(`script[src="${url}"]`)) return resolve();
+    const s = document.createElement("script");
+    s.src = url;
+    s.onload = resolve;
+    s.onerror = reject;
+    document.head.appendChild(s);
+  });
+}
+
+async function renderMarkmap() {
   const svg = document.getElementById("svg-mindmap");
   svg.innerHTML = "";
-  const lib = window.markmap;
-  if (!lib || !lib.Transformer || !lib.Markmap) {
-    svg.outerHTML = "<p>Visuele bibliotheek kon niet worden geladen.</p>";
-    return;
+
+  try {
+    const base = ["https:/", "cdn.jsdelivr.net", "npm"];
+    await loadScript([...base, "d3@7"]);
+    await loadScript([...base, "markmap-lib@0.17.2"]);
+    await loadScript([...base, "markmap-view@0.17.2"]);
+
+    const { Transformer, Markmap } = window.markmap;
+    const transformer = new Transformer();
+    const { root } = transformer.transform(currentBody);
+    const mm = Markmap.create(svg, { autoFit: true, initialExpandLevel: 3 }, root);
+    setTimeout(() => mm.fit(), 100);
+  } catch (err) {
+    svg.innerHTML = "<text x='20' y='30' fill='#64748b'>Visuele bibliotheek kon niet worden geladen.</text>";
   }
-  const transformer = new lib.Transformer();
-  const { root } = transformer.transform(currentBody);
-  const mm = lib.Markmap.create(svg, { autoFit: true, initialExpandLevel: 3 }, root);
-  setTimeout(() => mm.fit(), 100);
 }
 
 function renderFolders() {
