@@ -1,11 +1,12 @@
 let allMaps = [];
 let activeTag = "Alles";
 let currentBody = "";
+let visualExpandLevel = 3;
+let currentMarkmap = null;
 
 function toGithubDev(item) {
   return ["https:/", "github.dev", "allardstrijker", "Mindmaps", "blob", "main", item.file].join("/");
 }
-
 
 async function init() {
   const res = await fetch("manifest.json");
@@ -84,7 +85,7 @@ async function openMap(index) {
 
   document.getElementById("list-view").style.display = "none";
   document.getElementById("detail-view").style.display = "block";
-  switchMode("text");
+  switchMode("rendered");
 }
 
 function showList() {
@@ -94,14 +95,14 @@ function showList() {
 
 function switchMode(mode) {
   document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.mode === mode));
+  document.getElementById("panel-rendered").style.display = mode === "rendered" ? "block" : "none";
   document.getElementById("panel-text").style.display = mode === "text" ? "block" : "none";
   document.getElementById("panel-folders").style.display = mode === "folders" ? "block" : "none";
   document.getElementById("panel-visual").style.display = mode === "visual" ? "block" : "none";
 
-  if (mode === "visual") {
-    requestAnimationFrame(() => renderMarkmap());
-  }
+  if (mode === "rendered") renderMarkdownPage();
   if (mode === "folders") renderFolders();
+  if (mode === "visual") requestAnimationFrame(() => renderMarkmap());
 }
 
 function loadScript(parts) {
@@ -116,6 +117,42 @@ function loadScript(parts) {
   });
 }
 
+async function renderMarkdownPage() {
+  const container = document.getElementById("panel-rendered");
+  try {
+    const base = ["https:/", "cdn.jsdelivr.net", "npm"];
+    await loadScript([...base, "marked@12.0.2", "marked.min.js"]);
+    container.innerHTML = window.marked.parse(currentBody);
+  } catch (err) {
+    container.innerHTML = `<pre>${currentBody}</pre>`;
+  }
+}
+
+function changeVisualLevel(val) {
+  visualExpandLevel = parseInt(val, 10);
+  renderMarkmap();
+}
+
+function fitMarkmap() {
+  if (currentMarkmap) currentMarkmap.fit();
+}
+
+function toggleVisualFullscreen() {
+  const panel = document.getElementById("panel-visual");
+  if (!document.fullscreenElement) {
+    panel.requestFullscreen().catch(() => {});
+  } else {
+    document.exitFullscreen();
+  }
+}
+
+document.addEventListener("fullscreenchange", () => {
+  const btn = document.getElementById("btn-fullscreen");
+  if (!btn) return;
+  btn.textContent = document.fullscreenElement ? "✕ Sluit volledig scherm" : "⛶ Volledig scherm";
+  setTimeout(fitMarkmap, 150);
+});
+
 async function renderMarkmap() {
   const svg = document.getElementById("svg-mindmap");
   svg.innerHTML = "";
@@ -129,11 +166,17 @@ async function renderMarkmap() {
     const { Transformer, Markmap } = window.markmap;
     const transformer = new Transformer();
     const { root } = transformer.transform(currentBody);
-    const mm = Markmap.create(svg, { autoFit: true, initialExpandLevel: 3 }, root);
-    setTimeout(() => mm.fit(), 100);
+    currentMarkmap = Markmap.create(svg, { autoFit: true, initialExpandLevel: visualExpandLevel }, root);
+    setTimeout(fitMarkmap, 100);
   } catch (err) {
     svg.innerHTML = "<text x='20' y='30' fill='#64748b'>Visuele bibliotheek kon niet worden geladen.</text>";
   }
+}
+
+function toggleAllFolders(openState) {
+  document.querySelectorAll("#folders-tree details").forEach(el => {
+    el.open = openState;
+  });
 }
 
 function renderFolders() {
@@ -171,7 +214,7 @@ function renderFolders() {
     return `<details ${isTop ? "open" : ""}><summary>${node.title}</summary>${notesHtml}${inner}</details>`;
   }
 
-  document.getElementById("panel-folders").innerHTML = root.children.map(c => buildHtml(c, true)).join("");
+  document.getElementById("folders-tree").innerHTML = root.children.map(c => buildHtml(c, true)).join("");
 }
 
 function copyText() {
