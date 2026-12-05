@@ -52,30 +52,36 @@
       </div>
     </div>
 
+    <!-- CENTRALE NIVEAUKIEZER VOOR ALLE WEERGAVES -->
+    <div class="global-level-bar">
+      <label for="level-select">Toon tot niveau:</label>
+      <select id="level-select" onchange="changeGlobalLevel(this.value)">
+        <option value="1">Niveau 1 (hoofdonderwerp)</option>
+        <option value="2">Niveau 2</option>
+        <option value="3">Niveau 3</option>
+        <option value="4">Niveau 4</option>
+        <option value="5">Niveau 5</option>
+        <option value="99" selected>Alle niveaus</option>
+      </select>
+    </div>
+
     <div id="panel-rendered" class="panel markdown-body"></div>
     <div id="panel-text" class="panel" style="display:none;"><pre id="raw-markdown"></pre></div>
 
     <div id="panel-folders" class="panel" style="display:none;">
       <div class="panel-toolbar">
-        <button class="btn btn-sm" onclick="toggleAllFolders(true)">📂 Alles openklappen</button>
-        <button class="btn btn-sm" onclick="toggleAllFolders(false)">📁 Alles dichtklappen</button>
+        <span class="toolbar-hint">Klik op een map om deze open of dicht te klappen</span>
+        <div class="toolbar-group">
+          <button class="btn btn-sm" onclick="toggleAllFolders(true)">📂 Alles openklappen</button>
+          <button class="btn btn-sm" onclick="toggleAllFolders(false)">📁 Alles dichtklappen</button>
+        </div>
       </div>
       <div id="folders-tree"></div>
     </div>
 
     <div id="panel-visual" class="panel" style="display:none;">
       <div class="panel-toolbar">
-        <div class="toolbar-group">
-          <label for="level-select">Toon tot niveau:</label>
-          <select id="level-select" onchange="changeVisualLevel(this.value)">
-            <option value="1">Niveau 1 (hoofdonderwerp)</option>
-            <option value="2">Niveau 2</option>
-            <option value="3" selected>Niveau 3</option>
-            <option value="4">Niveau 4</option>
-            <option value="5">Niveau 5</option>
-            <option value="99">Alle niveaus</option>
-          </select>
-        </div>
+        <span class="toolbar-hint">Sleep om te verplaatsen • Scroll om te zoomen</span>
         <div class="toolbar-group">
           <button class="btn btn-sm" onclick="fitMarkmap()">🎯 Centreer</button>
           <button class="btn btn-sm" id="btn-fullscreen" onclick="toggleVisualFullscreen()">⛶ Volledig scherm</button>

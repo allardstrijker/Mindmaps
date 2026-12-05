@@ -39,7 +39,7 @@ input[type="search"] { padding: 0.65rem 1rem; border: 1px solid var(--border); b
 
 /* Detailweergave */
 #detail-view { display: none; }
-.detail-title-row { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem; }
+.detail-title-row { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
 #detail-img { width: 56px; height: 56px; border-radius: 10px; object-fit: cover; background: #f1f5f9; border: 1px solid var(--border); }
 #detail-title { margin: 0 0 0.2rem; }
 #detail-desc { color: var(--muted); margin: 0; }
@@ -51,12 +51,16 @@ input[type="search"] { padding: 0.65rem 1rem; border: 1px solid var(--border); b
 .tab-btn { border: none; background: transparent; padding: 0.5rem 0.9rem; border-radius: 7px; cursor: pointer; font-weight: 500; font-size: 0.88rem; }
 .tab-btn.active { background: var(--card); box-shadow: 0 1px 3px rgba(0,0,0,0.1); color: var(--primary); }
 
+/* Centrale niveaubalk */
+.global-level-bar { display: flex; align-items: center; gap: 0.65rem; background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 0.65rem 1rem; margin-bottom: 1rem; width: fit-content; }
+.global-level-bar label { font-weight: 500; font-size: 0.88rem; color: var(--muted); }
+.global-level-bar select { padding: 0.35rem 0.75rem; border: 1px solid var(--border); border-radius: 7px; background: var(--bg); font-size: 0.88rem; color: var(--text); cursor: pointer; }
+
 /* Modus containers & Toolbars */
 .panel { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; min-height: 520px; }
 .panel-toolbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; padding-bottom: 0.9rem; margin-bottom: 0.9rem; border-bottom: 1px solid var(--border); font-size: 0.9rem; }
 .toolbar-group { display: flex; align-items: center; gap: 0.6rem; }
-.panel-toolbar label { font-weight: 500; color: var(--muted); }
-.panel-toolbar select { padding: 0.4rem 0.75rem; border: 1px solid var(--border); border-radius: 7px; background: var(--bg); font-size: 0.86rem; color: var(--text); cursor: pointer; }
+.toolbar-hint { color: var(--muted); font-size: 0.84rem; }
 pre { white-space: pre-wrap; font-family: ui-monospace, monospace; font-size: 0.9rem; line-height: 1.55; margin: 0; }
 
 /* Gerenderde Markdown Pagina */
