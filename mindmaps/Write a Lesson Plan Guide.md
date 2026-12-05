@@ -1,7 +1,7 @@
 ---
 title: Write a Lesson Plan Guide
-tags: Overig
-image: images/default.png
+tags: Onderwijsontwikkeling - Les
+image: images/OnderwijsontwikkelingLes.png
 wat_doet_het: 
 ---
 

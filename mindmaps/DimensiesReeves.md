@@ -1,11 +1,12 @@
 ---
-title: DimePedagogische dimensies (Reeves, 2005)
+title: Pedagogische dimensies (Reeves, 2005)
 tags: Overig
 image: images/default.png
 wat_doet_het: 
 ---
 
-# Pedagogische dimensies (Reeves, 2005)
+# Pedagogische dimensies 
+(Reeves, 2005)
 ## Onderwijs
 ### Dimensie
 - klassikaal

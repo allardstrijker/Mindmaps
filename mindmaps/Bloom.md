@@ -1,7 +1,7 @@
 ---
 title: Bloom
-tags: Onderwijsontwikkeling - Cursus
-image: images/default.png
+tags: Onderwijsontwikkeling - Les
+image: images/OnderwijsontwikkelingCursus.png
 wat_doet_het: 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: SLO 2017 21e eeuwse vaardigheden basis Kernen Subkernen
-tags: Overig
-image: images/default.png
+tags: Onderwijsontwikkeling - Les
+image: images/OnderwijsontwikkelingLandelijk.png
 wat_doet_het: 
 ---
 

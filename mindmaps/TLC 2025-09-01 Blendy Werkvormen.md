@@ -1,7 +1,7 @@
 ---
 title: TLC 2025-09-01 Blendy Werkvormen
-tags: Overig
-image: images/default.png
+tags: Onderwijsontwikkeling - Les
+image: images/OnderwijsontwikkelingCursus.png
 wat_doet_het: 
 ---
 

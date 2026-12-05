@@ -1,7 +1,7 @@
 ---
 title: BritishCRC
-tags: Onderwijsontwikkeling - Landelijk
-image: images/default.png
+tags: Onderwijsontwikkeling - Les
+image: images/OnderwijsontwikkelingLandelijk.png
 wat_doet_het: 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: TPACK game
-tags: Overig
-image: images/default.png
+tags: Onderwijsontwikkeling - Les
+image: images/OnderwijsontwikkelingLes.png
 wat_doet_het: 
 ---
 
