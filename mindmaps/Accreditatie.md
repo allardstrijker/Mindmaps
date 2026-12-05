@@ -1,11 +1,12 @@
 ---
 title: Accreditatie
-tags: Overig
+tags: Kaders landelijk
 image: images/default.png
 wat_doet_het: 
 ---
 
-# Nederlandse Accreditatie Organisatie -  Dit beoordelingskader is ontleend aan de nota "Informatie- en consultatieronde NAO ( 7,8,9,10 en 13 januari 2003)"  van de NAO (Nederlandse Accreditatie Organisatie, pagina 4-10).
+# Nederlandse Accreditatie Organisatie
+Dit beoordelingskader is ontleend aan de nota "Informatie- en consultatieronde NAO ( 7,8,9,10 en 13 januari 2003)"  van de NAO (Nederlandse Accreditatie Organisatie, pagina 4-10).
 ## Doelstellingen van de opleiding
 ### Domeinspecifieke eisen
 ### Niveau van de opleiding (Ba-Ma. HBO)

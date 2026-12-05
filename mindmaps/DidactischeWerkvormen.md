@@ -1,6 +1,6 @@
 ---
 title: DidactischeWerkvormen
-tags: Overig
+tags: Onderwijsontwikkeling - Cursus
 image: images/default.png
 wat_doet_het: 
 ---

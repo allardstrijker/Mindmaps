@@ -1,6 +1,6 @@
 ---
 title: Digitale Geletterdheid op hoofdonderdelen
-tags: Curriculum
+tags: Onderwijsontwikkeling - Landelijk
 image: images/OnderwijsOntwikkelingInstelling.png
 wat_doet_het: 
 ---

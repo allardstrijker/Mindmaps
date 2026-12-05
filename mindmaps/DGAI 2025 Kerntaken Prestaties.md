@@ -1,6 +1,6 @@
 ---
 title: DGAI 2025 Kerntaken Prestaties
-tags: Overig
+tags: Onderwijsontwikkeling - Cursus
 image: images/default.png
 wat_doet_het: 
 ---
