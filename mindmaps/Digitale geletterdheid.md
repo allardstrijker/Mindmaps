@@ -1,8 +1,8 @@
 ---
 title: Digitale Geletterdheid op hoofdonderdelen
-tags: Onderwijsontwikkeling
-parent_tag: Landelijk
-image: images/OnderwijsOntwikkelingInstelling.png
+tags: Landelijk
+parent_tag: Onderwijsontwikkeling
+image: images/Landelijk.png
 wat_doet_het:
 ---
 # Digitale geletterdheid
