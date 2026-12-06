@@ -1,8 +1,8 @@
 ---
 title: DGAI 2025 Kerntaken Prestaties
-tags: Onderwijsontwikkeling
-parent_tag: Les
-image: images/OnderwijsontwikkelingCursus.png
+tags: Les
+parent_tag: Onderwijsontwikkeling
+image: images/Les.png
 wat_doet_het:
 ---
 # Begrip van basisprincipes en technologieën van AI
