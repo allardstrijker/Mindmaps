@@ -1,10 +1,10 @@
 ---
 title: Metadata
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Metadata
 ## Dublin Core
 ### 1. Title

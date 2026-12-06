@@ -1,10 +1,10 @@
 ---
 title: ProjectverslagSLOA-project
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Projectverslag SLOA-project
 ## Bijlagen:
 ## Subsidieverzoek, veldaanvraag of offerte 

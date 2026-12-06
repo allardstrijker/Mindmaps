@@ -1,10 +1,10 @@
 ---
 title: Gepersonaliseerd leren
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Gepersonaliseerd leren
 ## Gepersonaliseerd leren
 > refereert in een onderwijscontext naar het creëren van optimale

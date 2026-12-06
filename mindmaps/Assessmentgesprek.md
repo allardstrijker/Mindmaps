@@ -1,10 +1,10 @@
 ---
 title: Assessmentgesprek
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Mogelijke uitwerking van het assessmentgesprek
 ## Situatie 
 ### • Beschrijf de situatie eens?

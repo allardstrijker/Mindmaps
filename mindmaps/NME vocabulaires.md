@@ -1,10 +1,10 @@
 ---
 title: NME vocabulaires
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Bij Activiteiten kan één keuze gemaakt worden uit een van de 
 # Vocabulaire Thema Vocabulaire Soort
 # Een veld met keuzelijst dat in alle categorieën terugkomt, is 

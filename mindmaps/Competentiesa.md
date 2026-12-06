@@ -1,10 +1,10 @@
 ---
 title: Competentiesa
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Competenties
 ## COLO Bron: http://www.kwalificatiesmbo.nl/smartsite.shtml?id=F1_PC_MATRIX&dossier=57209&taak=81437&ch=DBR
 ### Beslissen en activiteiten initiëren

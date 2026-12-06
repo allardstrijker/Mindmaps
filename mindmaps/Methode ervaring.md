@@ -1,10 +1,10 @@
 ---
 title: Methode ervaring
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Methode Ervaring (www.leermiddelenplein.nl)
 ## Samenvatting
 ## Context waarbinnen het leermiddel gebruikt is

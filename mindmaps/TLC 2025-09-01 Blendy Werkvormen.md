@@ -1,10 +1,10 @@
 ---
 title: TLC 2025-09-01 Blendy Werkvormen
-tags: Onderwijsontwikkeling - Les
+tags: Onderwijsontwikkeling
+parent_tag: Les
 image: images/OnderwijsontwikkelingCursus.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # JE KUNT DEZE WERKVORM GEBRUIKEN OM...
 # KORTE BESCHRIJVING (wat is het?)
 # HOE KUN JE DEZE WERKVORM UITVOEREN (algemeen)?

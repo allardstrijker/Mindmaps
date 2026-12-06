@@ -1,10 +1,10 @@
 ---
 title: GroundedInstructionalTheories
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Grounded Instructional Theories
 ## Learner-Centered Approaches
 ### Adaptive Instructional Design (Schwartz, Lin, Brophy & Bransford, 1992)

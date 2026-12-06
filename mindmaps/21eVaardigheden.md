@@ -1,10 +1,10 @@
 ---
 title: 21eVaardigheden
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # 21e vaardigheden
 ## Mediawijsheid
 ### Begrip

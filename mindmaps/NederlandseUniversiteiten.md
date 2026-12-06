@@ -1,10 +1,10 @@
 ---
 title: NederlandseUniversiteiten
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Aan welke Nederlanse universiteit bent u gepromoveerd?
 # Universiteit Leiden (voorheen Rijksuniversiteit Leiden)
 # Rijksuniversiteit Groningen

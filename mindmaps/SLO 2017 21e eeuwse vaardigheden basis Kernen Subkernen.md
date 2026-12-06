@@ -1,10 +1,10 @@
 ---
 title: SLO 2017 21e eeuwse vaardigheden basis Kernen Subkernen
-tags: Onderwijsontwikkeling - Les
+tags: Onderwijsontwikkeling
+parent_tag: Les
 image: images/OnderwijsontwikkelingLandelijk.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # 21e eeuwse vaardigheden
 ### Probleemoplossen
   - Problemen signaleren, analyseren en definiëren

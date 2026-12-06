@@ -1,10 +1,10 @@
 ---
 title: EPSSSLO
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Startpagina
 ## Leerling en omgeving in kaart brengen
 > De verschillende substappen worden achtereenvolgend doorlopen, ingevuld en <br>opgeslagen. Alle data die wordt gegenereerd komt tezamen in het eerste deel <br>van het handelingsplan. Dit moet een beknopt word- document worden die snel <br>inzicht geeft in de belangrijkste kenmerken van de leerling en zijn of haar <br>omgeving, welke richting geven aan keuzes die later gemaakt worden in het <br>arrangement.<br><br><br><br>Annette, in hoeverre is HGW bruikbaar voor nadere doordenking/uitwerking?

@@ -1,10 +1,10 @@
 ---
 title: Lesson Procedure
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Lesson Procedure
 ## This section provides a detailed, step-by-step description of how to replicate the lesson and achieve lesson plan objectives. This is usually intended for the teacher and provides suggestions on how to proceed with implementation of the lesson plan. It also focuses on what the teacher should have students do during the lesson. This section is basically divided into several components: an introduction, a main activity, and closure. There are several elaborations on this. We have linked to some sample lesson plans to guide you through this stage of planning.
 ## Introduction

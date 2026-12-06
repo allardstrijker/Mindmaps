@@ -1,10 +1,10 @@
 ---
 title: BestPractices
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Best Practices
 ## Titel
 ### De titel beschrijft kort en bondig de toepassingsvorm van de omgeving en context waarin de omgeving gebruikt is. 

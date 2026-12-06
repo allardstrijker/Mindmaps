@@ -1,10 +1,10 @@
 ---
 title: GEPERSONALISEERD LEREN 2014agp
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # GEPERSONALISEERD LEREN
 > Gepersonaliseerd leren refereert in een onderwijscontext naar het creëren van optimale leerprocessen ( leeractiviteiten, werkvormen, didactiek) die aansluiten op de persoonlijke kwaliteiten (Sterktes) en individuele behoeften (Ambitie) van leerlingen. Leerlingen werken op eigen wijze (Persoonlijk leerpad, werkvorm, didactiek, rollen begeleiding) en in eigen tempo (tijd) aan leerdoelen (Beheersingsniveaus), passend bij hun eigen niveau (Beheersingsniveaus) en talenten (Interesses en ambities). Per vak, leerdoel, leerinhoud of onderdeel (inhouden en doelen) krijgt de leerling afhankelijk van de eigen prestaties (Beheersingsniveaus) en voorkeuren (interesses) een aangepast programma (Persoonlijk leerpad). De leerling wordt gestimuleerd (Voortgang. Certificaten, stimuli) om keuzes te maken ( Inhouden en doelen) met betrekking tot het (her)ontwerpen van zijn persoonlijke curriculum (Interesse en ambitie), waarbij de leraar een ondersteunde rol (Begeleiding en rollen) vervult door middel van effectieve feedback (continue evaluatie) en door het faciliteren van rijke leersituaties (Variatie in leeractiviteiten). (Afgeleid van Fisser, 2014-10-20 16:12)
 ## 1        Leerlingkenmerken

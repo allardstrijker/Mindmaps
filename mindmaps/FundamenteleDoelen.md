@@ -1,10 +1,10 @@
 ---
 title: FundamenteleDoelen
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Fundamentele doelen Noteboom, A. (2009)
 ## Getallen en Getalrelaties
 ### Hele getallen

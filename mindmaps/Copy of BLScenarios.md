@@ -1,10 +1,10 @@
 ---
 title: Copy of BLScenarios
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Blended learning scenarios
 ## Scenario A: Classroom teaching 
 ### Lecture, room, teacher–student, fixed times

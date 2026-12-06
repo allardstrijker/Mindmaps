@@ -1,10 +1,10 @@
 ---
 title: InstructionalTheories
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Instructional Theories
 ## Teacher-Directed Approaches
 ### Nine Events op Instruction (Gagne, 1974, 1977)

@@ -1,10 +1,10 @@
 ---
 title: DidactischModel
-tags: Onderwijsontwikkeling - Les
+tags: Onderwijsontwikkeling
+parent_tag: Les
 image: images/OnderwijsontwikkelingCursus.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Didactisch Model
 ## Opdracht
 ### Welke les/ activiteit ga je geven?

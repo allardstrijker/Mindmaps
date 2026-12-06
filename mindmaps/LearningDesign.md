@@ -1,10 +1,10 @@
 ---
 title: LearningDesign
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Learning design
 ## General overview
 ## Authors notes

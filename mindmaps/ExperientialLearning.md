@@ -1,10 +1,10 @@
 ---
 title: ExperientialLearning
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Template for experiential learning
 # This template is designed to structure learning experiences in an experiential learning approach. The template consists of seven main sections that would help to specify what the instructor should do to structure the lesson using experiential approach.
 # The major topics include:

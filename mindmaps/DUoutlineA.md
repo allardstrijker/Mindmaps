@@ -1,10 +1,10 @@
 ---
 title: DUoutlineA
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Outline 2006 sjabloon A
 ## Algemeen
 ### Dit sjabloon gaat vergezeld van een toelichting en aanwijzingen die nodig zijn bij het goed uitwerken van een outline. Volg deze daarom zorgvuldig!

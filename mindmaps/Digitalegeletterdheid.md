@@ -1,10 +1,10 @@
 ---
 title: Digitale Geletterdheid met uitleg
-tags: Onderwijsontwikkeling - Landelijk
+tags: Onderwijsontwikkeling
+parent_tag: Landelijk
 image: images/OnderwijsOntwikkelingInstelling.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Digitale geletterdheid
 ## Creativiteit
 ### Bij deze vaardigheid gaat het om het bedenken van nieuwe ideeën en deze kunnen uitwerken en analyseren. Meer specifiek gaat het om:

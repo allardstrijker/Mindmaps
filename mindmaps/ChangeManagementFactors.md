@@ -1,10 +1,10 @@
 ---
 title: Change Management Factors
 tags: Organisatie ontwikkeling
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Change management factors (Rosenberg, 2004, p. 243)
 ## 1. Leadership   and   role  models
 ### If   the   organizational   leaders   support   the   knowledge management program, it has a much greater chance of success. 

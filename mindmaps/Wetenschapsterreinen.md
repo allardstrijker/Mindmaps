@@ -1,10 +1,10 @@
 ---
 title: Wetenschapsterreinen
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Pijltje omhoog/omlaag om te navigeren, Pijltje naar links om in te klappen, Esc om te annuleren
 # 1. NATUUR
 ## 1.1. Wiskunde

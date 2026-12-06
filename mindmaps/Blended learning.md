@@ -1,10 +1,10 @@
 ---
 title: Blended learning
-tags: Onderwijsontwikkeling - Cursus
+tags: Onderwijsontwikkeling
+parent_tag: Cursus
 image: images/OnderwijsOntwikkelingCursus.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Blended learning
 ## Blended learning session
 ### Date and time

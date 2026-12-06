@@ -1,10 +1,10 @@
 ---
 title: Big6
 tags: Onderzoek
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Research in Education (Big6™ Model)
 ### Use these steps to guide your research process. 
 ## #1 Task Definition 

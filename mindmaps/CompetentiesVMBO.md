@@ -1,10 +1,10 @@
 ---
 title: CompetentiesVMBO
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # competenties VMBO
 ## A jezelf presenteren
 ### A1 rekening houden met je omgeving

@@ -1,10 +1,10 @@
 ---
 title: BritishCRC
-tags: Onderwijsontwikkeling - Les
+tags: Onderwijsontwikkeling
+parent_tag: Les
 image: images/OnderwijsontwikkelingLandelijk.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # What are we trying to achieve?Start here:
 # School-wide priorities
 # Select from your school–wide priorities.

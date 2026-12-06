@@ -1,10 +1,10 @@
 ---
 title: Webkwestie
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Webkwestie
 ## 1. inleiding
 ### Waar gaat het over ?

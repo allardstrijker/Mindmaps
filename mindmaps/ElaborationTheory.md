@@ -1,10 +1,10 @@
 ---
 title: Elabolaboration Theory (C. Reigeluth)
 tags: Onderwijsmodellen
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Elaboration Theory (C. Reigeluth)
 ## Model  
 ### 1. An Elaborative Sequence

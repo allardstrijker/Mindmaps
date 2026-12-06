@@ -1,10 +1,10 @@
 ---
 title: Kernprogramma structuur
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Hoe zorgt u ervoor dat het onderwijsprogramma goed aansluit bij wat leerlingen eerder tijdens hun schoolloopbaan hebben gehad én bij wat ze later nog leren? Hoe maakt u een leerplan dat een goede mix is van verplichte stof en keuzeonderdelen? En hoe bereikt u optimale samenhang tussen de diverse vakken/leergebieden? Deze website helpt u op weg.
 # Als docent of schoolleider richt u het onderwijs graag in volgens uw eigen visie, rekening houdend met de eisen die de overheid stelt. Daarbij houdt u in de gaten of kennis en vaardigheden door de jaren heen op een goede manier worden opgebouwd. Leerplan in beeld ondersteunt bij het checken en ontwerpen van uw eigen onderwijsprogramma. 
 # Inhoud van de websiteLeerplaninbeeld.nl is een handige website met informatie over: 

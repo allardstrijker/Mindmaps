@@ -1,10 +1,10 @@
 ---
 title: NBC+
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 ## 01 Algemene werken
 ### 01.00 algemene werken: algemeen
 ### 01.10 bibliografieën: algemeen

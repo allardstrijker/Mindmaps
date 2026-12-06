@@ -1,10 +1,10 @@
 ---
 title: InstructionalTheoriesReferences
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # References
 ## Aamodt, A. & Plaza, E. (1994). Case-Based Reasoning: Foundational Issues, Methodological Variations, and Systems Approaches. Artificial Intelligence Communications, 7(1), 39-59. Retrieved March 15, 2005 from the World Wide Web: http://www.lai-cbr.org/theindex.html.
 ## Barrows, H. S. (1985). How to design a problem based curriculum for the preclinical years. New York: Springer Publishing Co.

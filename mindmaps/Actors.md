@@ -1,10 +1,10 @@
 ---
 title: Actors
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Actors
 ## President/rector/ principal
 ## Vice president/vice chancellor/provost/policy advisor

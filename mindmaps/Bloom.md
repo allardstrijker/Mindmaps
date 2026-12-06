@@ -1,10 +1,10 @@
 ---
 title: Bloom
-tags: Onderwijsontwikkeling - Les
+tags: Onderwijsontwikkeling
+parent_tag: Les
 image: images/OnderwijsontwikkelingCursus.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Bloom
 ## Kennis
 ## Inzicht

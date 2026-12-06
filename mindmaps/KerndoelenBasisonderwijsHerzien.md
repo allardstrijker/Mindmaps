@@ -1,10 +1,10 @@
 ---
 title: KerndoelenBasisonderwijsHerzien
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # HERZIENE KERNDOELEN BASISONDERWIJS 
 ## Preambule
 ### Basisonderwijs bevordert brede vorming van kinderen. Het onderwijs richt zich op de emotionele en verstandelijke ontwikkeling, op de ontwikkeling van de creativiteit en het verwerven van sociale, culturele en lichamelijke vaardigheden. De kerndoelen zijn een operationalisering hiervan. Het geheel van samenhangende en daarom doorgenummerde kerndoelen geeft een beeld van het inhoudelijk aanbod van het basisonderwijs. De kerndoelen in deze opsomming zijn ingedeeld in hoofdstukken voor Nederlandse taal, Engelse taal, Friese taal, rekenen en wiskunde, oriëntatie op jezelf en de wereld, kunstzinnige oriëntatie, en bewegingsonderwijs. Kerndoelen zijn streefdoelen. Ze geven aan wat iedere school in elk geval nastreeft bij leerlingen. Daarbij kunnen drie kanttekeningen geplaatst worden.

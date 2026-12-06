@@ -1,10 +1,10 @@
 ---
 title: AggregatieNiveau1
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # 1  fragment
 ## Een leerobject van niveau 1 bestaat uit een enkele component en kent één vormaspect.  
 # 2  informatieeenheid / toets  

@@ -1,10 +1,10 @@
 ---
 title: DimensionsWBLReeves
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Pedagogical dimensions for web-based learning:Reeves (2000) defined 
 ## Task-oriented  
 ### Academic 

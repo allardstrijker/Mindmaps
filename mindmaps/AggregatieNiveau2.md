@@ -1,10 +1,10 @@
 ---
 title: AggregatieNiveau2
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Fragment
 ## Het laagste niveau is een "fragment". Dit is leermateriaal dat los staat van een bepaalde inhoudelijke en didactische context, bijvoorbeeld onbewerkte mediagegevens zoals een enkel plaatje. 
 # informatie-object

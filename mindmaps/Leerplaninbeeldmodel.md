@@ -1,10 +1,10 @@
 ---
 title: Leerplaninbeeldmodel
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Vakkernen
 ## Kerndoelen vo
 ## Kerndoelen po

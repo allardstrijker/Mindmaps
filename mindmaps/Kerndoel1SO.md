@@ -1,10 +1,10 @@
 ---
 title: Kerndoel1SO
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # 1.3 ze leren hoeveelheden ordenen
 ## 1
 ### Kan onderscheid maken tussen 2 voorwerpen of geen 2 voorwerpen

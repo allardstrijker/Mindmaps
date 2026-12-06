@@ -1,10 +1,10 @@
 ---
 title: Competentiemodel(SHL)
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Competentiemodel (SHL) beroepsonderwijs bedrijfsleven Factoren
 ## Leiden en beslissen
 ### A. Beslissen en activiteiten initiëren

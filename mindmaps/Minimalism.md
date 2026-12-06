@@ -1,10 +1,10 @@
 ---
 title: Minimalism
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Minimalism (J. Carroll) 
 ## Model
 ### 1. All Learning Tasks Should Be Meaningful And Self-Contained Activities, 

@@ -1,10 +1,10 @@
 ---
 title: CriteriaVoorTalenQuests
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Meetlat - Criteria voor TalenQuests http://webquestmaker.nl/talenquest/talenquest_beoordelen
 # Naam beoordelaar: 
 # E-mailadres beoordelaar: 

@@ -1,10 +1,10 @@
 ---
 title: Nuovo
-tags: Onderwijsontwikkeling - Les
+tags: Onderwijsontwikkeling
+parent_tag: Les
 image: images/OnderwijsontwikkelingCursus.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # TeleTOP life Portal
 ## Onderwijs
 ### Vaksite

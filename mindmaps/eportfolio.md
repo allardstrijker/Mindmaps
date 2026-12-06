@@ -1,10 +1,10 @@
 ---
 title: eportfolio
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Eportpolio
 ## 1 comment
 ## 2 identification

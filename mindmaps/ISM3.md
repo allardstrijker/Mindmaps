@@ -1,10 +1,10 @@
 ---
 title: ISM3
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # ISM3
 ## 1. Voorwoord
 ### Persoonlijk woordje

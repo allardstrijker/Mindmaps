@@ -1,10 +1,10 @@
 ---
 title: TPACK game
-tags: Onderwijsontwikkeling - Les
+tags: Onderwijsontwikkeling
+parent_tag: Les
 image: images/OnderwijsontwikkelingLes.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # TPACK game
 ## Technology / Technologie / ICT voorbeeld
 ### Video Clips (Opnemen En Bewerken)

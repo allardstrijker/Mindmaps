@@ -1,10 +1,10 @@
 ---
 title: Ksave
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # KSAVE model
 ## A  Manieren van denken
 ### 1   Creatief en innovatief denken

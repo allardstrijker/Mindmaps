@@ -1,10 +1,10 @@
 ---
 title: WiskundeCtwo
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 ## Subdomein  Onderwerp  Begrippen  
 # Getallen, getalsystemen en -relaties
 ## Omgaan met positieve en negatieve getallen, breuken, grote getallen en decimale getallen en hun onderlinge samenhang doorzien en beschrijven.

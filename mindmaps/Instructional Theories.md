@@ -1,10 +1,10 @@
 ---
 title: Instructional Theories
-tags: Onderwijsontwikkeling - Theorie
+tags: Onderwijsontwikkeling
+parent_tag: Theorie
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Instructional Theories
 ## Learner-Centered Approaches
 ### Adaptive Instructional Design (Schwartz, Lin, Brophy & Bransford, 1992)

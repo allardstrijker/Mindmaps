@@ -1,10 +1,10 @@
 ---
 title: Handreiking
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # 1. Inleiding
 # 1.1. Aanleiding tot het schrijven van de (vernieuwde) handreiking)
 # 1.2. Positie van het vak (in de tweede fase).

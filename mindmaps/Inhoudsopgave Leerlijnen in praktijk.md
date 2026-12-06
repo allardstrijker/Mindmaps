@@ -1,10 +1,10 @@
 ---
 title: Inhoudsopgave Leerlijnen in praktijk
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Technische implementatie leerlijnen
 ## Programma van Eisen
 ## Ondersteunen van complexiteit

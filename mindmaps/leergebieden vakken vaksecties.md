@@ -1,10 +1,10 @@
 ---
 title: leergebieden vakken vaksecties
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Leergebieden
 # PO
 # Nederlands

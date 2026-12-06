@@ -1,10 +1,10 @@
 ---
 title: Opleidingen
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # AM [Applied Mathematics]
 # APH [Applied Physics]
 # AT [Advanced Technology]

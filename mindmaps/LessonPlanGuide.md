@@ -1,10 +1,10 @@
 ---
 title: LessonPlanGuide
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Write a Lesson Plan Guide
 ## How to Develop a Lesson Plan
 ### We have received several questions regarding how to write a good lesson plan. We went ahead and asked our experts, did some research, and have included some tips and guidelines below.

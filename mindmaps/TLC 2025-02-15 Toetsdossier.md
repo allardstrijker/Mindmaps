@@ -1,10 +1,10 @@
 ---
 title: TLC 2025-02-15 Toetsdossier
-tags: Onderwijsontwikkeling - Les
+tags: Onderwijsontwikkeling
+parent_tag: Les
 image: images/OnderwijsontwikkelingCursus.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 ## Onderwerp, achtergrond en leerdoelen
 # * Beschrijving van het onderwerp, context en leerdoelen van de toetsing.
 ### Kerntaak en deeltaken

@@ -1,10 +1,10 @@
 ---
 title: TPACK 2
-tags: Onderwijsontwikkeling - theorie
+tags: Onderwijsontwikkeling
+parent_tag: theorie
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # TPACK
 ## Pedagogy
 ### Onderwijskundige benaderingen

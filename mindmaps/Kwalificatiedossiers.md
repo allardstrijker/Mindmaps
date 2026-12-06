@@ -1,10 +1,10 @@
 ---
 title: Kwalificatiedossiers
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Sector    
 # Actief geselecteerde sector:
 # - 

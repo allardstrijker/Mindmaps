@@ -1,10 +1,10 @@
 ---
 title: PortfolioSTARRT
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Uitwerking van de starrt-methode in het portfolio
 ## Situatie
 ### Noem een situatie die rijk genoeg is om de onderbouwing voor het bereiken van criteria volledig uit te kunnen werken.

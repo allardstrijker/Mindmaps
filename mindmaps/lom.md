@@ -1,10 +1,10 @@
 ---
 title: lom
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # IMS Learning Resource Meta-Data Information Model
 ## 1 general
 ### 1.1 identifier

@@ -1,10 +1,10 @@
 ---
 title: leerstijlen zml beknopt
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Voorzichtig en uitgebreid iets nieuws leren kennen en pas na waardering het gebruiken.
 # Ervaringen hardnekkig vasthouden, waardoor een opeenstapeling van verkeerde inschattingen van de werkelijkheid ontstaat.
 # Planmatig werken biedt cognitieve en emotionele ondersteuning

@@ -1,8 +1,9 @@
 ---
 title: Flexibel leren
-tags: Onderwijsontwikkeling - theorie
+tags: Onderwijsontwikkeling
+parent_tag: theorie
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
 # FLEXIBEL LEREN
 Bron: Collis en Moonen, (1997) Flexible Learning in a Digital World, figuur 1.2

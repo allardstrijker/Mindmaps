@@ -1,10 +1,10 @@
 ---
 title: Personalized Learning WD
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Personalized Learning WD
 > Personalized learning seeks to accelerate student learning by tailoring the instructional environment—what, when, how and where students learn —to address the individual needs, skills and interests of each student. Students can take ownership of their own learning, while also developing deep, personal connections with each other, their teachers and other adults.
 > PERSONAL Developed by The Bill & Melinda Gates Foundation, Afton Partners, The Eli & Edythe Broad Foundation, CEE Trust, The Christensen Institute, Charter School Growth Fund, EDUCAUSE, iNACOL, The Learning Accelerator, The Michael & Susan Dell Foundation, Silicon Schools, and educators across the United States. Funding provided by the Bill & Melinda Gates Foundation. « Page 1 of 2 . » . Original Document (PDF) » Contributed by: Sean Cavanagh, Education Week HighlightBookmarkSticky NoteRead LaterShareDiigoGo premium! X

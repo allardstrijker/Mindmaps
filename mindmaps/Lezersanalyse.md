@@ -1,10 +1,10 @@
 ---
 title: Lezersanalyse
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Lezersanalyse
 ## Vinden
 - Hoe staan ze tegenover het onderwerp: geinteresseerd onverschillig afkeurend positief?

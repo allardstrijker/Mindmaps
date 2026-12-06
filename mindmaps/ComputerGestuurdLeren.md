@@ -1,10 +1,10 @@
 ---
 title: ComputerGestuurdLeren
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Computer gestuurd leren
 ### Aandacht winnen
 ### De lerende informeren over de leerdoelen

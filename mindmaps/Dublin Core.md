@@ -1,10 +1,10 @@
 ---
 title: Dublin Core
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Dublin Core
 ## 1. Title
 ## 2. Creator

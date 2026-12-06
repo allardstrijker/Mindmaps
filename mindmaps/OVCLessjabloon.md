@@ -1,10 +1,10 @@
 ---
 title: OVCLessjabloon
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # OVC Lessjabloon  
 ## Inleiding 
 ### Nieuwe pagina... Associeer Combineer Enkelkeuze variatie Korte tekst Markeer tekst 

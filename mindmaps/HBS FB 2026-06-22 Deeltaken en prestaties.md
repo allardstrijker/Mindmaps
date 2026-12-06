@@ -1,10 +1,10 @@
 ---
 title: Facility management Deeltaken en prestaties
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Deeltaak 1: Huisvesting - De FM’er ontwikkelt innovatieve en toekomstbestendige huisvestingsconcepten die zijn onderbouwd met data, trends en businesscases waarin financiële, duurzame en strategische organisatiedoelen worden afgewogen.    
 # 1.1     Laat zien op welke wijze huisvestingskeuzes bijdragen aan de langetermijnvisie van een organisatie en weet dit te vertalen naar een businesscase (incl. financieel) en scenario’s.    
 # 1.2     Toont inzicht in de relatie tussen trends, gebruikersbehoeften en organisatiedoelen binnen huisvestingsvraagstukken.    

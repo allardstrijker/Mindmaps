@@ -1,10 +1,10 @@
 ---
 title: KwaliteitsAspectenLPO
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Criterium
 ## Relevantie
 ### Het leerplan voorziet in behoeften en berust op valide inzichten

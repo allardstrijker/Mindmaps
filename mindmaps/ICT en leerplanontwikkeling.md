@@ -1,10 +1,10 @@
 ---
 title: ICT en leerplanontwikkeling
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # ICT en leerplanontwikkeling
 ## Cursusinformatie
 ### Doel

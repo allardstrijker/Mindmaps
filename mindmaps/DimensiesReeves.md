@@ -1,10 +1,10 @@
 ---
 title: Pedagogische dimensies (Reeves, 2005)
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Pedagogische dimensies 
 (Reeves, 2005)
 ## Onderwijs

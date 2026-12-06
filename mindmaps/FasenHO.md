@@ -1,10 +1,10 @@
 ---
 title: FasenHO
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # P
 # B1
 # B2

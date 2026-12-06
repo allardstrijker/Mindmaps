@@ -1,10 +1,10 @@
 ---
 title: 21e eeuwse vaardigheden cc1
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Probleemoplossen
 ## Problemen signaleren, analyseren en definiëren 
 ## Strategieën kennen en hanteren om met onbekende problemen om te gaan

@@ -1,10 +1,10 @@
 ---
 title: AuthenticLearning
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Authentic learning
 ## 1. Provide authentic contexts that reflect the way the knowledge will be used in real life
 ## 2. Provide authentic activities

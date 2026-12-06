@@ -1,10 +1,10 @@
 ---
 title: CompetentiesKenniscentrum
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Competenties kenniscentrum
 ## Rolcompetenties
 ### 1. Ontwikkelbekwaamheid

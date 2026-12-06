@@ -1,10 +1,10 @@
 ---
 title: PBLHartescu
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # PBL Hartescu
 ## Course title
 ### Replace this image with the company logo or an image relevant to the course.Insert here the title of the course and a welcome note.

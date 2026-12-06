@@ -1,10 +1,10 @@
 ---
 title: val
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # VAL - Virtual Action Learning (http://www.virtualactionlearning.nl/val3/)
 ## Competentieprofiel
 ## Kiezen leerarrangement

@@ -1,10 +1,10 @@
 ---
 title: CriterionReferencedInstruction
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Criterion Referenced Instruction (R. Mager) 
 ## Model 
 ### 1. Goal/Task Analysis -- To Identify What Needs To Be Learned

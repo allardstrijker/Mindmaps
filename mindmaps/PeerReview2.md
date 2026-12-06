@@ -1,10 +1,10 @@
 ---
 title: PeerReview2
 tags: Overig
+parent_tag:
 image: images/default.png
-wat_doet_het: 
+wat_doet_het:
 ---
-
 # Peer Review
 ## Definieer beoordelingscriteria
 ### Ontwikkel persoonlijke cursusdoelen
