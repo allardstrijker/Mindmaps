@@ -163,11 +163,11 @@
     "file": "mindmaps/BritishCRC.md",
     "github_edit": "https://github.com/BritishCRC.md",
     "title": "BritishCRC",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Les",
-    "image": "images/OnderwijsontwikkelingLandelijk.png",
+    "tags": "Landelijk",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Landelijk.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Landelijk.png"
   },
   {
     "file": "mindmaps/ChangeManagementFactors.md",
@@ -693,11 +693,11 @@
     "file": "mindmaps/Kerndoelen VO.md",
     "github_edit": "https://github.com/Kerndoelen VO.md",
     "title": "Kerndoelen VO",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Les",
-    "image": "images/OnderwijsontwikkelingLandelijk.png",
+    "tags": "Landelijk",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Landelijk.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Landelijk.png"
   },
   {
     "file": "mindmaps/KerndoelenBasisonderwijsHerzien.md",
@@ -1203,11 +1203,11 @@
     "file": "mindmaps/SLO 2017 21e eeuwse vaardigheden basis Kernen Subkernen.md",
     "github_edit": "https://github.com/SLO 2017 21e eeuwse vaardigheden basis Kernen Subkernen.md",
     "title": "SLO 2017 21e eeuwse vaardigheden basis Kernen Subkernen",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Les",
-    "image": "images/OnderwijsontwikkelingLandelijk.png",
+    "tags": "Landelijk",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Landelijk.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Landelijk.png"
   },
   {
     "file": "mindmaps/TLC 2025-02-15 Toetsdossier.md",
