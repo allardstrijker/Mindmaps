@@ -433,41 +433,41 @@
     "file": "mindmaps/Effectivemodel.md",
     "github_edit": "https://github.com/Effectivemodel.md",
     "title": "Effectivemodel",
-    "tags": "Overig",
-    "parent_tag": "",
-    "image": "images/Overig.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Overig.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/ElaborationTheory.md",
     "github_edit": "https://github.com/ElaborationTheory.md",
     "title": "Elabolaboration Theory (C. Reigeluth)",
-    "tags": "Onderwijsmodellen",
-    "parent_tag": "",
-    "image": "images/Onderwijsmodellen.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsmodellen.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/EvaluatiemethodeLPO.md",
     "github_edit": "https://github.com/EvaluatiemethodeLPO.md",
     "title": "EvaluatiemethodeLPO",
-    "tags": "Overig",
-    "parent_tag": "",
-    "image": "images/Overig.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Overig.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/ExperientialLearning.md",
     "github_edit": "https://github.com/ExperientialLearning.md",
     "title": "ExperientialLearning",
-    "tags": "Overig",
-    "parent_tag": "",
-    "image": "images/Overig.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Overig.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/FasenHO.md",
@@ -483,21 +483,21 @@
     "file": "mindmaps/Flexibility.md",
     "github_edit": "https://github.com/Flexibility.md",
     "title": "Flexibility",
-    "tags": "Overig",
-    "parent_tag": "",
-    "image": "images/Overig.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Overig.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/Flexible Learning.md",
     "github_edit": "https://github.com/Flexible Learning.md",
     "title": "Flexibel leren",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "theorie",
-    "image": "images/Onderwijsontwikkeling.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/Fo.md",
@@ -533,11 +533,11 @@
     "file": "mindmaps/GEPERSONALISEERD LEREN 2014agp.md",
     "github_edit": "https://github.com/GEPERSONALISEERD LEREN 2014agp.md",
     "title": "GEPERSONALISEERD LEREN 2014agp",
-    "tags": "Overig",
-    "parent_tag": "",
-    "image": "images/Overig.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Overig.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/Gepersonaliseerd leren.md",
@@ -553,11 +553,11 @@
     "file": "mindmaps/GroundedInstructionalTheories.md",
     "github_edit": "https://github.com/GroundedInstructionalTheories.md",
     "title": "GroundedInstructionalTheories",
-    "tags": "Overig",
-    "parent_tag": "",
-    "image": "images/Overig.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Overig.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/HBS FB 2026-06-22 Deeltaken en prestaties.md",
@@ -613,31 +613,31 @@
     "file": "mindmaps/Instructional Theories.md",
     "github_edit": "https://github.com/Instructional Theories.md",
     "title": "Instructional Theories",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Theorie",
-    "image": "images/Onderwijsontwikkeling.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/InstructionalTheories.md",
     "github_edit": "https://github.com/InstructionalTheories.md",
     "title": "InstructionalTheories",
-    "tags": "Overig",
-    "parent_tag": "",
-    "image": "images/Overig.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Overig.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/InstructionalTheoriesReferences.md",
     "github_edit": "https://github.com/InstructionalTheoriesReferences.md",
     "title": "InstructionalTheoriesReferences",
-    "tags": "Overig",
-    "parent_tag": "",
-    "image": "images/Overig.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Overig.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/Kennisbasis Pabo.md",
@@ -823,11 +823,11 @@
     "file": "mindmaps/Leerlijnen.md",
     "github_edit": "https://github.com/Leerlijnen.md",
     "title": "Leerlijnen",
-    "tags": "Overig",
-    "parent_tag": "",
-    "image": "images/Overig.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Overig.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/Leerlingkernmerken.md",
@@ -893,11 +893,11 @@
     "file": "mindmaps/Leerplanontwikkeling.md",
     "github_edit": "https://github.com/Leerplanontwikkeling.md",
     "title": "Leerplanontwikkeling",
-    "tags": "Overig",
-    "parent_tag": "",
-    "image": "images/Overig.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Overig.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/Lesson Procedure.md",
@@ -1103,31 +1103,31 @@
     "file": "mindmaps/PBLHartescu.md",
     "github_edit": "https://github.com/PBLHartescu.md",
     "title": "PBLHartescu",
-    "tags": "Overig",
-    "parent_tag": "",
-    "image": "images/Overig.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Overig.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/PDP.md",
     "github_edit": "https://github.com/PDP.md",
     "title": "PDP",
-    "tags": "Overig",
-    "parent_tag": "",
-    "image": "images/Overig.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Overig.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/PedagogicalApproaches.md",
     "github_edit": "https://github.com/PedagogicalApproaches.md",
     "title": "PedagogicalApproaches",
-    "tags": "Overig",
-    "parent_tag": "",
-    "image": "images/Overig.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Overig.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/PeerReview2.md",
@@ -1163,21 +1163,21 @@
     "file": "mindmaps/PortfolioSTARRT.md",
     "github_edit": "https://github.com/PortfolioSTARRT.md",
     "title": "PortfolioSTARRT",
-    "tags": "Overig",
-    "parent_tag": "",
-    "image": "images/Overig.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Overig.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/Problem solving.md",
     "github_edit": "https://github.com/Problem solving.md",
     "title": "Problem solving",
-    "tags": "Overig",
-    "parent_tag": "",
-    "image": "images/Overig.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Overig.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/Projectdefinitie.md",
@@ -1233,21 +1233,21 @@
     "file": "mindmaps/TPACK 2.md",
     "github_edit": "https://github.com/TPACK 2.md",
     "title": "TPACK 2",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "theorie",
-    "image": "images/Onderwijsontwikkeling.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/TPACK game.md",
     "github_edit": "https://github.com/TPACK game.md",
     "title": "TPACK game",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Les",
-    "image": "images/OnderwijsontwikkelingLes.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/VIST.md",
@@ -1273,38 +1273,38 @@
     "file": "mindmaps/Webkwestie.md",
     "github_edit": "https://github.com/Webkwestie.md",
     "title": "Webkwestie",
-    "tags": "Overig",
-    "parent_tag": "",
-    "image": "images/Overig.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Overig.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/Webnet.md",
     "github_edit": "https://github.com/Webnet.md",
     "title": "Webnet",
-    "tags": "Overig",
-    "parent_tag": "",
-    "image": "images/Overig.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Overig.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/Werkvormen SLO.md",
     "github_edit": "https://github.com/Werkvormen SLO.md",
     "title": "Werkvormen SLO",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Les",
-    "image": "images/OnderwijsontwikkelingLes.png",
+    "tags": "Les",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Les.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Les.png"
   },
   {
     "file": "mindmaps/Wetenschapsterreinen.md",
     "github_edit": "https://github.com/Wetenschapsterreinen.md",
     "title": "Wetenschapsterreinen",
     "tags": "Overig",
-    "parent_tag": "",
+    "parent_tag": "Onderzoek",
     "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
@@ -1323,11 +1323,11 @@
     "file": "mindmaps/Write a Lesson Plan Guide.md",
     "github_edit": "https://github.com/Write a Lesson Plan Guide.md",
     "title": "Write a Lesson Plan Guide",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Les",
-    "image": "images/OnderwijsontwikkelingLes.png",
+    "tags": "Les",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Les.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Les.png"
   },
   {
     "file": "mindmaps/digoport.md",
@@ -1443,11 +1443,11 @@
     "file": "mindmaps/pgl.md",
     "github_edit": "https://github.com/pgl.md",
     "title": "pgl",
-    "tags": "Overig",
-    "parent_tag": "",
-    "image": "images/Overig.png",
+    "tags": "Theorie",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Theorie.png",
     "wat_doet_het": "",
-    "tag_image": "images/Overig.png"
+    "tag_image": "images/Theorie.png"
   },
   {
     "file": "mindmaps/pp.md",
