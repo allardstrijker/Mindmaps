@@ -2,7 +2,7 @@
 title: Accreditatie
 tags: Landelijk
 parent_tag: Onderwijsontwikkeling
-image: images/Kaders landelijk.png
+image: images/Landelijk.png
 wat_doet_het:
 ---
 # Nederlandse Accreditatie Organisatie
