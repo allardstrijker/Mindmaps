@@ -1,5 +1,21 @@
 [
   {
+    "file": "mindmaps/21e eeuwse vaardigheden cc1.md",
+    "github_edit": "https://github.com/21e eeuwse vaardigheden cc1.md",
+    "title": "21e eeuwse vaardigheden cc1",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/21eVaardigheden.md",
+    "github_edit": "https://github.com/21eVaardigheden.md",
+    "title": "21eVaardigheden",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
     "file": "mindmaps/Accreditatie.md",
     "github_edit": "https://github.com/Accreditatie.md",
     "title": "Accreditatie",
@@ -16,9 +32,41 @@
     "wat_doet_het": ""
   },
   {
+    "file": "mindmaps/AggregatieNiveau1.md",
+    "github_edit": "https://github.com/AggregatieNiveau1.md",
+    "title": "AggregatieNiveau1",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/AggregatieNiveau2.md",
+    "github_edit": "https://github.com/AggregatieNiveau2.md",
+    "title": "AggregatieNiveau2",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
     "file": "mindmaps/Arrangeren.md",
     "github_edit": "https://github.com/Arrangeren.md",
     "title": "Arrangeren",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/Assessmentgesprek.md",
+    "github_edit": "https://github.com/Assessmentgesprek.md",
+    "title": "Assessmentgesprek",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/AuthenticLearning.md",
+    "github_edit": "https://github.com/AuthenticLearning.md",
+    "title": "AuthenticLearning",
     "tags": "Overig",
     "image": "images/default.png",
     "wat_doet_het": ""
@@ -32,10 +80,26 @@
     "wat_doet_het": ""
   },
   {
+    "file": "mindmaps/BestPractices.md",
+    "github_edit": "https://github.com/BestPractices.md",
+    "title": "BestPractices",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
     "file": "mindmaps/Big6.md",
     "github_edit": "https://github.com/Big6.md",
     "title": "Big6",
     "tags": "Onderzoek",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/BlackBoard.md",
+    "github_edit": "https://github.com/BlackBoard.md",
+    "title": "BlackBoard",
+    "tags": "Overig",
     "image": "images/default.png",
     "wat_doet_het": ""
   },
@@ -80,11 +144,91 @@
     "wat_doet_het": ""
   },
   {
+    "file": "mindmaps/Competentiemodel(SHL).md",
+    "github_edit": "https://github.com/Competentiemodel(SHL).md",
+    "title": "Competentiemodel(SHL)",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/CompetentiesKenniscentrum.md",
+    "github_edit": "https://github.com/CompetentiesKenniscentrum.md",
+    "title": "CompetentiesKenniscentrum",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/CompetentiesVMBO.md",
+    "github_edit": "https://github.com/CompetentiesVMBO.md",
+    "title": "CompetentiesVMBO",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/Competentiesa.md",
+    "github_edit": "https://github.com/Competentiesa.md",
+    "title": "Competentiesa",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
     "file": "mindmaps/Complexe opdracht (Unic).md",
     "github_edit": "https://github.com/Complexe opdracht (Unic).md",
     "title": "Complexe opdracht (Unic)",
     "tags": "Onderwijsontwikkeling - Cursus",
     "image": "images/OnderwijsOntwikkelingCursus.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/ComplexeOpdrachtUnic.md",
+    "github_edit": "https://github.com/ComplexeOpdrachtUnic.md",
+    "title": "ComplexeOpdrachtUnic",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/ComputerGestuurdLeren.md",
+    "github_edit": "https://github.com/ComputerGestuurdLeren.md",
+    "title": "ComputerGestuurdLeren",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/Copy of BLScenarios.md",
+    "github_edit": "https://github.com/Copy of BLScenarios.md",
+    "title": "Copy of BLScenarios",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/CriteriaVoorTalenQuests.md",
+    "github_edit": "https://github.com/CriteriaVoorTalenQuests.md",
+    "title": "CriteriaVoorTalenQuests",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/CriterionReferencedInstruction.md",
+    "github_edit": "https://github.com/CriterionReferencedInstruction.md",
+    "title": "CriterionReferencedInstruction",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/CurricullumCoreQuestions.md",
+    "github_edit": "https://github.com/CurricullumCoreQuestions.md",
+    "title": "CurricullumCoreQuestions",
+    "tags": "Overig",
+    "image": "images/default.png",
     "wat_doet_het": ""
   },
   {
@@ -101,6 +245,30 @@
     "title": "DGAI 2025 Kerntaken Prestaties",
     "tags": "Onderwijsontwikkeling - Les",
     "image": "images/OnderwijsontwikkelingCursus.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/DU-Classificatie.md",
+    "github_edit": "https://github.com/DU-Classificatie.md",
+    "title": "DU-Classificatie",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/DUoutlineA.md",
+    "github_edit": "https://github.com/DUoutlineA.md",
+    "title": "DUoutlineA",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/DUoutlineB.md",
+    "github_edit": "https://github.com/DUoutlineB.md",
+    "title": "DUoutlineB",
+    "tags": "Overig",
+    "image": "images/default.png",
     "wat_doet_het": ""
   },
   {
@@ -144,6 +312,14 @@
     "wat_doet_het": ""
   },
   {
+    "file": "mindmaps/DimensionsWBLReeves.md",
+    "github_edit": "https://github.com/DimensionsWBLReeves.md",
+    "title": "DimensionsWBLReeves",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
     "file": "mindmaps/Doorlopende leerlijn.md",
     "github_edit": "https://github.com/Doorlopende leerlijn.md",
     "title": "Doorlopende leerlijn",
@@ -160,10 +336,42 @@
     "wat_doet_het": ""
   },
   {
+    "file": "mindmaps/EPSSSLO.md",
+    "github_edit": "https://github.com/EPSSSLO.md",
+    "title": "EPSSSLO",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/Effectivemodel.md",
+    "github_edit": "https://github.com/Effectivemodel.md",
+    "title": "Effectivemodel",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
     "file": "mindmaps/ElaborationTheory.md",
     "github_edit": "https://github.com/ElaborationTheory.md",
     "title": "Elabolaboration Theory (C. Reigeluth)",
     "tags": "Onderwijsmodellen",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/EvaluatiemethodeLPO.md",
+    "github_edit": "https://github.com/EvaluatiemethodeLPO.md",
+    "title": "EvaluatiemethodeLPO",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/ExperientialLearning.md",
+    "github_edit": "https://github.com/ExperientialLearning.md",
+    "title": "ExperientialLearning",
+    "tags": "Overig",
     "image": "images/default.png",
     "wat_doet_het": ""
   },
@@ -176,10 +384,26 @@
     "wat_doet_het": ""
   },
   {
+    "file": "mindmaps/Flexibility.md",
+    "github_edit": "https://github.com/Flexibility.md",
+    "title": "Flexibility",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
     "file": "mindmaps/Flexible Learning.md",
     "github_edit": "https://github.com/Flexible Learning.md",
     "title": "Flexibel leren",
     "tags": "Onderwijsontwikkeling - theorie",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/Fo.md",
+    "github_edit": "https://github.com/Fo.md",
+    "title": "Fo",
+    "tags": "Overig",
     "image": "images/default.png",
     "wat_doet_het": ""
   },
@@ -216,6 +440,14 @@
     "wat_doet_het": ""
   },
   {
+    "file": "mindmaps/GroundedInstructionalTheories.md",
+    "github_edit": "https://github.com/GroundedInstructionalTheories.md",
+    "title": "GroundedInstructionalTheories",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
     "file": "mindmaps/HBS FB 2026-06-22 Deeltaken en prestaties.md",
     "github_edit": "https://github.com/HBS FB 2026-06-22 Deeltaken en prestaties.md",
     "title": "Facility management Deeltaken en prestaties",
@@ -240,10 +472,50 @@
     "wat_doet_het": ""
   },
   {
+    "file": "mindmaps/ISM3.md",
+    "github_edit": "https://github.com/ISM3.md",
+    "title": "ISM3",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/Inhoudsopgave Leerlijnen in praktijk.md",
+    "github_edit": "https://github.com/Inhoudsopgave Leerlijnen in praktijk.md",
+    "title": "Inhoudsopgave Leerlijnen in praktijk",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
     "file": "mindmaps/Instructional Theories.md",
     "github_edit": "https://github.com/Instructional Theories.md",
     "title": "Instructional Theories",
     "tags": "Onderwijsontwikkeling - Theorie",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/InstructionalTheories.md",
+    "github_edit": "https://github.com/InstructionalTheories.md",
+    "title": "InstructionalTheories",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/InstructionalTheoriesReferences.md",
+    "github_edit": "https://github.com/InstructionalTheoriesReferences.md",
+    "title": "InstructionalTheoriesReferences",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/Kennisbasis Pabo.md",
+    "github_edit": "https://github.com/Kennisbasis Pabo.md",
+    "title": "Kennisbasis Pabo",
+    "tags": "Overig",
     "image": "images/default.png",
     "wat_doet_het": ""
   },
@@ -272,11 +544,35 @@
     "wat_doet_het": ""
   },
   {
+    "file": "mindmaps/Kerndoel1SO.md",
+    "github_edit": "https://github.com/Kerndoel1SO.md",
+    "title": "Kerndoel1SO",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
     "file": "mindmaps/Kerndoelen VO.md",
     "github_edit": "https://github.com/Kerndoelen VO.md",
     "title": "Kerndoelen VO",
     "tags": "Onderwijsontwikkeling - Les",
     "image": "images/OnderwijsontwikkelingLandelijk.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/KerndoelenBasisonderwijsHerzien.md",
+    "github_edit": "https://github.com/KerndoelenBasisonderwijsHerzien.md",
+    "title": "KerndoelenBasisonderwijsHerzien",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/KerndoelenVO.md",
+    "github_edit": "https://github.com/KerndoelenVO.md",
+    "title": "KerndoelenVO",
+    "tags": "Overig",
+    "image": "images/default.png",
     "wat_doet_het": ""
   },
   {
@@ -291,6 +587,38 @@
     "file": "mindmaps/Kernprogramma structuur.md",
     "github_edit": "https://github.com/Kernprogramma structuur.md",
     "title": "Kernprogramma structuur",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/Ksave.md",
+    "github_edit": "https://github.com/Ksave.md",
+    "title": "Ksave",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/Kwalificatiedossiers.md",
+    "github_edit": "https://github.com/Kwalificatiedossiers.md",
+    "title": "Kwalificatiedossiers",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/KwaliteitsAspectenLPO.md",
+    "github_edit": "https://github.com/KwaliteitsAspectenLPO.md",
+    "title": "KwaliteitsAspectenLPO",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/LEAP.md",
+    "github_edit": "https://github.com/LEAP.md",
+    "title": "LEAP",
     "tags": "Overig",
     "image": "images/default.png",
     "wat_doet_het": ""
@@ -312,6 +640,14 @@
     "wat_doet_het": ""
   },
   {
+    "file": "mindmaps/LearningDesigna.md",
+    "github_edit": "https://github.com/LearningDesigna.md",
+    "title": "LearningDesigna",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
     "file": "mindmaps/Leerlijnen in de praktijk.md",
     "github_edit": "https://github.com/Leerlijnen in de praktijk.md",
     "title": "Leerlijnen in de praktijk",
@@ -328,6 +664,14 @@
     "wat_doet_het": ""
   },
   {
+    "file": "mindmaps/Leerlingkernmerken.md",
+    "github_edit": "https://github.com/Leerlingkernmerken.md",
+    "title": "Leerlingkernmerken",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
     "file": "mindmaps/Leerplanelementen.md",
     "github_edit": "https://github.com/Leerplanelementen.md",
     "title": "Leerplanelementen",
@@ -339,6 +683,14 @@
     "file": "mindmaps/Leerplanevaluatie Taakhulp.md",
     "github_edit": "https://github.com/Leerplanevaluatie Taakhulp.md",
     "title": "Leerplanevaluatie Taakhulp",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/Leerplanevaluatie.md",
+    "github_edit": "https://github.com/Leerplanevaluatie.md",
+    "title": "Leerplanevaluatie",
     "tags": "Overig",
     "image": "images/default.png",
     "wat_doet_het": ""
@@ -392,9 +744,33 @@
     "wat_doet_het": ""
   },
   {
+    "file": "mindmaps/Lezersanalyse.md",
+    "github_edit": "https://github.com/Lezersanalyse.md",
+    "title": "Lezersanalyse",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/MBOPortfolio.md",
+    "github_edit": "https://github.com/MBOPortfolio.md",
+    "title": "MBOPortfolio",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
     "file": "mindmaps/Metadata.md",
     "github_edit": "https://github.com/Metadata.md",
     "title": "Metadata",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/Methode ervaring.md",
+    "github_edit": "https://github.com/Methode ervaring.md",
+    "title": "Methode ervaring",
     "tags": "Overig",
     "image": "images/default.png",
     "wat_doet_het": ""
@@ -405,6 +781,46 @@
     "title": "Methodebeschrijving",
     "tags": "Onderwijsontwikkeling - Les",
     "image": "images/OnderwijsontwikkelingCursus.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/Minimalism.md",
+    "github_edit": "https://github.com/Minimalism.md",
+    "title": "Minimalism",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/NBC+.md",
+    "github_edit": "https://github.com/NBC+.md",
+    "title": "NBC+",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/NME vocabulaires.md",
+    "github_edit": "https://github.com/NME vocabulaires.md",
+    "title": "NME vocabulaires",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/NederlandseBasisClassificatie.md",
+    "github_edit": "https://github.com/NederlandseBasisClassificatie.md",
+    "title": "NederlandseBasisClassificatie",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/NederlandseUniversiteiten.md",
+    "github_edit": "https://github.com/NederlandseUniversiteiten.md",
+    "title": "NederlandseUniversiteiten",
+    "tags": "Overig",
+    "image": "images/default.png",
     "wat_doet_het": ""
   },
   {
@@ -424,6 +840,14 @@
     "wat_doet_het": ""
   },
   {
+    "file": "mindmaps/OVCLessjabloon.md",
+    "github_edit": "https://github.com/OVCLessjabloon.md",
+    "title": "OVCLessjabloon",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
     "file": "mindmaps/Obk tooling.md",
     "github_edit": "https://github.com/Obk tooling.md",
     "title": "Obk tooling",
@@ -440,6 +864,54 @@
     "wat_doet_het": ""
   },
   {
+    "file": "mindmaps/Onderzoek.md",
+    "github_edit": "https://github.com/Onderzoek.md",
+    "title": "Onderzoek",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/Opleidingen.md",
+    "github_edit": "https://github.com/Opleidingen.md",
+    "title": "Opleidingen",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/PBLHartescu.md",
+    "github_edit": "https://github.com/PBLHartescu.md",
+    "title": "PBLHartescu",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/PDP.md",
+    "github_edit": "https://github.com/PDP.md",
+    "title": "PDP",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/PedagogicalApproaches.md",
+    "github_edit": "https://github.com/PedagogicalApproaches.md",
+    "title": "PedagogicalApproaches",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/PeerReview2.md",
+    "github_edit": "https://github.com/PeerReview2.md",
+    "title": "PeerReview2",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
     "file": "mindmaps/Personalized Learning WD.md",
     "github_edit": "https://github.com/Personalized Learning WD.md",
     "title": "Personalized Learning WD",
@@ -451,6 +923,38 @@
     "file": "mindmaps/Persoon.md",
     "github_edit": "https://github.com/Persoon.md",
     "title": "Persoon",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/PortfolioSTARRT.md",
+    "github_edit": "https://github.com/PortfolioSTARRT.md",
+    "title": "PortfolioSTARRT",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/Problem solving.md",
+    "github_edit": "https://github.com/Problem solving.md",
+    "title": "Problem solving",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/Projectdefinitie.md",
+    "github_edit": "https://github.com/Projectdefinitie.md",
+    "title": "Projectdefinitie",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/ProjectverslagSLOA-project.md",
+    "github_edit": "https://github.com/ProjectverslagSLOA-project.md",
+    "title": "ProjectverslagSLOA-project",
     "tags": "Overig",
     "image": "images/default.png",
     "wat_doet_het": ""
@@ -496,11 +1000,59 @@
     "wat_doet_het": ""
   },
   {
+    "file": "mindmaps/VIST.md",
+    "github_edit": "https://github.com/VIST.md",
+    "title": "VIST",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/WADVocab.md",
+    "github_edit": "https://github.com/WADVocab.md",
+    "title": "WADVocab",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/Webkwestie.md",
+    "github_edit": "https://github.com/Webkwestie.md",
+    "title": "Webkwestie",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/Webnet.md",
+    "github_edit": "https://github.com/Webnet.md",
+    "title": "Webnet",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
     "file": "mindmaps/Werkvormen SLO.md",
     "github_edit": "https://github.com/Werkvormen SLO.md",
     "title": "Werkvormen SLO",
     "tags": "Onderwijsontwikkeling - Les",
     "image": "images/OnderwijsontwikkelingLes.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/Wetenschapsterreinen.md",
+    "github_edit": "https://github.com/Wetenschapsterreinen.md",
+    "title": "Wetenschapsterreinen",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/WiskundeCtwo.md",
+    "github_edit": "https://github.com/WiskundeCtwo.md",
+    "title": "WiskundeCtwo",
+    "tags": "Overig",
+    "image": "images/default.png",
     "wat_doet_het": ""
   },
   {
@@ -520,6 +1072,14 @@
     "wat_doet_het": ""
   },
   {
+    "file": "mindmaps/effektivmodel_v1.md",
+    "github_edit": "https://github.com/effektivmodel_v1.md",
+    "title": "effektivmodel_v1",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
     "file": "mindmaps/eportfolio.md",
     "github_edit": "https://github.com/eportfolio.md",
     "title": "eportfolio",
@@ -528,9 +1088,25 @@
     "wat_doet_het": ""
   },
   {
+    "file": "mindmaps/learning.md",
+    "github_edit": "https://github.com/learning.md",
+    "title": "learning",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
     "file": "mindmaps/leergebieden vakken vaksecties.md",
     "github_edit": "https://github.com/leergebieden vakken vaksecties.md",
     "title": "leergebieden vakken vaksecties",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/leerstijlen zml beknopt.md",
+    "github_edit": "https://github.com/leerstijlen zml beknopt.md",
+    "title": "leerstijlen zml beknopt",
     "tags": "Overig",
     "image": "images/default.png",
     "wat_doet_het": ""
@@ -547,6 +1123,62 @@
     "file": "mindmaps/lom.md",
     "github_edit": "https://github.com/lom.md",
     "title": "lom",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/map.md",
+    "github_edit": "https://github.com/map.md",
+    "title": "map",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/opleidingsportfolio.md",
+    "github_edit": "https://github.com/opleidingsportfolio.md",
+    "title": "opleidingsportfolio",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/opleidingsportfolioa.md",
+    "github_edit": "https://github.com/opleidingsportfolioa.md",
+    "title": "opleidingsportfolioa",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/pgl.md",
+    "github_edit": "https://github.com/pgl.md",
+    "title": "pgl",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/pp.md",
+    "github_edit": "https://github.com/pp.md",
+    "title": "pp",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/vakevaluatiex.md",
+    "github_edit": "https://github.com/vakevaluatiex.md",
+    "title": "vakevaluatiex",
+    "tags": "Overig",
+    "image": "images/default.png",
+    "wat_doet_het": ""
+  },
+  {
+    "file": "mindmaps/val.md",
+    "github_edit": "https://github.com/val.md",
+    "title": "val",
     "tags": "Overig",
     "image": "images/default.png",
     "wat_doet_het": ""
