@@ -23,11 +23,11 @@
     "file": "mindmaps/Accreditatie.md",
     "github_edit": "https://github.com/Accreditatie.md",
     "title": "Accreditatie",
-    "tags": "Kaders landelijk",
-    "parent_tag": "",
+    "tags": "Landelijk",
+    "parent_tag": "Onderwijsontwikkeling",
     "image": "images/Kaders landelijk.png",
     "wat_doet_het": "",
-    "tag_image": "images/Kaders landelijk.png"
+    "tag_image": "images/Landelijk.png"
   },
   {
     "file": "mindmaps/Actors.md",
