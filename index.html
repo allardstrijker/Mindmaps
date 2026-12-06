@@ -22,10 +22,16 @@
   <!-- OVERZICHT -->
   <div id="list-view">
     <div class="controls">
-      <input type="search" id="search" placeholder="Zoek op titel of onderwerp...">
+      <div class="search-row">
+        <input type="search" id="search" placeholder="Zoek op titel, tag of onderwerp...">
+        <div class="toolbar-group">
+          <button class="btn btn-sm" onclick="toggleHomeFolders(true)">📂 Alles openklappen</button>
+          <button class="btn btn-sm" onclick="toggleHomeFolders(false)">📁 Alles dichtklappen</button>
+        </div>
+      </div>
       <div id="tag-filters"></div>
     </div>
-    <div class="category-grid" id="grid"></div>
+    <div class="tag-tree-container" id="grid"></div>
   </div>
 
   <!-- DETAIL -->
@@ -92,6 +98,7 @@
   </div>
 </div>
 
-<script src="app.js"></script>
+<script src="home.js"></script>
+<script src="viewer.js"></script>
 </body>
 </html>

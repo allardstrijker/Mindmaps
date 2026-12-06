@@ -102,11 +102,70 @@ def parse_smmx(filepath):
         walk(root_id, 0)
     return "Overig", body
 
+def split_tag_hierarchy(raw_tag, parent_tag=""):
+    tag = (raw_tag or "Overig").strip()
+    parent = (parent_tag or "").strip()
+
+    if " - " in tag and not parent:
+        left, right = tag.split(" - ", 1)
+        tag = left.strip()
+        parent = right.strip()
+    elif "/" in tag and not parent:
+        parent_part, child_part = tag.rsplit("/", 1)
+        parent = parent_part.strip()
+        tag = child_part.strip()
+
+    return tag, parent
+
+def migrate_existing_frontmatter():
+    for md_file in sorted(OUTPUT_DIR.glob("*.md")):
+        content = md_file.read_text(encoding="utf-8")
+        if not content.startswith("---"):
+            continue
+        parts = content.split("---", 2)
+        if len(parts) < 3:
+            continue
+
+        meta = {}
+        order = []
+        for line in parts[1].splitlines():
+            if ":" in line:
+                k, v = line.split(":", 1)
+                key = k.strip().lower()
+                if key not in meta:
+                    order.append(key)
+                meta[key] = v.strip()
+
+        raw_tag = meta.get("tags", "Overig")
+        raw_parent = meta.get("parent_tag", "")
+        new_tag, new_parent = split_tag_hierarchy(raw_tag, raw_parent)
+
+        if new_tag != raw_tag or "parent_tag" not in meta:
+            meta["tags"] = new_tag
+            meta["parent_tag"] = new_parent
+            if "parent_tag" not in order:
+                idx = order.index("tags") + 1 if "tags" in order else len(order)
+                order.insert(idx, "parent_tag")
+
+            new_fm_lines = ["---"]
+            for k in order:
+                new_fm_lines.append(f"{k}: {meta.get(k, '')}".rstrip())
+            new_fm_lines.append("---")
+
+            new_content = "\n".join(new_fm_lines) + "\n" + parts[2].lstrip("\n")
+            md_file.write_text(new_content, encoding="utf-8")
+
 def build_manifest():
     items = []
     for md_file in sorted(OUTPUT_DIR.glob("*.md")):
         content = md_file.read_text(encoding="utf-8")
-        meta = {"title": md_file.stem, "tags": "Overig", "image": DEFAULT_IMAGE, "wat_doet_het": ""}
+        meta = {
+            "title": md_file.stem,
+            "tags": "Overig",
+            "parent_tag": "",
+            "image": "",
+            "wat_doet_het": "",
+        }
         if content.startswith("---"):
             parts = content.split("---", 2)
             if len(parts) >= 3:
@@ -114,6 +173,14 @@ def build_manifest():
                     if ":" in line:
                         k, v = line.split(":", 1)
                         meta[k.strip().lower()] = v.strip()
+
+        tag, parent_tag = split_tag_hierarchy(meta["tags"], meta["parent_tag"])
+        meta["tags"] = tag
+        meta["parent_tag"] = parent_tag
+        meta["tag_image"] = f"images/{tag}.png"
+        if not meta["image"]:
+            meta["image"] = f"images/{tag}.png"
+
         items.append({
             "file": f"mindmaps/{md_file.name}",
             "github_edit": f"{GITHUB_EDIT_BASE}/{md_file.name}",
@@ -143,11 +210,17 @@ def main():
             out_file = OUTPUT_DIR / f"{filepath.stem}.md"
             if not out_file.exists():
                 frontmatter = (
-                    f"---\ntitle: {filepath.stem}\ntags: {tag}\n"
-                    f"image: {DEFAULT_IMAGE}\nwat_doet_het: \n---\n\n"
+                    f"---\n"
+                    f"title: {filepath.stem}\n"
+                    f"tags: {tag}\n"
+                    f"parent_tag: \n"
+                    f"image: \n"
+                    f"wat_doet_het: \n"
+                    f"---\n\n"
                 )
                 out_file.write_text(frontmatter + "\n".join(body_lines) + "\n", encoding="utf-8")
 
+    migrate_existing_frontmatter()
     build_manifest()
 
 if __name__ == "__main__":
