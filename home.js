@@ -60,48 +60,6 @@ function toggleHomeFolders(openState) {
   document.querySelectorAll("#grid details.subtag-group").forEach(el => { el.open = openState; });
 }
 
-function buildTagHierarchy(items) {
-  const nodes = {};
-  const ensureNode = (name, parentName = "") => {
-    if (!nodes[name]) nodes[name] = { name, parent: parentName, maps: [], children: [] };
-    else if (parentName && !nodes[name].parent) nodes[name].parent = parentName;
-    return nodes[name];
-  };
-
-  for (const m of items) {
-    const { tag, parent } = normalizeMapTags(m);
-    if (parent) {
-      const chain = parent.split("/").map(s => s.trim()).filter(Boolean);
-      let prev = "";
-      for (const part of chain) {
-        ensureNode(part, prev);
-        prev = part;
-      }
-      ensureNode(tag, prev).maps.push(m);
-    } else {
-      ensureNode(tag, "").maps.push(m);
-    }
-  }
-
-  const roots = [];
-  for (const node of Object.values(nodes)) {
-    if (node.parent && nodes[node.parent] && node.parent !== node.name) {
-      nodes[node.parent].children.push(node);
-    } else {
-      roots.push(node);
-    }
-  }
-
-  const countTotal = node => {
-    let total = node.maps.length;
-    for (const c of node.children) total += countTotal(c);
-    node.totalCount = total;
-    return total;
-  };
-  roots.forEach(countTotal);
-  return roots;
-}
-
 function matchesSelectedTag(m, selectedTag) {
   if (selectedTag === "Alles") return true;
   const { tag, parent } = normalizeMapTags(m);
@@ -120,46 +78,67 @@ function renderMapItems(maps, fallbackIcon) {
     </li>`).join("")}</ul>`;
 }
 
-function renderSubtagHtml(node) {
-  const iconSrc = getTagIconPath(node.name);
-  const mapsHtml = renderMapItems(node.maps, iconSrc);
-  const childrenHtml = node.children
-    .sort((a, b) => a.name.localeCompare(b.name))
-    .map(c => renderSubtagHtml(c))
-    .join("");
+function buildBlocks(items) {
+  const blocks = {};
+  const ensureBlock = name => {
+    if (!blocks[name]) blocks[name] = { name, directMaps: [], subtags: {}, totalCount: 0 };
+    return blocks[name];
+  };
 
-  return `
-    <details class="subtag-group" open>
-      <summary>
-        <span class="subtag-left">
-          <span class="tag-chevron">▶</span>
-          <img class="tag-icon" src="${iconSrc}" onerror="this.style.display='none'" alt="">
-          <span>${node.name}</span>
-        </span>
-        <span class="cat-count">${node.totalCount}</span>
-      </summary>
-      <div class="subtag-body">${mapsHtml}${childrenHtml}</div>
-    </details>`;
+  for (const m of items) {
+    const { tag, parent } = normalizeMapTags(m);
+    if (parent) {
+      const parts = parent.split("/").map(s => s.trim()).filter(Boolean);
+      const blockName = parts[0];
+      const subPath = parts.slice(1).concat(tag).join(" › ");
+      const blk = ensureBlock(blockName);
+      if (!blk.subtags[subPath]) {
+        blk.subtags[subPath] = { name: subPath, iconTag: tag, maps: [] };
+      }
+      blk.subtags[subPath].maps.push(m);
+      blk.totalCount++;
+    } else {
+      const blk = ensureBlock(tag);
+      blk.directMaps.push(m);
+      blk.totalCount++;
+    }
+  }
+  return Object.values(blocks).sort((a, b) => a.name.localeCompare(b.name));
 }
 
-function renderRootCardHtml(rootNode) {
-  const iconSrc = getTagIconPath(rootNode.name);
-  const directMapsHtml = renderMapItems(rootNode.maps, iconSrc);
-  const subtagsHtml = rootNode.children
+function renderBlockHtml(blk) {
+  const blockIcon = getTagIconPath(blk.name);
+  const directHtml = renderMapItems(blk.directMaps, blockIcon);
+
+  const subtagsHtml = Object.values(blk.subtags)
     .sort((a, b) => a.name.localeCompare(b.name))
-    .map(c => renderSubtagHtml(c))
+    .map(sub => {
+      const subIcon = getTagIconPath(sub.iconTag);
+      return `
+        <details class="subtag-group" open>
+          <summary>
+            <span class="subtag-left">
+              <span class="tag-chevron">▶</span>
+              <img class="tag-icon" src="${subIcon}" onerror="this.style.display='none'" alt="">
+              <span>${sub.name}</span>
+            </span>
+            <span class="cat-count">${sub.maps.length}</span>
+          </summary>
+          <div class="subtag-body">${renderMapItems(sub.maps, subIcon)}</div>
+        </details>`;
+    })
     .join("");
 
   return `
     <div class="cat-card">
       <div class="cat-header">
         <div class="cat-header-left">
-          <img class="tag-icon" src="${iconSrc}" onerror="this.style.display='none'" alt="">
-          <h3 class="cat-title">${rootNode.name}</h3>
+          <img class="tag-icon" src="${blockIcon}" onerror="this.style.display='none'" alt="">
+          <h3 class="cat-title">${blk.name}</h3>
         </div>
-        <span class="cat-count">${rootNode.totalCount}</span>
+        <span class="cat-count">${blk.totalCount}</span>
       </div>
-      ${directMapsHtml}
+      ${directHtml}
       ${subtagsHtml}
     </div>`;
 }
@@ -174,9 +153,9 @@ function renderGrid() {
 
   const grid = document.getElementById("grid");
   grid.className = "category-grid";
-  const roots = buildTagHierarchy(filtered).sort((a, b) => a.name.localeCompare(b.name));
-  grid.innerHTML = roots.length
-    ? roots.map(r => renderRootCardHtml(r)).join("")
+  const blocks = buildBlocks(filtered);
+  grid.innerHTML = blocks.length
+    ? blocks.map(b => renderBlockHtml(b)).join("")
     : "<p>Geen mindmaps gevonden voor deze selectie.</p>";
 }
 
