@@ -2,7 +2,7 @@
 title: Webnet
 tags: Overig
 parent_tag:
-image: images/default.png
+image: images/Overig.png
 wat_doet_het:
 ---
 # Werkvormen MBO - Matrix van didactische werkvormen versus taken (Van Beek, 1997)

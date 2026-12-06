@@ -2,7 +2,7 @@
 title: val
 tags: Overig
 parent_tag:
-image: images/default.png
+image: images/Overig.png
 wat_doet_het:
 ---
 # VAL - Virtual Action Learning (http://www.virtualactionlearning.nl/val3/)

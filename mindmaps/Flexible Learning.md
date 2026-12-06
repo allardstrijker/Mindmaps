@@ -2,7 +2,7 @@
 title: Flexibel leren
 tags: Onderwijsontwikkeling
 parent_tag: theorie
-image: images/default.png
+image: images/Onderwijsontwikkeling.png
 wat_doet_het:
 ---
 # FLEXIBEL LEREN

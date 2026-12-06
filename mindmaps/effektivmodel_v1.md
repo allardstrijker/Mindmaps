@@ -2,7 +2,7 @@
 title: effektivmodel_v1
 tags: Overig
 parent_tag:
-image: images/default.png
+image: images/Overig.png
 wat_doet_het:
 ---
 # 12/30/2005 User Experience • Interaction design & Usability 1 

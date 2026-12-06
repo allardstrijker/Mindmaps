@@ -5,7 +5,7 @@
     "title": "21e eeuwse vaardigheden cc1",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -15,7 +15,7 @@
     "title": "21eVaardigheden",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -25,7 +25,7 @@
     "title": "Accreditatie",
     "tags": "Kaders landelijk",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Kaders landelijk.png",
     "wat_doet_het": "",
     "tag_image": "images/Kaders landelijk.png"
   },
@@ -35,7 +35,7 @@
     "title": "Actors",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -45,7 +45,7 @@
     "title": "AggregatieNiveau1",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -55,7 +55,7 @@
     "title": "AggregatieNiveau2",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -65,7 +65,7 @@
     "title": "Arrangeren",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -75,7 +75,7 @@
     "title": "Assessmentgesprek",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -85,7 +85,7 @@
     "title": "AuthenticLearning",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -105,7 +105,7 @@
     "title": "BestPractices",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -115,7 +115,7 @@
     "title": "Big6",
     "tags": "Onderzoek",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Onderzoek.png",
     "wat_doet_het": "",
     "tag_image": "images/Onderzoek.png"
   },
@@ -125,7 +125,7 @@
     "title": "BlackBoard",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -133,11 +133,11 @@
     "file": "mindmaps/Blended learning.md",
     "github_edit": "https://github.com/Blended learning.md",
     "title": "Blended learning",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Cursus",
-    "image": "images/OnderwijsOntwikkelingCursus.png",
+    "tags": "Cursus",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Cursus.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Cursus.png"
   },
   {
     "file": "mindmaps/Bloom.md",
@@ -175,7 +175,7 @@
     "title": "Change Management Factors",
     "tags": "Organisatie ontwikkeling",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Organisatie ontwikkeling.png",
     "wat_doet_het": "",
     "tag_image": "images/Organisatie ontwikkeling.png"
   },
@@ -185,7 +185,7 @@
     "title": "Competentiemodel(SHL)",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -195,7 +195,7 @@
     "title": "CompetentiesKenniscentrum",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -205,7 +205,7 @@
     "title": "CompetentiesVMBO",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -215,7 +215,7 @@
     "title": "Competentiesa",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -223,11 +223,11 @@
     "file": "mindmaps/Complexe opdracht (Unic).md",
     "github_edit": "https://github.com/Complexe opdracht (Unic).md",
     "title": "Complexe opdracht (Unic)",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Cursus",
-    "image": "images/OnderwijsOntwikkelingCursus.png",
+    "tags": "Cursus",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Cursus.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Cursus.png"
   },
   {
     "file": "mindmaps/ComplexeOpdrachtUnic.md",
@@ -235,7 +235,7 @@
     "title": "ComplexeOpdrachtUnic",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -245,7 +245,7 @@
     "title": "ComputerGestuurdLeren",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -255,7 +255,7 @@
     "title": "Copy of BLScenarios",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -265,7 +265,7 @@
     "title": "CriteriaVoorTalenQuests",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -275,7 +275,7 @@
     "title": "CriterionReferencedInstruction",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -285,7 +285,7 @@
     "title": "CurricullumCoreQuestions",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -295,7 +295,7 @@
     "title": "Curriculum Vitae",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -315,7 +315,7 @@
     "title": "DU-Classificatie",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -325,7 +325,7 @@
     "title": "DUoutlineA",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -335,7 +335,7 @@
     "title": "DUoutlineB",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -385,7 +385,7 @@
     "title": "Pedagogische dimensies (Reeves, 2005)",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -395,7 +395,7 @@
     "title": "DimensionsWBLReeves",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -405,7 +405,7 @@
     "title": "Doorlopende leerlijn",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -415,7 +415,7 @@
     "title": "Dublin Core",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -425,7 +425,7 @@
     "title": "EPSSSLO",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -435,7 +435,7 @@
     "title": "Effectivemodel",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -445,7 +445,7 @@
     "title": "Elabolaboration Theory (C. Reigeluth)",
     "tags": "Onderwijsmodellen",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Onderwijsmodellen.png",
     "wat_doet_het": "",
     "tag_image": "images/Onderwijsmodellen.png"
   },
@@ -455,7 +455,7 @@
     "title": "EvaluatiemethodeLPO",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -465,7 +465,7 @@
     "title": "ExperientialLearning",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -475,7 +475,7 @@
     "title": "FasenHO",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -485,7 +485,7 @@
     "title": "Flexibility",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -495,7 +495,7 @@
     "title": "Flexibel leren",
     "tags": "Onderwijsontwikkeling",
     "parent_tag": "theorie",
-    "image": "images/default.png",
+    "image": "images/Onderwijsontwikkeling.png",
     "wat_doet_het": "",
     "tag_image": "images/Onderwijsontwikkeling.png"
   },
@@ -505,7 +505,7 @@
     "title": "Fo",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -515,7 +515,7 @@
     "title": "Functies",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -525,7 +525,7 @@
     "title": "FundamenteleDoelen",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -535,7 +535,7 @@
     "title": "GEPERSONALISEERD LEREN 2014agp",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -545,7 +545,7 @@
     "title": "Gepersonaliseerd leren",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -555,7 +555,7 @@
     "title": "GroundedInstructionalTheories",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -565,7 +565,7 @@
     "title": "Facility management Deeltaken en prestaties",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -575,7 +575,7 @@
     "title": "Handreiking",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -585,7 +585,7 @@
     "title": "ICT en leerplanontwikkeling",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -595,7 +595,7 @@
     "title": "ISM3",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -605,7 +605,7 @@
     "title": "Inhoudsopgave Leerlijnen in praktijk",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -615,7 +615,7 @@
     "title": "Instructional Theories",
     "tags": "Onderwijsontwikkeling",
     "parent_tag": "Theorie",
-    "image": "images/default.png",
+    "image": "images/Onderwijsontwikkeling.png",
     "wat_doet_het": "",
     "tag_image": "images/Onderwijsontwikkeling.png"
   },
@@ -625,7 +625,7 @@
     "title": "InstructionalTheories",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -635,7 +635,7 @@
     "title": "InstructionalTheoriesReferences",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -645,7 +645,7 @@
     "title": "Kennisbasis Pabo",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -655,7 +655,7 @@
     "title": "Kenniskringen",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -665,7 +665,7 @@
     "title": "Kerncurricula",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -675,7 +675,7 @@
     "title": "KerncurriculaSite",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -685,7 +685,7 @@
     "title": "Kerndoel1SO",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -705,7 +705,7 @@
     "title": "KerndoelenBasisonderwijsHerzien",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -715,7 +715,7 @@
     "title": "KerndoelenVO",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -725,7 +725,7 @@
     "title": "Kernprogramma en  professionalisering",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -735,7 +735,7 @@
     "title": "Kernprogramma structuur",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -745,7 +745,7 @@
     "title": "Ksave",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -755,7 +755,7 @@
     "title": "Kwalificatiedossiers",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -765,7 +765,7 @@
     "title": "KwaliteitsAspectenLPO",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -775,7 +775,7 @@
     "title": "LEAP",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -785,7 +785,7 @@
     "title": "Learning Object Metadata",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -795,7 +795,7 @@
     "title": "LearningDesign",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -805,7 +805,7 @@
     "title": "LearningDesigna",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -815,7 +815,7 @@
     "title": "Leerlijnen in de praktijk",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -825,7 +825,7 @@
     "title": "Leerlijnen",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -835,7 +835,7 @@
     "title": "Leerlingkernmerken",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -845,7 +845,7 @@
     "title": "Leerplanelementen",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -855,7 +855,7 @@
     "title": "Leerplanevaluatie Taakhulp",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -865,7 +865,7 @@
     "title": "Leerplanevaluatie",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -875,7 +875,7 @@
     "title": "Leerplaninbeeldmodel",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -885,7 +885,7 @@
     "title": "Leerplankundige themas",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -895,7 +895,7 @@
     "title": "Leerplanontwikkeling",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -905,7 +905,7 @@
     "title": "Lesson Procedure",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -915,7 +915,7 @@
     "title": "LessonPlanGuide",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -935,7 +935,7 @@
     "title": "Lezersanalyse",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -945,7 +945,7 @@
     "title": "MBOPortfolio",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -955,7 +955,7 @@
     "title": "Metadata",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -965,7 +965,7 @@
     "title": "Methode ervaring",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -985,7 +985,7 @@
     "title": "Minimalism",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -995,7 +995,7 @@
     "title": "NBC+",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1005,7 +1005,7 @@
     "title": "NME vocabulaires",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1015,7 +1015,7 @@
     "title": "NederlandseBasisClassificatie",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1025,7 +1025,7 @@
     "title": "NederlandseUniversiteiten",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1055,7 +1055,7 @@
     "title": "OVCLessjabloon",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1065,7 +1065,7 @@
     "title": "Obk tooling",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1075,7 +1075,7 @@
     "title": "Onderwijs Nederland",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1085,7 +1085,7 @@
     "title": "Onderzoek",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1095,7 +1095,7 @@
     "title": "Opleidingen",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1105,7 +1105,7 @@
     "title": "PBLHartescu",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1115,7 +1115,7 @@
     "title": "PDP",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1125,7 +1125,7 @@
     "title": "PedagogicalApproaches",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1135,7 +1135,7 @@
     "title": "PeerReview2",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1145,7 +1145,7 @@
     "title": "Personalized Learning WD",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1155,7 +1155,7 @@
     "title": "Persoon",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1165,7 +1165,7 @@
     "title": "PortfolioSTARRT",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1175,7 +1175,7 @@
     "title": "Problem solving",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1185,7 +1185,7 @@
     "title": "Projectdefinitie",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1195,7 +1195,7 @@
     "title": "ProjectverslagSLOA-project",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1235,7 +1235,7 @@
     "title": "TPACK 2",
     "tags": "Onderwijsontwikkeling",
     "parent_tag": "theorie",
-    "image": "images/default.png",
+    "image": "images/Onderwijsontwikkeling.png",
     "wat_doet_het": "",
     "tag_image": "images/Onderwijsontwikkeling.png"
   },
@@ -1255,7 +1255,7 @@
     "title": "VIST",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1265,7 +1265,7 @@
     "title": "WADVocab",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1275,7 +1275,7 @@
     "title": "Webkwestie",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1285,7 +1285,7 @@
     "title": "Webnet",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1305,7 +1305,7 @@
     "title": "Wetenschapsterreinen",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1315,7 +1315,7 @@
     "title": "WiskundeCtwo",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1335,7 +1335,7 @@
     "title": "digoport",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1345,7 +1345,7 @@
     "title": "effektivmodel_v1",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1355,7 +1355,7 @@
     "title": "eportfolio",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1365,7 +1365,7 @@
     "title": "learning",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1375,7 +1375,7 @@
     "title": "leergebieden vakken vaksecties",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1385,7 +1385,7 @@
     "title": "leerstijlen zml beknopt",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1395,7 +1395,7 @@
     "title": "leerstijlen zml",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1405,7 +1405,7 @@
     "title": "lom",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1415,7 +1415,7 @@
     "title": "map",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1425,7 +1425,7 @@
     "title": "opleidingsportfolio",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1435,7 +1435,7 @@
     "title": "opleidingsportfolioa",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1445,7 +1445,7 @@
     "title": "pgl",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1455,7 +1455,7 @@
     "title": "pp",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1465,7 +1465,7 @@
     "title": "vakevaluatiex",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   },
@@ -1475,7 +1475,7 @@
     "title": "val",
     "tags": "Overig",
     "parent_tag": "",
-    "image": "images/default.png",
+    "image": "images/Overig.png",
     "wat_doet_het": "",
     "tag_image": "images/Overig.png"
   }

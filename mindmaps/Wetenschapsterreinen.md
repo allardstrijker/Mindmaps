@@ -2,7 +2,7 @@
 title: Wetenschapsterreinen
 tags: Overig
 parent_tag:
-image: images/default.png
+image: images/Overig.png
 wat_doet_het:
 ---
 # Pijltje omhoog/omlaag om te navigeren, Pijltje naar links om in te klappen, Esc om te annuleren

@@ -1,8 +1,8 @@
 ---
 title: Complexe opdracht (Unic)
-tags: Onderwijsontwikkeling
-parent_tag: Cursus
-image: images/OnderwijsOntwikkelingCursus.png
+tags: Cursus
+parent_tag: Onderwijsontwikkeling
+image: images/Cursus.png
 wat_doet_het:
 ---
 # Complexe opdracht (Unic)

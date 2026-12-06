@@ -2,7 +2,7 @@
 title: CriteriaVoorTalenQuests
 tags: Overig
 parent_tag:
-image: images/default.png
+image: images/Overig.png
 wat_doet_het:
 ---
 # Meetlat - Criteria voor TalenQuests http://webquestmaker.nl/talenquest/talenquest_beoordelen

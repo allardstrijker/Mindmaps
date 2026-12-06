@@ -2,7 +2,7 @@
 title: Accreditatie
 tags: Kaders landelijk
 parent_tag:
-image: images/default.png
+image: images/Kaders landelijk.png
 wat_doet_het:
 ---
 # Nederlandse Accreditatie Organisatie

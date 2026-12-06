@@ -2,7 +2,7 @@
 title: Kernprogramma structuur
 tags: Overig
 parent_tag:
-image: images/default.png
+image: images/Overig.png
 wat_doet_het:
 ---
 # Hoe zorgt u ervoor dat het onderwijsprogramma goed aansluit bij wat leerlingen eerder tijdens hun schoolloopbaan hebben gehad én bij wat ze later nog leren? Hoe maakt u een leerplan dat een goede mix is van verplichte stof en keuzeonderdelen? En hoe bereikt u optimale samenhang tussen de diverse vakken/leergebieden? Deze website helpt u op weg.

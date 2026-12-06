@@ -2,7 +2,7 @@
 title: lom
 tags: Overig
 parent_tag:
-image: images/default.png
+image: images/Overig.png
 wat_doet_het:
 ---
 # IMS Learning Resource Meta-Data Information Model

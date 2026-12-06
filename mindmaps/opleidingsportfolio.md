@@ -2,7 +2,7 @@
 title: opleidingsportfolio
 tags: Overig
 parent_tag:
-image: images/default.png
+image: images/Overig.png
 wat_doet_het:
 ---
 # Opleidingsportfolio

@@ -2,7 +2,7 @@
 title: GEPERSONALISEERD LEREN 2014agp
 tags: Overig
 parent_tag:
-image: images/default.png
+image: images/Overig.png
 wat_doet_het:
 ---
 # GEPERSONALISEERD LEREN

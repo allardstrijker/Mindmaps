@@ -2,7 +2,7 @@
 title: Big6
 tags: Onderzoek
 parent_tag:
-image: images/default.png
+image: images/Onderzoek.png
 wat_doet_het:
 ---
 # Research in Education (Big6™ Model)

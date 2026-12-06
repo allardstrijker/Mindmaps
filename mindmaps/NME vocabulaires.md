@@ -2,7 +2,7 @@
 title: NME vocabulaires
 tags: Overig
 parent_tag:
-image: images/default.png
+image: images/Overig.png
 wat_doet_het:
 ---
 # Bij Activiteiten kan één keuze gemaakt worden uit een van de 

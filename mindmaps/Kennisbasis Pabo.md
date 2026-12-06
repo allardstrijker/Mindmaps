@@ -2,7 +2,7 @@
 title: Kennisbasis Pabo
 tags: Overig
 parent_tag:
-image: images/default.png
+image: images/Overig.png
 wat_doet_het:
 ---
 # Kennisbasis Pabo - Wet op het Primair Onderwijs met –afhankelijk van hoe je precies telt – elementen uit 12 tot 18 schoolvakken en educaties.

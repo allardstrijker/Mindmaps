@@ -2,7 +2,7 @@
 title: Instructional Theories
 tags: Onderwijsontwikkeling
 parent_tag: Theorie
-image: images/default.png
+image: images/Onderwijsontwikkeling.png
 wat_doet_het:
 ---
 # Instructional Theories

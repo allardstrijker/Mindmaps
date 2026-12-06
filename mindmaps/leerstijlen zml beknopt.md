@@ -2,7 +2,7 @@
 title: leerstijlen zml beknopt
 tags: Overig
 parent_tag:
-image: images/default.png
+image: images/Overig.png
 wat_doet_het:
 ---
 # Voorzichtig en uitgebreid iets nieuws leren kennen en pas na waardering het gebruiken.

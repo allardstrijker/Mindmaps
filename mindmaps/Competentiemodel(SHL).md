@@ -2,7 +2,7 @@
 title: Competentiemodel(SHL)
 tags: Overig
 parent_tag:
-image: images/default.png
+image: images/Overig.png
 wat_doet_het:
 ---
 # Competentiemodel (SHL) beroepsonderwijs bedrijfsleven Factoren

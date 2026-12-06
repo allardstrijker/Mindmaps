@@ -2,7 +2,7 @@
 title: NederlandseUniversiteiten
 tags: Overig
 parent_tag:
-image: images/default.png
+image: images/Overig.png
 wat_doet_het:
 ---
 # Aan welke Nederlanse universiteit bent u gepromoveerd?
