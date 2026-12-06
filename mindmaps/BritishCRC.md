@@ -1,8 +1,8 @@
 ---
 title: BritishCRC
-tags: Onderwijsontwikkeling
-parent_tag: Les
-image: images/OnderwijsontwikkelingLandelijk.png
+tags: Landelijk
+parent_tag: Onderwijsontwikkeling
+image: images/Landelijk.png
 wat_doet_het:
 ---
 # What are we trying to achieve?Start here:

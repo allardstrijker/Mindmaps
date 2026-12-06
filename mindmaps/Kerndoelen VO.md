@@ -1,8 +1,8 @@
 ---
 title: Kerndoelen VO
-tags: Onderwijsontwikkeling
-parent_tag: Les
-image: images/OnderwijsontwikkelingLandelijk.png
+tags: Landelijk
+parent_tag: Onderwijsontwikkeling
+image: images/Landelijk.png
 wat_doet_het:
 ---
 # Project uitwerking kerndoelen | overzicht kerndoelen (korte versie, vaardigheden en thema’s)
