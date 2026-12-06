@@ -93,11 +93,11 @@
     "file": "mindmaps/BLScenarios.md",
     "github_edit": "https://github.com/BLScenarios.md",
     "title": "BLScenarios",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Les",
-    "image": "images/OnderwijsontwikkelingCursus.png",
+    "tags": "Les",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Les.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Les.png"
   },
   {
     "file": "mindmaps/BestPractices.md",
@@ -143,21 +143,21 @@
     "file": "mindmaps/Bloom.md",
     "github_edit": "https://github.com/Bloom.md",
     "title": "Bloom",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Les",
-    "image": "images/OnderwijsontwikkelingCursus.png",
+    "tags": "Les",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Les.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Les.png"
   },
   {
     "file": "mindmaps/BloomTaxonomie.md",
     "github_edit": "https://github.com/BloomTaxonomie.md",
     "title": "BloomTaxonomie",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Les",
-    "image": "images/OnderwijsontwikkelingCursus.png",
+    "tags": "Les",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Les.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Les.png"
   },
   {
     "file": "mindmaps/BritishCRC.md",
@@ -303,11 +303,11 @@
     "file": "mindmaps/DGAI 2025 Kerntaken Prestaties.md",
     "github_edit": "https://github.com/DGAI 2025 Kerntaken Prestaties.md",
     "title": "DGAI 2025 Kerntaken Prestaties",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Les",
-    "image": "images/OnderwijsontwikkelingCursus.png",
+    "tags": "Les",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Les.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Les.png"
   },
   {
     "file": "mindmaps/DU-Classificatie.md",
@@ -343,21 +343,21 @@
     "file": "mindmaps/DidactischModel.md",
     "github_edit": "https://github.com/DidactischModel.md",
     "title": "DidactischModel",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Les",
-    "image": "images/OnderwijsontwikkelingCursus.png",
+    "tags": "Les",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Les.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Les.png"
   },
   {
     "file": "mindmaps/DidactischeWerkvormen.md",
     "github_edit": "https://github.com/DidactischeWerkvormen.md",
     "title": "DidactischeWerkvormen",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Les",
-    "image": "images/OnderwijsontwikkelingCursus.png",
+    "tags": "Les",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Les.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Les.png"
   },
   {
     "file": "mindmaps/Digitale geletterdheid.md",
@@ -973,11 +973,11 @@
     "file": "mindmaps/Methodebeschrijving.md",
     "github_edit": "https://github.com/Methodebeschrijving.md",
     "title": "Methodebeschrijving",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Les",
-    "image": "images/OnderwijsontwikkelingCursus.png",
+    "tags": "Les",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Les.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Les.png"
   },
   {
     "file": "mindmaps/Minimalism.md",
@@ -1033,11 +1033,11 @@
     "file": "mindmaps/Nuovo.md",
     "github_edit": "https://github.com/Nuovo.md",
     "title": "Nuovo",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Les",
-    "image": "images/OnderwijsontwikkelingCursus.png",
+    "tags": "Les",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Les.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Les.png"
   },
   {
     "file": "mindmaps/OKTverslag.md",
@@ -1213,21 +1213,21 @@
     "file": "mindmaps/TLC 2025-02-15 Toetsdossier.md",
     "github_edit": "https://github.com/TLC 2025-02-15 Toetsdossier.md",
     "title": "TLC 2025-02-15 Toetsdossier",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Les",
-    "image": "images/OnderwijsontwikkelingCursus.png",
+    "tags": "Les",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Les.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Les.png"
   },
   {
     "file": "mindmaps/TLC 2025-09-01 Blendy Werkvormen.md",
     "github_edit": "https://github.com/TLC 2025-09-01 Blendy Werkvormen.md",
     "title": "TLC 2025-09-01 Blendy Werkvormen",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Les",
-    "image": "images/OnderwijsontwikkelingCursus.png",
+    "tags": "Les",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Les.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Les.png"
   },
   {
     "file": "mindmaps/TPACK 2.md",
