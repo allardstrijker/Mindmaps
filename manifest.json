@@ -363,21 +363,21 @@
     "file": "mindmaps/Digitale geletterdheid.md",
     "github_edit": "https://github.com/Digitale geletterdheid.md",
     "title": "Digitale Geletterdheid op hoofdonderdelen",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Landelijk",
-    "image": "images/OnderwijsOntwikkelingInstelling.png",
+    "tags": "Landelijk",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Landelijk.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Landelijk.png"
   },
   {
     "file": "mindmaps/Digitalegeletterdheid.md",
     "github_edit": "https://github.com/Digitalegeletterdheid.md",
     "title": "Digitale Geletterdheid met uitleg",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Landelijk",
-    "image": "images/OnderwijsOntwikkelingInstelling.png",
+    "tags": "Landelijk",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Landelijk.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Landelijk.png"
   },
   {
     "file": "mindmaps/DimensiesReeves.md",
