@@ -1,7 +1,7 @@
 ---
 title: 21eVaardigheden
-tags: Overig
-parent_tag:
+tags: 
+parent_tag: Overig
 image: images/Overig.png
 wat_doet_het:
 ---

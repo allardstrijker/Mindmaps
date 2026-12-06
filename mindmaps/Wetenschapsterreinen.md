@@ -1,7 +1,7 @@
 ---
 title: Wetenschapsterreinen
-tags: Overig
-parent_tag: Onderzoek
+tags: 
+parent_tag: Overig Onderzoek
 image: images/Overig.png
 wat_doet_het:
 ---

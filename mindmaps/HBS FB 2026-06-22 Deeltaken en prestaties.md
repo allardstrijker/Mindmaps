@@ -1,7 +1,7 @@
 ---
 title: Facility management Deeltaken en prestaties
-tags: Overig
-parent_tag:
+tags: 
+parent_tag: Overig
 image: images/Overig.png
 wat_doet_het:
 ---

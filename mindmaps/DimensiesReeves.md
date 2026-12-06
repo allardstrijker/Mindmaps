@@ -1,7 +1,7 @@
 ---
 title: Pedagogische dimensies (Reeves, 2005)
-tags: Overig
-parent_tag:
+tags: 
+parent_tag: Overig
 image: images/Overig.png
 wat_doet_het:
 ---
