@@ -923,11 +923,11 @@
     "file": "mindmaps/Lesvoorbereidingsformulier.md",
     "github_edit": "https://github.com/Lesvoorbereidingsformulier.md",
     "title": "Lesvoorbereidingsformulier",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Les",
-    "image": "images/OnderwijsontwikkelingLes.png",
+    "tags": "Les",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Les.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Les.png"
   },
   {
     "file": "mindmaps/Lezersanalyse.md",
@@ -1043,11 +1043,11 @@
     "file": "mindmaps/OKTverslag.md",
     "github_edit": "https://github.com/OKTverslag.md",
     "title": "OKTverslag",
-    "tags": "Onderwijsontwikkeling",
-    "parent_tag": "Les",
-    "image": "images/OnderwijsontwikkelingLes.png",
+    "tags": "Les",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Les.png",
     "wat_doet_het": "",
-    "tag_image": "images/Onderwijsontwikkeling.png"
+    "tag_image": "images/Les.png"
   },
   {
     "file": "mindmaps/OVCLessjabloon.md",
