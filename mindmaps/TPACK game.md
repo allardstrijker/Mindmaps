@@ -1,8 +1,8 @@
 ---
 title: TPACK game
-tags: Onderwijsontwikkeling
-parent_tag: Les
-image: images/OnderwijsontwikkelingLes.png
+tags: Theorie
+parent_tag: Onderwijsontwikkeling
+image: images/Theorie.png
 wat_doet_het:
 ---
 # TPACK game

@@ -1,8 +1,8 @@
 ---
 title: Write a Lesson Plan Guide
-tags: Onderwijsontwikkeling
-parent_tag: Les
-image: images/OnderwijsontwikkelingLes.png
+tags: Les
+parent_tag: Onderwijsontwikkeling
+image: images/Les.png
 wat_doet_het:
 ---
 # Write a Lesson Plan Guide

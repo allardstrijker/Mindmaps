@@ -1,8 +1,8 @@
 ---
 title: PedagogicalApproaches
-tags: Overig
-parent_tag:
-image: images/Overig.png
+tags: Theorie
+parent_tag: Onderwijsontwikkeling
+image: images/Theorie.png
 wat_doet_het:
 ---
 # Pedagogical approaches in HE - Joost Naber (TAET-graduate)

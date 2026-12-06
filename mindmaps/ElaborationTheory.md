@@ -1,8 +1,8 @@
 ---
 title: Elabolaboration Theory (C. Reigeluth)
-tags: Onderwijsmodellen
-parent_tag:
-image: images/Onderwijsmodellen.png
+tags: Theorie
+parent_tag: Onderwijsontwikkeling
+image: images/Theorie.png
 wat_doet_het:
 ---
 # Elaboration Theory (C. Reigeluth)

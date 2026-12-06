@@ -1,8 +1,8 @@
 ---
 title: TPACK 2
-tags: Onderwijsontwikkeling
-parent_tag: theorie
-image: images/Onderwijsontwikkeling.png
+tags: Theorie
+parent_tag: Onderwijsontwikkeling
+image: images/Theorie.png
 wat_doet_het:
 ---
 # TPACK

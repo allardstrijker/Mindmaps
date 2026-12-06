@@ -1,8 +1,8 @@
 ---
 title: Leerplanontwikkeling
-tags: Overig
-parent_tag:
-image: images/Overig.png
+tags: Theorie
+parent_tag: Onderwijsontwikkeling
+image: images/Theorie.png
 wat_doet_het:
 ---
 # Leerplanontwikkeling
