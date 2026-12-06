@@ -5,7 +5,6 @@ from pathlib import Path
 
 IMPORT_DIR = Path("import")
 OUTPUT_DIR = Path("mindmaps")
-DEFAULT_IMAGE = "images/default.png"
 GITHUB_EDIT_BASE = "https://github.com"
 
 def read_text_safe(filepath):
@@ -106,10 +105,11 @@ def split_tag_hierarchy(raw_tag, parent_tag=""):
     tag = (raw_tag or "Overig").strip()
     parent = (parent_tag or "").strip()
 
+    # "Hoofdtag - Subtag" -> parent_tag: Hoofdtag, tags: Subtag
     if " - " in tag and not parent:
         left, right = tag.split(" - ", 1)
-        tag = left.strip()
-        parent = right.strip()
+        parent = left.strip()
+        tag = right.strip()
     elif "/" in tag and not parent:
         parent_part, child_part = tag.rsplit("/", 1)
         parent = parent_part.strip()
@@ -138,14 +138,33 @@ def migrate_existing_frontmatter():
 
         raw_tag = meta.get("tags", "Overig")
         raw_parent = meta.get("parent_tag", "")
+        raw_image = meta.get("image", "")
         new_tag, new_parent = split_tag_hierarchy(raw_tag, raw_parent)
 
-        if new_tag != raw_tag or "parent_tag" not in meta:
+        # Herstel eerdere omgedraaide migratie (bijv. OnderwijsOntwikkelingCursus.png)
+        if raw_image.endswith("OnderwijsOntwikkelingCursus.png") or (
+            raw_tag == "Onderwijsontwikkeling" and raw_parent == "Cursus"
+        ):
+            new_parent = "Onderwijsontwikkeling"
+            new_tag = "Cursus"
+            meta["image"] = "images/Cursus.png"
+
+        if not meta.get("image") or meta.get("image") == "images/default.png":
+            meta["image"] = f"images/{new_tag}.png"
+
+        if (
+            new_tag != raw_tag
+            or new_parent != raw_parent
+            or meta.get("image") != raw_image
+            or "parent_tag" not in meta
+        ):
             meta["tags"] = new_tag
             meta["parent_tag"] = new_parent
             if "parent_tag" not in order:
                 idx = order.index("tags") + 1 if "tags" in order else len(order)
                 order.insert(idx, "parent_tag")
+            if "image" not in order:
+                order.append("image")
 
             new_fm_lines = ["---"]
             for k in order:
@@ -178,7 +197,7 @@ def build_manifest():
         meta["tags"] = tag
         meta["parent_tag"] = parent_tag
         meta["tag_image"] = f"images/{tag}.png"
-        if not meta["image"]:
+        if not meta["image"] or meta["image"] == "images/default.png":
             meta["image"] = f"images/{tag}.png"
 
         items.append({
@@ -214,7 +233,7 @@ def main():
                     f"title: {filepath.stem}\n"
                     f"tags: {tag}\n"
                     f"parent_tag: \n"
-                    f"image: \n"
+                    f"image: images/{tag}.png\n"
                     f"wat_doet_het: \n"
                     f"---\n\n"
                 )

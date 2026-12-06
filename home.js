@@ -15,8 +15,8 @@ function normalizeMapTags(m) {
 
   if (tag.includes(" - ") && !parent) {
     const idx = tag.indexOf(" - ");
-    parent = tag.slice(idx + 3).trim();
-    tag = tag.slice(0, idx).trim();
+    parent = tag.slice(0, idx).trim();
+    tag = tag.slice(idx + 3).trim();
   } else if (tag.includes("/") && !parent) {
     const idx = tag.lastIndexOf("/");
     parent = tag.slice(0, idx).trim();
@@ -57,7 +57,7 @@ function setTag(tag) {
 }
 
 function toggleHomeFolders(openState) {
-  document.querySelectorAll("#grid details.tag-node").forEach(el => { el.open = openState; });
+  document.querySelectorAll("#grid details.subtag-group").forEach(el => { el.open = openState; });
 }
 
 function buildTagHierarchy(items) {
@@ -109,35 +109,59 @@ function matchesSelectedTag(m, selectedTag) {
   return parent ? parent.split("/").map(s => s.trim()).includes(selectedTag) : false;
 }
 
-function renderTagNodeHtml(node) {
-  const iconSrc = getTagIconPath(node.name);
-  const mapsHtml = node.maps.length
-    ? `<ul class="map-list">${node.maps.map(m => `
-        <li class="map-item">
-          <a class="map-icon-link" href="${toGithubDev(m)}" target="_blank" title="Bewerk direct in github.dev">
-            <img src="${m.image || iconSrc}" onerror="this.outerHTML='🧠'" alt="">
-          </a>
-          <span class="map-title-text" onclick="openMap(${allMaps.indexOf(m)})">${m.title}</span>
-        </li>`).join("")}</ul>`
-    : "";
+function renderMapItems(maps, fallbackIcon) {
+  if (!maps.length) return "";
+  return `<ul class="map-list">${maps.map(m => `
+    <li class="map-item">
+      <a class="map-icon-link" href="${toGithubDev(m)}" target="_blank" title="Bewerk direct in github.dev">
+        <img src="${m.image || fallbackIcon}" onerror="this.outerHTML='🧠'" alt="">
+      </a>
+      <span class="map-title-text" onclick="openMap(${allMaps.indexOf(m)})">${m.title}</span>
+    </li>`).join("")}</ul>`;
+}
 
+function renderSubtagHtml(node) {
+  const iconSrc = getTagIconPath(node.name);
+  const mapsHtml = renderMapItems(node.maps, iconSrc);
   const childrenHtml = node.children
     .sort((a, b) => a.name.localeCompare(b.name))
-    .map(c => renderTagNodeHtml(c))
+    .map(c => renderSubtagHtml(c))
     .join("");
 
   return `
-    <details class="tag-node" open>
+    <details class="subtag-group" open>
       <summary>
-        <span class="tag-summary-left">
+        <span class="subtag-left">
           <span class="tag-chevron">▶</span>
-          <img class="tag-icon" src="${iconSrc}" onerror="this.outerHTML='<span class=\\'tag-icon-fallback\\'>📂</span>'" alt="">
+          <img class="tag-icon" src="${iconSrc}" onerror="this.style.display='none'" alt="">
           <span>${node.name}</span>
         </span>
         <span class="cat-count">${node.totalCount}</span>
       </summary>
-      <div class="tag-children-wrap">${mapsHtml}${childrenHtml}</div>
+      <div class="subtag-body">${mapsHtml}${childrenHtml}</div>
     </details>`;
+}
+
+function renderRootCardHtml(rootNode) {
+  const iconSrc = getTagIconPath(rootNode.name);
+  const directMapsHtml = renderMapItems(rootNode.maps, iconSrc);
+  const subtagsHtml = rootNode.children
+    .sort((a, b) => a.name.localeCompare(b.name))
+    .map(c => renderSubtagHtml(c))
+    .join("");
+
+  return `
+    <div class="cat-card">
+      <div class="cat-header">
+        <div class="cat-header-left">
+          <img class="tag-icon" src="${iconSrc}" onerror="this.style.display='none'" alt="">
+          <h3 class="cat-title">${rootNode.name}</h3>
+        </div>
+        <span class="cat-count">${rootNode.totalCount}</span>
+      </div>
+      ${directMapsHtml}
+      ${subtagsHtml}
+    </div>`;
 }
 
 function renderGrid() {
@@ -148,9 +172,11 @@ function renderGrid() {
     return matchesSelectedTag(m, activeTag) && matchText;
   });
 
+  const grid = document.getElementById("grid");
+  grid.className = "category-grid";
   const roots = buildTagHierarchy(filtered).sort((a, b) => a.name.localeCompare(b.name));
-  document.getElementById("grid").innerHTML = roots.length
-    ? roots.map(r => renderTagNodeHtml(r)).join("")
+  grid.innerHTML = roots.length
+    ? roots.map(r => renderRootCardHtml(r)).join("")
     : "<p>Geen mindmaps gevonden voor deze selectie.</p>";
 }
 
