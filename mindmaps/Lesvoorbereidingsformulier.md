@@ -1,8 +1,8 @@
 ---
 title: Lesvoorbereidingsformulier
-tags: Onderwijsontwikkeling
-parent_tag: Les
-image: images/OnderwijsontwikkelingLes.png
+tags: Les
+parent_tag: Onderwijsontwikkeling
+image: images/Les.png
 wat_doet_het:
 ---
 # Lesvoorbereidingsformulier
