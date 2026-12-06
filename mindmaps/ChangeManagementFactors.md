@@ -1,8 +1,8 @@
 ---
 title: Change Management Factors
-tags: Organisatie ontwikkeling
+tags: Instelling
 parent_tag:
-image: images/Organisatie ontwikkeling.png
+image: images/Instelling.png
 wat_doet_het:
 ---
 # Change management factors (Rosenberg, 2004, p. 243)
