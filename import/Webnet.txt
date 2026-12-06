@@ -1,0 +1,122 @@
+Werkvormen MBO - Matrix van didactische werkvormen versus taken (Van Beek, 1997)
+    Projectonderwijs
+        Functionaliteiten
+            Informatie aanbieden
+            Oefeningen aanbieden
+            Evaluatie (voor een cijfer)
+            Onderwijsleerpakketten
+            Informatie bestuderen
+            Oefenen (zonder cijfer)
+            Evaluatieopdrachten voor een cijfer
+            Onderwijsleerpakketten
+        Ondersteuning
+            Vakinformatie
+            Planning & begeleiding
+            Agenda
+            Mededelingen
+            Tools
+            Help
+    Zelfstandig werken
+        Practicum
+            Functionaliteiten
+                Informatie aanbieden
+                Oefeningen aanbieden
+                Evaluatie (voor een cijfer)
+                Onderwijsleerpakketten
+                Informatie bestuderen
+                Oefenen (zonder cijfer)
+                Evaluatieopdrachten voor een cijfer
+                Onderwijsleerpakketten
+            Ondersteuning
+                Vakinformatie
+                Planning & begeleiding
+                Agenda
+                Mededelingen
+                Tools
+                Help
+        Werkstuk
+            Functionaliteiten
+                Informatie aanbieden
+                Oefeningen aanbieden
+                Evaluatie (voor een cijfer)
+                Onderwijsleerpakketten
+                Informatie bestuderen
+                Oefenen (zonder cijfer)
+                Evaluatieopdrachten voor een cijfer
+                Onderwijsleerpakketten
+            Ondersteuning
+                Vakinformatie
+                Planning & begeleiding
+                Agenda
+                Mededelingen
+                Tools
+                Help
+        Groepswerk
+            Functionaliteiten
+                Informatie aanbieden
+                Oefeningen aanbieden
+                Evaluatie (voor een cijfer)
+                Onderwijsleerpakketten
+                Informatie bestuderen
+                Oefenen (zonder cijfer)
+                Evaluatieopdrachten voor een cijfer
+                Onderwijsleerpakketten
+            Ondersteuning
+                Vakinformatie
+                Planning & begeleiding
+                Agenda
+                Mededelingen
+                Tools
+                Help
+    Voordrachtsvormen
+        Doceren
+            Functionaliteiten
+                Informatie aanbieden
+                Oefeningen aanbieden
+                Evaluatie (voor een cijfer)
+                Onderwijsleerpakketten
+                Informatie bestuderen
+                Oefenen (zonder cijfer)
+                Evaluatieopdrachten voor een cijfer
+                Onderwijsleerpakketten
+            Ondersteuning
+                Vakinformatie
+                Planning & begeleiding
+                Agenda
+                Mededelingen
+                Tools
+                Help
+        Demo
+            Functionaliteiten
+                Informatie aanbieden
+                Oefeningen aanbieden
+                Evaluatie (voor een cijfer)
+                Onderwijsleerpakketten
+                Informatie bestuderen
+                Oefenen (zonder cijfer)
+                Evaluatieopdrachten voor een cijfer
+                Onderwijsleerpakketten
+            Ondersteuning
+                Vakinformatie
+                Planning & begeleiding
+                Agenda
+                Mededelingen
+                Tools
+                Help
+    Beroepspraktijk - vorming
+        Functionaliteiten
+            Informatie aanbieden
+            Oefeningen aanbieden
+            Evaluatie (voor een cijfer)
+            Onderwijsleerpakketten
+            Informatie bestuderen
+            Oefenen (zonder cijfer)
+            Evaluatieopdrachten voor een cijfer
+            Onderwijsleerpakketten
+        Ondersteuning
+            Vakinformatie
+            Planning & begeleiding
+            Agenda
+            Mededelingen
+            Tools
+            Help
