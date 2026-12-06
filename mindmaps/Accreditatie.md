@@ -1,7 +1,7 @@
 ---
 title: Accreditatie
-tags: Kaders landelijk
-parent_tag:
+tags: Landelijk
+parent_tag: Onderwijsontwikkeling
 image: images/Kaders landelijk.png
 wat_doet_het:
 ---
