@@ -300,14 +300,34 @@
     "tag_image": "images/Overig.png"
   },
   {
-    "file": "mindmaps/DGAI 2025 Kerntaken Prestaties.md",
-    "github_edit": "https://github.com/DGAI 2025 Kerntaken Prestaties.md",
-    "title": "DGAI 2025 Kerntaken Prestaties",
+    "file": "mindmaps/DGAI 2025 Kerntaken Cursusdoelen Lesdoelen Referenties.md",
+    "github_edit": "https://github.com/DGAI 2025 Kerntaken Cursusdoelen Lesdoelen Referenties.md",
+    "title": "DGAI 2026 Kerntaken Cursusdoelen, lesdoelen en referenties",
     "tags": "Les",
     "parent_tag": "Onderwijsontwikkeling",
     "image": "images/Les.png",
     "wat_doet_het": "",
     "tag_image": "images/Les.png"
+  },
+  {
+    "file": "mindmaps/DGAI 2025 Kerntaken Prestaties.md",
+    "github_edit": "https://github.com/DGAI 2025 Kerntaken Prestaties.md",
+    "title": "DGAI 2025 Kerntaken Prestaties",
+    "tags": "Overig",
+    "parent_tag": "",
+    "image": "images/Overig.png",
+    "wat_doet_het": "",
+    "tag_image": "images/Overig.png"
+  },
+  {
+    "file": "mindmaps/DGAI 2026 volledig.md",
+    "github_edit": "https://github.com/DGAI 2026 volledig.md",
+    "title": "Digitale Geletterdheid en AI (2026)",
+    "tags": "Cursus",
+    "parent_tag": "Onderwijsontwikkeling",
+    "image": "images/Les.png",
+    "wat_doet_het": "",
+    "tag_image": "images/Cursus.png"
   },
   {
     "file": "mindmaps/DU-Classificatie.md",
