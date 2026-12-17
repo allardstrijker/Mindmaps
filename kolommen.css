@@ -1,0 +1,93 @@
+/* Gedeelde indeling van de websites van Allard Strijker */
+.as-layout {
+  --side: clamp(13rem, 17.5vw, 16rem);
+  display: grid;
+  grid-template-columns: var(--side) minmax(0, 1fr) var(--side);
+  gap: clamp(.75rem, 1.3vw, 1.25rem);
+  align-items: start;
+  width: min(calc(100% - 2rem), 94rem);
+  max-width: none;
+  margin: 1rem auto 2rem;
+  padding: 0;
+  box-sizing: border-box;
+}
+.as-layout > * { min-width: 0; max-width: 100%; }
+.as-layout .as-right {
+  display: flex;
+  flex-direction: column;
+  position: static;
+  min-width: 0;
+  max-height: none;
+  overflow: visible;
+  gap: .85rem;
+  margin: 0;
+  padding: 0;
+  align-self: start;
+}
+.as-layout :is(.as-box, .panel, .detail-header-bar, .site-menu, .col-sidebar, .image-text, .cat-card, .detail-title-row, .detail-header, .page-title, .topics),
+.as-layout .as-right .as-box {
+  box-sizing: border-box;
+  background: #fff;
+  color: #221814;
+  border: 1px solid #dfcec6;
+  border-top: 3px solid #d32b10;
+  border-radius: .6rem;
+  padding: .85rem 1rem;
+  box-shadow: none;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.as-layout .as-right > * { margin: 0; width: 100%; }
+.as-layout .as-box h2, .as-layout .as-box h3, .as-layout .as-box h4 {
+  font: 700 1rem/1.35 system-ui, sans-serif;
+  color: #221814;
+  margin: 0 0 .45rem;
+  letter-spacing: normal;
+}
+.as-layout .as-links { display: block; font: .9rem/1.45 system-ui, sans-serif; }
+.as-layout .as-links a {
+  display: block;
+  background: transparent;
+  border: none;
+  padding: .34rem .15rem;
+  font: inherit;
+  color: #98210e;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+  overflow-wrap: anywhere;
+}
+.as-layout .as-links a:hover, .as-layout .as-links a:focus-visible { background: #fff0e8; }
+.as-layout .as-links a[aria-current] { color: #221814; font-weight: 650; }
+.as-layout .as-toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .65rem;
+  align-items: baseline;
+  font: .92rem/1.5 system-ui, sans-serif;
+  margin-bottom: .85rem;
+}
+.as-layout .as-toc a { color: #98210e; text-decoration: underline; text-underline-offset: .15em; }
+.as-layout .as-toc a + a::before { content: "|"; color: #765950; display: inline-block; margin-right: .65rem; }
+.as-layout .as-toc:empty { display: none; }
+.as-layout .as-left { position: sticky; top: .8rem; max-height: calc(100dvh - 1.6rem); overflow: auto; }
+@media (max-width: 1040px) {
+  .as-layout { grid-template-columns: 13rem minmax(0, 1fr); }
+  .as-layout > .as-right { grid-column: 2; }
+}
+@media (max-width: 760px) {
+  .as-layout { display: grid; width: calc(100% - 1rem); grid-template-columns: minmax(0, 1fr); gap: .75rem; margin-block: .65rem; }
+  .as-layout > .as-right { grid-column: 1; }
+  .as-layout .as-left { position: static; max-height: 15rem; }
+  .as-layout :is(.as-box, .panel, .image-text, .cat-card, .detail-header-bar) { padding: .75rem; }
+  .as-layout .as-links a { padding-block: .5rem; }
+}
+
+.as-layout .container { margin: 0; padding: 0; width: 100%; }
+.as-layout .controls { margin: 0; padding: 0; border: 0; box-shadow: none; }
+.as-layout :is(.search-row, #tag-filters, .toolbar-group) { display: flex; flex-direction: column; align-items: stretch; gap: .35rem; }
+.as-layout .search-row input { min-width: 0; width: 100%; flex: auto; }
+.as-layout #tag-filters .tag-btn { white-space: normal; text-align: left; }
+.as-layout :is(.detail-header, .view-tabs) { flex-wrap: wrap; }
+.as-layout .tag-tree-container { grid-template-columns: repeat(auto-fit,minmax(min(100%,19rem),1fr)); }
+.as-layout .tag-tree-container > * { min-width: 0; scroll-margin-top: 1rem; }
+.as-layout .panel:fullscreen { max-width: none; }

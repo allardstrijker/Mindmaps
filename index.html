@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mindmap Bibliotheek</title>
   <link rel="stylesheet" href="style.css?v4">
+  <link rel="stylesheet" href="kolommen.css?v=1">
 </head>
 <body>
 
@@ -18,10 +19,7 @@
   </div>
 </header>
 
-<div class="container">
-  <!-- OVERZICHT -->
-  <div id="list-view">
-    <div class="controls">
+<div class="as-layout"><div class="as-box as-left"><h2>Thema’s</h2><div class="controls">
       <div class="search-row">
         <input type="search" id="search" placeholder="Zoek op titel, tag of onderwerp...">
         <div class="toolbar-group">
@@ -31,6 +29,10 @@
       </div>
       <div id="tag-filters"></div>
     </div>
+    </div><main class="container">
+  <!-- OVERZICHT -->
+  <div id="list-view">
+    <div class="as-box as-toc" id="mindmap-topics" role="navigation" aria-label="Op deze pagina"></div>
     <div class="tag-tree-container" id="grid"></div>
   </div>
 
@@ -96,9 +98,47 @@
       <svg id="svg-mindmap"></svg>
     </div>
   </div>
-</div>
+</main><div class="as-right">
+  <div class="as-box as-links" role="navigation" aria-label="Andere websites">
+    <h2>Andere websites</h2>
+      <a href="https://www.allardstrijker.nl/">Allard Strijker</a>
+      <a href="https://ainieuws.allardstrijker.nl/">AI nieuws</a>
+      <a href="https://allardstrijker.github.io/toetsingai/">AI en toetsing</a>
+      <a href="https://allardstrijker.github.io/21ev/">Algemene vaardigheden</a>
+      <a href="https://avatars.allardstrijker.nl/">Collegiale consultatie</a>
+      <a href="https://curriculumontwikkeling.allardstrijker.nl/">Curriculumontwikkeling</a>
+      <a href="https://allardstrijker.github.io/CRCPLNNR/">Curriculumplanner</a>
+      <a href="https://allardstrijker.github.io/CRCPLNNRHBO/">Curriculumplanner hbo</a>
+      <a href="https://allardstrijker.github.io/DGAI2026/">Digitale geletterdheid en AI</a>
+      <a href="https://allardstrijker.github.io/Mindmaps/" aria-current="true">Mindmaps</a>
+      <a href="https://prompts.allardstrijker.nl/">Prompts</a>
+      <a href="https://toetsing.allardstrijker.nl/">Toetsing</a>
+  </div>
+</div></div>
 
 <script src="home.js"></script>
 <script src="viewer.js"></script>
+<script>
+const grid = document.getElementById('grid');
+const topics = document.getElementById('mindmap-topics');
+function listTopics() {
+  topics.replaceChildren();
+  for (const [index, group] of Array.from(grid.children).entries()) {
+    const title = group.querySelector('h2, h3, summary, .tag-title, .tag-header');
+    if (!title) continue;
+    group.id = 'groep-' + index;
+    const link = document.createElement('a');
+    link.textContent = title.textContent.trim();
+    link.href = '#' + group.id;
+    topics.append(link);
+  }
+}
+new MutationObserver(listTopics).observe(grid, {childList:true});
+listTopics();
+document.querySelector('.controls').addEventListener('click', event => {
+  if (event.target.closest('button')) showList();
+});
+document.getElementById('search').addEventListener('input', () => showList());
+</script>
 </body>
 </html>
