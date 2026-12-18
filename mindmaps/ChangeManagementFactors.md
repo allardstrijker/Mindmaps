@@ -1,8 +1,8 @@
 ---
 title: Change Management Factors
-tags: Instelling
+tags: Overige
 parent_tag:
-image: images/Instelling.png
+image: images/Overige.png
 wat_doet_het:
 ---
 # Change management factors (Rosenberg, 2004, p. 243)
